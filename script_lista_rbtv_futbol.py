@@ -466,10 +466,12 @@ def parsear_partido(item, site_base, route_pattern=None):
         contenders = [contenders]
 
     equipos = []
+    equipos_logos = []
     for c in contenders:
         info = c.get("10")
         if info:
             equipos.append(_texto(info.get("3", {}).get("2")))
+            equipos_logos.append(_texto(info.get("4")))
 
     nombre_completo = None
     for c in contenders:
@@ -511,10 +513,31 @@ def parsear_partido(item, site_base, route_pattern=None):
         "away": away,
         "logo": logo,
         "kickoff": kickoff,
+        "start_ms": fecha_ms if isinstance(fecha_ms, int) else None,
+        "home_logo": equipos_logos[0] if len(equipos_logos) > 0 else "",
+        "away_logo": equipos_logos[1] if len(equipos_logos) > 1 else "",
+        "league_logo": liga_logo or "",
         "slug": match_slug,
         "league_slug": league_slug,
         "url": url,
     }
+
+
+def _attr(valor):
+    return str(valor or "").replace('"', "'").replace("\n", " ").strip()
+
+
+def _atributos_extra(p):
+    """Atributos extra (start en ms UTC, equipos y logos) para el agregador de eventos."""
+    campos = (
+        ("x-start", p.get("start_ms")),
+        ("x-home", p.get("home")),
+        ("x-away", p.get("away")),
+        ("x-home-logo", p.get("home_logo")),
+        ("x-away-logo", p.get("away_logo")),
+        ("x-league-logo", p.get("league_logo")),
+    )
+    return "".join(f' {k}="{_attr(v)}"' for k, v in campos if v)
 
 
 def generar_m3u(partidos, site_base):
@@ -528,7 +551,8 @@ def generar_m3u(partidos, site_base):
         titulo = f"[{hora}] {p['liga']} - {p['home']} vs {p['away']}"
         logo = p["logo"] or ""
         url = p.get("url") or f"{football_page}?matchId={p['match_id']}"
-        lineas.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="{p["liga"]}",{titulo}')
+        extra = _atributos_extra(p)
+        lineas.append(f'#EXTINF:-1 tvg-logo="{logo}" group-title="{p["liga"]}"{extra},{titulo}')
         lineas.append(url)
 
     return "\n".join(lineas) + "\n", len(partidos_validos)

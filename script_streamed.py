@@ -32,6 +32,23 @@ def obtener_partidos_y_dominio():
 
     raise ConnectionError("No se pudo conectar a ninguno de los dominios base de Streamed.")
 
+def _team_field(match, side, field):
+    teams = match.get('teams') or {}
+    team = teams.get(side) or {}
+    return team.get(field) or ''
+
+def _badge_url(domain, badge):
+    if not badge:
+        return ''
+    if str(badge).startswith('http'):
+        return badge
+    if str(badge).startswith('/'):
+        return f"https://{domain}{badge}"
+    return f"https://{domain}/api/images/badge/{badge}.webp"
+
+def _x(value):
+    return str(value or '').replace('"', "'").replace('\n', ' ').strip()
+
 def obtener_streams_de_fuente(args):
     domain, m, s = args
     title = m.get('title', 'Evento Deportivo')
@@ -60,6 +77,11 @@ def obtener_streams_de_fuente(args):
                 
                 channel_title = f"{title} ({category}) - Opción {stream_no} [{lang}] [{quality}]"
                 results.append({
+                    'start': m.get('date'),
+                    'home': _team_field(m, 'home', 'name'),
+                    'away': _team_field(m, 'away', 'name'),
+                    'home_logo': _badge_url(domain, _team_field(m, 'home', 'badge')),
+                    'away_logo': _badge_url(domain, _team_field(m, 'away', 'badge')),
                     'name': channel_title,
                     'id': f"{src_name}-{src_id}-{stream_no}",
                     'logo': logo_url,
@@ -91,7 +113,13 @@ def generar_lista_m3u(matches, domain, filename=OUTPUT_M3U):
     with open(filename, 'w', encoding='utf-8') as f:
         f.write('#EXTM3U\n')
         for item in entradas_m3u:
-            f.write(f'#EXTINF:-1 tvg-id="{item["id"]}" tvg-name="{item["name"]}" tvg-logo="{item["logo"]}" group-title="{item["group"]}",{item["name"]}\n')
+            extra = ''.join(
+                f' {k}="{_x(item.get(f))}"'
+                for k, f in (('x-start', 'start'), ('x-home', 'home'), ('x-away', 'away'),
+                             ('x-home-logo', 'home_logo'), ('x-away-logo', 'away_logo'))
+                if item.get(f)
+            )
+            f.write(f'#EXTINF:-1 tvg-id="{item["id"]}" tvg-name="{item["name"]}" tvg-logo="{item["logo"]}" group-title="{item["group"]}"{extra},{item["name"]}\n')
             f.write(f'{item["url"]}\n')
 
     print(f"¡Éxito! Lista M3U para Streamed generada correctamente con {len(entradas_m3u)} transmisiones.")
