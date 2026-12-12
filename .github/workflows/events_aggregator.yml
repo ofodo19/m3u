@@ -1,0 +1,32 @@
+name: Events Aggregator
+
+on:
+  schedule:
+    - cron: '20,50 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+
+      - name: Build events.json
+        run: python script_events_aggregator.py
+
+      - name: Verificar y Subir cambios
+        uses: ./.github/actions/commit-and-push
+        with:
+          files: events.json team_logos_cache.json
+          commit_message: "Update events.json: ${{ github.run_id }}-${{ github.run_attempt }}"
