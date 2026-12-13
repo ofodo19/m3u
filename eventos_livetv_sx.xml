@@ -1,42 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
-<eventos generado="2026-12-13 06:07:35" total="965">
+<eventos generado="2026-12-13 11:38:54" total="1070">
   <evento>
-    <nombre>Auckland Hearts (W) –  Otago Sparks (W)</nombre>
+    <nombre>Turk Telekom –  Trabzonspor</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Hallyburton Johnstone Shield</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>23:30</hora>
-    <url>https://livetv.sx/es/eventinfo/766196276_auckland_hearts_w_otago_sparks_w/</url>
+    <competicion>Turquía. BSL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>71:66</hora>
+    <url>https://livetv.sx/es/eventinfo/729216635_turk_telekom_trabzonspor/</url>
   </evento>
   <evento>
-    <nombre>Canterbury Magicians (W) –  Central Hinds (W)</nombre>
+    <nombre>Joventut –  Obradoiro</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Hallyburton Johnstone Shield</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>23:30</hora>
-    <url>https://livetv.sx/es/eventinfo/766196277_canterbury_magicians_w_central_hinds_w/</url>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>31:34</hora>
+    <url>https://livetv.sx/es/eventinfo/729373288_joventut_obradoiro/</url>
   </evento>
   <evento>
-    <nombre>Northern Brave (W) –  Wellington Blaze (W)</nombre>
+    <nombre>Bilbao –  Zaragoza</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Hallyburton Johnstone Shield</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>23:30</hora>
-    <url>https://livetv.sx/es/eventinfo/766196278_northern_brave_w_wellington_blaze_w/</url>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>27:33</hora>
+    <url>https://livetv.sx/es/eventinfo/729373289_bilbao_zaragoza/</url>
   </evento>
   <evento>
-    <nombre>West Indies (W) –  Pakistán (M)</nombre>
+    <nombre>Varese –  Maxima Roma</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Twenty20 International</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>00:30</hora>
-    <url>https://livetv.sx/es/eventinfo/759297222_west_indies_w_pakistandaacute_n_m/</url>
+    <competicion>Italia. Lega Basket</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>39:30</hora>
+    <url>https://livetv.sx/es/eventinfo/773062374_varese_maxima_roma/</url>
+  </evento>
+  <evento>
+    <nombre>Milán –  Reggiana</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Lega Basket</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:22</hora>
+    <url>https://livetv.sx/es/eventinfo/779561342_mil__n_reggiana/</url>
+  </evento>
+  <evento>
+    <nombre>Poblense –  Elche Ilicitano</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grupo 3</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776252434_poblense_elche_ilicitano/</url>
+  </evento>
+  <evento>
+    <nombre>PSV –  Telstar</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Países Bajos. Eredivisie</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:15</hora>
+    <url>https://livetv.sx/es/eventinfo/729412447_psv_telstar/</url>
+  </evento>
+  <evento>
+    <nombre>Lazio –  Roma</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie A</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729453393_lazio_roma/</url>
+  </evento>
+  <evento>
+    <nombre>Lérida –  Málaga</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>10:10</hora>
+    <url>https://livetv.sx/es/eventinfo/729453259_l__rida_m__laga/</url>
+  </evento>
+  <evento>
+    <nombre>Leyma Coruna –  Baskonia</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/730195627_leyma_coruna_baskonia/</url>
   </evento>
   <evento>
     <nombre>World Tour Finals</nombre>
     <deporte>Fútbol</deporte>
     <competicion>BWF World Tour</competicion>
-    <fecha>12 de diciembre</fecha>
+    <fecha>13 de diciembre</fecha>
     <hora>03:30</hora>
     <url>https://livetv.sx/es/eventinfo/759318274_world_tour_finals/</url>
   </evento>
@@ -44,121 +92,681 @@
     <nombre>Australia –  Nueva Zelanda</nombre>
     <deporte>Fútbol</deporte>
     <competicion>No especificado</competicion>
-    <fecha>12 de diciembre</fecha>
+    <fecha>13 de diciembre</fecha>
     <hora>04:20</hora>
     <url>https://livetv.sx/es/eventinfo/776062285_australia_nueva_zelanda/</url>
-  </evento>
-  <evento>
-    <nombre>Adelaide 36ers –  Sydney Kings</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728317784_adelaide_36ers_sydney_kings/</url>
-  </evento>
-  <evento>
-    <nombre>Nagoya Diamond Dolphins –  Saga Ballooners</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>73:58</hora>
-    <url>https://livetv.sx/es/eventinfo/766389334_nagoya_diamond_dolphins_saga_ballooners/</url>
-  </evento>
-  <evento>
-    <nombre>Sanfrecce Hiroshima –  Kashima Antlers</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. J League</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766304899_sanfrecce_hiroshima_kashima_antlers/</url>
-  </evento>
-  <evento>
-    <nombre>WTT Finals Hong Kong</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766239663_wtt_finals_hong_kong/</url>
-  </evento>
-  <evento>
-    <nombre>Altiri Chiba –  Sendai 89ers</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>33:59</hora>
-    <url>https://livetv.sx/es/eventinfo/766389335_altiri_chiba_sendai_89ers/</url>
-  </evento>
-  <evento>
-    <nombre>Sibirskie Snaypery –  Omskiye Yastreby</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728627215_sibirskie_snaypery_omskiye_yastreby/</url>
-  </evento>
-  <evento>
-    <nombre>SE Melbourne Phoenix –  Perth Wildcats</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728625208_se_melbourne_phoenix_perth_wildcats/</url>
-  </evento>
-  <evento>
-    <nombre>Central Coast Mariners (M) –   Brisbane Roar (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. Mujeres. A-League</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728625192__central_coast_mariners_m__brisbane_roar_m/</url>
-  </evento>
-  <evento>
-    <nombre>TSS The Super Series</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/760062660_tss_the_super_series/</url>
-  </evento>
-  <evento>
-    <nombre>San-en NeoPhoenix –  Gunma Crane Thunders</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:05</hora>
-    <url>https://livetv.sx/es/eventinfo/766389336_san_en_neophoenix_gunma_crane_thunders/</url>
-  </evento>
-  <evento>
-    <nombre>Alvark Tokyo –  Levanga Hokkaido</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:05</hora>
-    <url>https://livetv.sx/es/eventinfo/766389337_alvark_tokyo_levanga_hokkaido/</url>
-  </evento>
-  <evento>
-    <nombre>New Taipei CTBC DEA –  Kaohsiung Aquas</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. TPBL</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:30</hora>
-    <url>https://livetv.sx/es/eventinfo/759571558_new_taipei_ctbc_dea_kaohsiung_aquas/</url>
-  </evento>
-  <evento>
-    <nombre>Copa del Mundo, Pyeongchang</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Luge</competicion>
-    <fecha>12 de diciembre</fecha>
-    <hora>08:45</hora>
-    <url>https://livetv.sx/es/eventinfo/759407387_copa_del_mundo_pyeongchang/</url>
   </evento>
   <evento>
     <nombre>Desafío Mundial del Grand Slam, Wuxi</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Taekwondo</competicion>
-    <fecha>12 de diciembre</fecha>
+    <fecha>13 de diciembre</fecha>
     <hora>09:00</hora>
     <url>https://livetv.sx/es/eventinfo/760081600_desaf__o_mundial_del_grand_slam_wuxi/</url>
+  </evento>
+  <evento>
+    <nombre>Mauritius Open</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>DP World Tour</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>10:00</hora>
+    <url>https://livetv.sx/es/eventinfo/759418204_mauritius_open/</url>
+  </evento>
+  <evento>
+    <nombre>Lions –  Warriors</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>CSA 4-Day Franchise Series</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>10:00</hora>
+    <url>https://livetv.sx/es/eventinfo/759289926_lions_warriors/</url>
+  </evento>
+  <evento>
+    <nombre>India –  Sri Lanka</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>10:30</hora>
+    <url>https://livetv.sx/es/eventinfo/766188158_india_sri_lanka/</url>
+  </evento>
+  <evento>
+    <nombre>Eurocopa</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Campeonato Europeo</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/766534561_eurocopa/</url>
+  </evento>
+  <evento>
+    <nombre>Grant Thornton Invitational</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>PGA. LPGA</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779533023_grant_thornton_invitational/</url>
+  </evento>
+  <evento>
+    <nombre>Copa del Mundo, Pyeongchang</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Luge</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>11:20</hora>
+    <url>https://livetv.sx/es/eventinfo/759407689_copa_del_mundo_pyeongchang/</url>
+  </evento>
+  <evento>
+    <nombre>Levharti Chomutov (M) –   DSK Brandys (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>República Checa. Mujeres. ZBL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>11:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729144139__levharti_chomutov_m__dsk_brandys_m/</url>
+  </evento>
+  <evento>
+    <nombre>Spartak Varna –  Dobrudzha</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bulgaria. Copa</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729214598_spartak_varna_dobrudzha/</url>
+  </evento>
+  <evento>
+    <nombre>Reaktor –  AKM-Junior</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216325_reaktor_akm_junior/</url>
+  </evento>
+  <evento>
+    <nombre>Almaz –  Amurskie Tigry</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216326_almaz_amurskie_tigry/</url>
+  </evento>
+  <evento>
+    <nombre>SKA-1946 –  JHC Spartak</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216327_ska_1946_jhc_spartak/</url>
+  </evento>
+  <evento>
+    <nombre>Krylia Sovetov –  Sakhalinskie Akuly</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216329_krylia_sovetov_sakhalinskie_akuly/</url>
+  </evento>
+  <evento>
+    <nombre>Copa del Mundo, Davos</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Esquí de fondo</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/759401138_copa_del_mundo_davos/</url>
+  </evento>
+  <evento>
+    <nombre>AKM –  Yugra</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216253_akm_yugra/</url>
+  </evento>
+  <evento>
+    <nombre>Dinamo St Pburg –  Izhstal</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216254_dinamo_st_pburg_izhstal/</url>
+  </evento>
+  <evento>
+    <nombre>Zvezda Moscú –  Olimpiya</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216255_zvezda_mosc___olimpiya/</url>
+  </evento>
+  <evento>
+    <nombre>Athletic Dnipro –  Sokol Khmelnytskyi</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Extra-Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/772726855_athletic_dnipro_sokol_khmelnytskyi/</url>
+  </evento>
+  <evento>
+    <nombre>Kuzeyboru (M) –   Fenerbahce (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Sultanlar Ligi</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216603__kuzeyboru_m__fenerbahce_m/</url>
+  </evento>
+  <evento>
+    <nombre>Yerevan –  Alashkert</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Armenia. Premier League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/772924357_yerevan_alashkert/</url>
+  </evento>
+  <evento>
+    <nombre>Lokomotiv 1945 –  Security Police-ZUNU-Dynamo</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/769373181_lokomotiv_1945_security_police_zunu_dynamo/</url>
+  </evento>
+  <evento>
+    <nombre>Belarus U18 –  Dynamo-Olimpik</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776237559_belarus_u18_dynamo_olimpik/</url>
+  </evento>
+  <evento>
+    <nombre>Junior –  Belarus U17</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776237560_junior_belarus_u17/</url>
+  </evento>
+  <evento>
+    <nombre>Rysi –  Medvedi</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776237561_rysi_medvedi/</url>
+  </evento>
+  <evento>
+    <nombre>Dneprovskiye Lvy –  Loko</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776237562_dneprovskiye_lvy_loko/</url>
+  </evento>
+  <evento>
+    <nombre>Yastreby –  Zubry</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776237563_yastreby_zubry/</url>
+  </evento>
+  <evento>
+    <nombre>Hungría U16 –  Polonia U16</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Torneo amistoso. Selecciones</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/772754697_hungrand237_a_u16_polonia_u16/</url>
+  </evento>
+  <evento>
+    <nombre>Dubai Capitals –  MI Emirates</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>EÁU. T20 League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779517001_dubai_capitals_mi_emirates/</url>
+  </evento>
+  <evento>
+    <nombre>Sirvan –  Samkir</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Azerbaiyan. 2 Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/772933212_sirvan_samkir/</url>
+  </evento>
+  <evento>
+    <nombre>Marathon –  Dynamo</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Azerbaiyan. 2 Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/772933215_marathon_dynamo/</url>
+  </evento>
+  <evento>
+    <nombre>Hypers –  Seki</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Azerbaiyan. 2 Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/772933217_hypers_seki/</url>
+  </evento>
+  <evento>
+    <nombre>South Australian Scorpions (W) –  Western Australia (W)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. Copa de un día</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779525852_south_australian_scorpions_w_western_australia_w/</url>
+  </evento>
+  <evento>
+    <nombre>Kocaelispor –  Genclerbirligi</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729298376_kocaelispor_genclerbirligi/</url>
+  </evento>
+  <evento>
+    <nombre>Boluspor –  Istanbulspor</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. 1 Lig</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729298329_boluspor_istanbulspor/</url>
+  </evento>
+  <evento>
+    <nombre>Bandirmaspor –  Kayserispor</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. 1 Lig</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729298330_bandirmaspor_kayserispor/</url>
+  </evento>
+  <evento>
+    <nombre>Kudrivka U21 –  Shahter Doneck do 21</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Premier League Sub-21</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/766161049_kudrivka_u21_shahter_doneck_do_21/</url>
+  </evento>
+  <evento>
+    <nombre>Livyi Bereg U21 –  Dynamo Kiev U21</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Premier League Sub-21</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/766161050_livyi_bereg_u21_dynamo_kiev_u21/</url>
+  </evento>
+  <evento>
+    <nombre>LNZ U21 –  Bukovina U21</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Premier League Sub-21</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/766161051_lnz_u21_bukovina_u21/</url>
+  </evento>
+  <evento>
+    <nombre>Caballeros –  Progress</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/776237564_caballeros_progress/</url>
+  </evento>
+  <evento>
+    <nombre>Tainan City –  Tatung</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Taiwán. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729298309_tainan_city_tatung/</url>
+  </evento>
+  <evento>
+    <nombre>Apollon Kalamarias –  AEL</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Super League 2</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779480750_apollon_kalamarias_ael/</url>
+  </evento>
+  <evento>
+    <nombre>República Checa –  Suecia</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Euro Tour</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:45</hora>
+    <url>https://livetv.sx/es/eventinfo/729334824_rep__blica_checa_suecia/</url>
+  </evento>
+  <evento>
+    <nombre>Veres –  Járkov</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/726347108_veres_j__rkov/</url>
+  </evento>
+  <evento>
+    <nombre>Polissya –  Chornomorets</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/726347109_polissya_chornomorets/</url>
+  </evento>
+  <evento>
+    <nombre>Kolos –  Zoria</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/726347113_kolos_zoria/</url>
+  </evento>
+  <evento>
+    <nombre>Sporting B –  Academica</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Segunda Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729374286_sporting_b_academica/</url>
+  </evento>
+  <evento>
+    <nombre>Farense –  Amarante</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Segunda Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729374287_farense_amarante/</url>
+  </evento>
+  <evento>
+    <nombre>Irbis –  Belye Medvedi</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729216328_irbis_belye_medvedi/</url>
+  </evento>
+  <evento>
+    <nombre>Lokomotiv Kuban –  Uralmash</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga VTB United</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>30:31</hora>
+    <url>https://livetv.sx/es/eventinfo/774046274_lokomotiv_kuban_uralmash/</url>
+  </evento>
+  <evento>
+    <nombre>Olympiacos –  PAOK</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. GBL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:17</hora>
+    <url>https://livetv.sx/es/eventinfo/729372972_olympiacos_paok/</url>
+  </evento>
+  <evento>
+    <nombre>Copa del Mundo, Le Grand Bornand</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Biatlón</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/759378759_copa_del_mundo_le_grand_bornand/</url>
+  </evento>
+  <evento>
+    <nombre>Mega Bemax –  Bosna Royal</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga del Adriático</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729372442_mega_bemax_bosna_royal/</url>
+  </evento>
+  <evento>
+    <nombre>Stal Mielec –  Skierniewice</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Polonia. I Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729374186_stal_mielec_skierniewice/</url>
+  </evento>
+  <evento>
+    <nombre>Avenida (M) –   Mallorca (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga Femenina</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:46</hora>
+    <url>https://livetv.sx/es/eventinfo/776230930__avenida_m__mallorca_m/</url>
+  </evento>
+  <evento>
+    <nombre>Gernika Bizkaia (M) –   Estepona (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga Femenina</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>33:20</hora>
+    <url>https://livetv.sx/es/eventinfo/776230931__gernika_bizkaia_m__estepona_m/</url>
+  </evento>
+  <evento>
+    <nombre>IDK Guipúzcoa (M) –   Jairis (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga Femenina</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:26</hora>
+    <url>https://livetv.sx/es/eventinfo/776230932__idk_guip__zcoa_m__jairis_m/</url>
+  </evento>
+  <evento>
+    <nombre>Real Sociedad (M) –   Atlético de Madrid (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Primera División</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729373301__real_sociedad_m__atl__tico_de_madrid_m/</url>
+  </evento>
+  <evento>
+    <nombre>Granada (M) –   Athletic Club (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Primera División</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729373302__granada_m__athletic_club_m/</url>
+  </evento>
+  <evento>
+    <nombre>Podillya Khmelnytskyi –  Burevesnik</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/769373182_podillya_khmelnytskyi_burevesnik/</url>
+  </evento>
+  <evento>
+    <nombre>Proteas Voulas (W) –  Kavala (W)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/759568892_proteas_voulas_w_kavala_w/</url>
+  </evento>
+  <evento>
+    <nombre>Vainode –  Latgols</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Letonia. Virsliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/733913109_vainode_latgols/</url>
+  </evento>
+  <evento>
+    <nombre>Belstal –  Neftekhimik</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776237565_belstal_neftekhimik/</url>
+  </evento>
+  <evento>
+    <nombre>Barsy 2 –  Tobol</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Kazajistán. Liga Nacional</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729533862_barsy_2_tobol/</url>
+  </evento>
+  <evento>
+    <nombre>Taichung Rock –  AC Taipei</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Taiwán. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729374672_taichung_rock_ac_taipei/</url>
+  </evento>
+  <evento>
+    <nombre>Varzim –  Pacos de Ferreira</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Liga 3</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779502342_varzim_pacos_de_ferreira/</url>
+  </evento>
+  <evento>
+    <nombre>PAOK (M) –   OFI (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Mujeres. Super League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779514789__paok_m__ofi_m/</url>
+  </evento>
+  <evento>
+    <nombre>Ucrania –  Francia</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Copa de las Naciones Europeas</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777881372_ucrania_francia/</url>
+  </evento>
+  <evento>
+    <nombre>Latgols (W) –  Salaspils (W)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Mujeres. Liga Letona-Estonia</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/760005859_latgols_w_salaspils_w/</url>
+  </evento>
+  <evento>
+    <nombre>Korona Kielce –  Jagiellonia</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Polonia. Ekstraklasa</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:15</hora>
+    <url>https://livetv.sx/es/eventinfo/729412681_korona_kielce_jagiellonia/</url>
+  </evento>
+  <evento>
+    <nombre>Frankivsk-Prykarpattia (W) –  Budivelnyk (W)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. Mujeres. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:15</hora>
+    <url>https://livetv.sx/es/eventinfo/766150180_frankivsk_prykarpattia_w_budivelnyk_w/</url>
+  </evento>
+  <evento>
+    <nombre>Eurocopa</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Campeonato Europeo</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779539966_eurocopa/</url>
+  </evento>
+  <evento>
+    <nombre>Zielona Gora –  Arka Gdynia</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Polonia. PLK</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729454196_zielona_gora_arka_gdynia/</url>
+  </evento>
+  <evento>
+    <nombre>Guangdong –  Jiangsu</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CVL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/778841056_guangdong_jiangsu/</url>
+  </evento>
+  <evento>
+    <nombre>Cadi La Seu (M) –   Zaragoza (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga Femenina</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>02:10</hora>
+    <url>https://livetv.sx/es/eventinfo/776230933__cadi_la_seu_m__zaragoza_m/</url>
+  </evento>
+  <evento>
+    <nombre>Celta (M) –   Spar Girona (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga Femenina</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>06:16</hora>
+    <url>https://livetv.sx/es/eventinfo/776230934__celta_m__spar_girona_m/</url>
+  </evento>
+  <evento>
+    <nombre>Mumbai City –  East Bengal</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>India. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729453204_mumbai_city_east_bengal/</url>
+  </evento>
+  <evento>
+    <nombre>Juventus NG Sub-23 –  Folgore Caratese</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie C. Grupo A</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729453425__juventus_ng_sub_23_folgore_caratese/</url>
+  </evento>
+  <evento>
+    <nombre>Carpi –  Trento</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie C. Grupo A</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/729453426_carpi_trento/</url>
+  </evento>
+  <evento>
+    <nombre>Zurich (N) –  Winterthur (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Suiza. Mujeres. NLB</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/772774962_zurich_n_winterthur_m/</url>
+  </evento>
+  <evento>
+    <nombre>Shenzhen Aviators –  Xinjiang Flying Tigers</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/729465554_shenzhen_aviators_xinjiang_flying_tigers/</url>
+  </evento>
+  <evento>
+    <nombre>Shanxi Loongs –  Qingdao Eagles</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/729465555_shanxi_loongs_qingdao_eagles/</url>
+  </evento>
+  <evento>
+    <nombre>Ningbo Rockets –  Shandong Kirin</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/729465556_ningbo_rockets_shandong_kirin/</url>
+  </evento>
+  <evento>
+    <nombre>Nanjing Monkey Kings –  Shanghai Sharks</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/729465557_nanjing_monkey_kings_shanghai_sharks/</url>
+  </evento>
+  <evento>
+    <nombre>Sigma –  Slovacko</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>República Checa. 1. liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729535479_sigma_slovacko/</url>
   </evento>
   <evento>
     <nombre>Atlético de Madrid – Valencia</nombre>
@@ -177,12 +785,12 @@
     <url>https://livetv.sx/es/eventinfo/729865796__/</url>
   </evento>
   <evento>
-    <nombre>Sunderland – Nottingham Forest</nombre>
+    <nombre>Brighton – Everton</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Inglaterra. Premier League</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/729863350__/</url>
+    <url>https://livetv.sx/es/eventinfo/729863351__/</url>
   </evento>
   <evento>
     <nombre>Arsenal – Bournemouth</nombre>
@@ -241,132 +849,12 @@
     <url>https://livetv.sx/es/eventinfo/730837399__/</url>
   </evento>
   <evento>
-    <nombre>Sanfrecce Hiroshima – Kashima Antlers</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Japón. J League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766304899__/</url>
-  </evento>
-  <evento>
-    <nombre>Central Coast Mariners (M) –  Brisbane Roar (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. Mujeres. A-League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728625192__/</url>
-  </evento>
-  <evento>
-    <nombre>Hang Yuen – Kaohsiung</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Liga Premier</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728921718__/</url>
-  </evento>
-  <evento>
-    <nombre>Western Sídney – Wellington Phoenix</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. A-League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728625187__/</url>
-  </evento>
-  <evento>
-    <nombre>Taichung Futuro – Taipower</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Liga Premier</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728921717__/</url>
-  </evento>
-  <evento>
-    <nombre>Champasak Avenir – Army</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Laos. Liga Premier</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766161045_champasak_avenir_army/</url>
-  </evento>
-  <evento>
-    <nombre>Ezra – Luang Prabang United</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Laos. Liga Premier</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766161046_ezra_luang_prabang_united/</url>
-  </evento>
-  <evento>
-    <nombre>Namtha United – Chanthabouly</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Laos. Liga Premier</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766161047_namtha_united_chanthabouly/</url>
-  </evento>
-  <evento>
-    <nombre>Hanthawaddy United – Ayeyawady United</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Myanmar. National League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776604641__/</url>
-  </evento>
-  <evento>
-    <nombre>Sirvan – Samkir</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyan. 2 Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772933212_sirvan_samkir/</url>
-  </evento>
-  <evento>
-    <nombre>Marathon – Dynamo</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyan. 2 Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772933215_marathon_dynamo/</url>
-  </evento>
-  <evento>
-    <nombre>Hypers – Seki</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Azerbaiyan. 2 Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772933217_hypers_seki/</url>
-  </evento>
-  <evento>
     <nombre>Spartak Varna – Dobrudzha</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Bulgaria. Copa</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>12:00</hora>
     <url>https://livetv.sx/es/eventinfo/729214598__/</url>
-  </evento>
-  <evento>
-    <nombre>Kudrivka U21 – Shahter Doneck do 21</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Premier League Sub-21</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766161049_kudrivka_u21_shahter_doneck_do_21/</url>
-  </evento>
-  <evento>
-    <nombre>Livyi Bereg U21 – Dynamo Kiev U21</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Premier League Sub-21</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766161050_livyi_bereg_u21_dynamo_kiev_u21/</url>
-  </evento>
-  <evento>
-    <nombre>LNZ U21 – Bukovina U21</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Ucrania. Premier League Sub-21</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/766161051_lnz_u21_bukovina_u21/</url>
   </evento>
   <evento>
     <nombre>Tainan City – Tatung</nombre>
@@ -393,12 +881,28 @@
     <url>https://livetv.sx/es/eventinfo/729298330__/</url>
   </evento>
   <evento>
+    <nombre>Apollon Kalamarias – AEL</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Super League 2</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>12:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779480750__/</url>
+  </evento>
+  <evento>
     <nombre>Kocaelispor – Genclerbirligi</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Turquía. Superliga</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>12:30</hora>
     <url>https://livetv.sx/es/eventinfo/729298376__/</url>
+  </evento>
+  <evento>
+    <nombre>Varzim – Pacos de Ferreira</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Liga 3</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779502342__/</url>
   </evento>
   <evento>
     <nombre>Poblense – Elche Ilicitano</nombre>
@@ -473,6 +977,14 @@
     <url>https://livetv.sx/es/eventinfo/729373302__/</url>
   </evento>
   <evento>
+    <nombre>PAOK (M) –  OFI (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Mujeres. Super League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779514789__/</url>
+  </evento>
+  <evento>
     <nombre>Taichung Rock – AC Taipei</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Taiwán. Liga Premier</competicion>
@@ -537,6 +1049,22 @@
     <url>https://livetv.sx/es/eventinfo/729453204__/</url>
   </evento>
   <evento>
+    <nombre>Borneo – Persebaya Surabaya</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779502341__/</url>
+  </evento>
+  <evento>
+    <nombre>AEK (M) –  Asteras (M)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Mujeres. Super League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779518759__/</url>
+  </evento>
+  <evento>
     <nombre>Qarabag – Zira</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Azerbaiyán. Premier League</competicion>
@@ -593,6 +1121,22 @@
     <url>https://livetv.sx/es/eventinfo/729574877__/</url>
   </evento>
   <evento>
+    <nombre>Balikesirspor – Karsiyaka</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. 3. Lig. Grupo 2</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779502346__/</url>
+  </evento>
+  <evento>
+    <nombre>Simulcast</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Alemania. 2 Bundesliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779489298_simulcast/</url>
+  </evento>
+  <evento>
     <nombre>Anderlecht – Charleroi</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Bélgica. Pro League</competicion>
@@ -639,6 +1183,14 @@
     <fecha>13 de diciembre</fecha>
     <hora>14:30</hora>
     <url>https://livetv.sx/es/eventinfo/729619698__/</url>
+  </evento>
+  <evento>
+    <nombre>Panionios – Ellas Syrou</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Grecia. Super League 2</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:45</hora>
+    <url>https://livetv.sx/es/eventinfo/779480751__/</url>
   </evento>
   <evento>
     <nombre>Kalba – Al Wahda</nombre>
@@ -721,6 +1273,14 @@
     <url>https://livetv.sx/es/eventinfo/729700346__/</url>
   </evento>
   <evento>
+    <nombre>Al-Zawraa – Newroz</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>15:15</hora>
+    <url>https://livetv.sx/es/eventinfo/764805672__/</url>
+  </evento>
+  <evento>
     <nombre>Bassano – Cjarlins Muzane</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Italia. Serie D. Grupo C</competicion>
@@ -735,6 +1295,14 @@
     <fecha>13 de diciembre</fecha>
     <hora>15:30</hora>
     <url>https://livetv.sx/es/eventinfo/729783304__/</url>
+  </evento>
+  <evento>
+    <nombre>Afumati – Bihor Oradea</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rumania. Liga 2</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779502345__/</url>
   </evento>
   <evento>
     <nombre>Pergolettese – Desenzano Calvina</nombre>
@@ -807,6 +1375,14 @@
     <fecha>13 de diciembre</fecha>
     <hora>15:30</hora>
     <url>https://livetv.sx/es/eventinfo/729783130__/</url>
+  </evento>
+  <evento>
+    <nombre>Simulcast</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Austria. Bundesliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779490523_simulcast/</url>
   </evento>
   <evento>
     <nombre>RB Salzburgo – WAC</nombre>
@@ -913,20 +1489,20 @@
     <url>https://livetv.sx/es/eventinfo/729863319__/</url>
   </evento>
   <evento>
+    <nombre>Sunderland – Nottingham Forest</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/729863350__/</url>
+  </evento>
+  <evento>
     <nombre>Zeljeznicar – Radnik Bijeljina</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Bosnia y Herzegovina. Premijer liga</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>16:00</hora>
     <url>https://livetv.sx/es/eventinfo/726344887__/</url>
-  </evento>
-  <evento>
-    <nombre>Brighton – Everton</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/729863351__/</url>
   </evento>
   <evento>
     <nombre>Hajduk – Rijeka</nombre>
@@ -937,12 +1513,28 @@
     <url>https://livetv.sx/es/eventinfo/729865914__/</url>
   </evento>
   <evento>
+    <nombre>Simulcast</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Italia. Serie B</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779490765_simulcast/</url>
+  </evento>
+  <evento>
     <nombre>AVS – Portimonense</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Portugal. Segunda Liga</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>16:00</hora>
     <url>https://livetv.sx/es/eventinfo/729865171__/</url>
+  </evento>
+  <evento>
+    <nombre>Simulcast</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779490524_simulcast/</url>
   </evento>
   <evento>
     <nombre>AGF – Brabrand</nombre>
@@ -953,20 +1545,20 @@
     <url>https://livetv.sx/es/eventinfo/737391594__/</url>
   </evento>
   <evento>
-    <nombre>Erbil – Al-Naft</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/722525933__/</url>
-  </evento>
-  <evento>
     <nombre>Lincoln City – Norwich City</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Inglaterra. Championship</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>16:00</hora>
     <url>https://livetv.sx/es/eventinfo/729863407__/</url>
+  </evento>
+  <evento>
+    <nombre>Al-Sulaibikhat – Tadhamon</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Kuwait. Premier League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:20</hora>
+    <url>https://livetv.sx/es/eventinfo/779500479__/</url>
   </evento>
   <evento>
     <nombre>Maguncia 05 – Friburgo</nombre>
@@ -999,6 +1591,14 @@
     <fecha>13 de diciembre</fecha>
     <hora>16:45</hora>
     <url>https://livetv.sx/es/eventinfo/729985747__/</url>
+  </evento>
+  <evento>
+    <nombre>Guimaraes B – AD Fafe</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Liga 3</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779502343__/</url>
   </evento>
   <evento>
     <nombre>Atromitos – Olympiakos</nombre>
@@ -1145,6 +1745,14 @@
     <url>https://livetv.sx/es/eventinfo/730111650__/</url>
   </evento>
   <evento>
+    <nombre>Erbil – Al-Naft</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/722525933__/</url>
+  </evento>
+  <evento>
     <nombre>Voluntari – Dinamo de Bucarest</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Rumania. Liga 1</competicion>
@@ -1191,6 +1799,14 @@
     <fecha>13 de diciembre</fecha>
     <hora>18:00</hora>
     <url>https://livetv.sx/es/eventinfo/730196297__/</url>
+  </evento>
+  <evento>
+    <nombre>Recreativo de Huelva – Tenerife B</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>España. Segunda Federación. Grupo 4</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779510366__/</url>
   </evento>
   <evento>
     <nombre>LKS Lodz – Pogon Siedlce</nombre>
@@ -1313,14 +1929,6 @@
     <url>https://livetv.sx/es/eventinfo/730273054__/</url>
   </evento>
   <evento>
-    <nombre>Al-Zawraa – Newroz</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/764805672__/</url>
-  </evento>
-  <evento>
     <nombre>Coventry City – Aston Villa</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Inglaterra. Premier League</competicion>
@@ -1407,6 +2015,22 @@
     <fecha>13 de diciembre</fecha>
     <hora>18:30</hora>
     <url>https://livetv.sx/es/eventinfo/722525936__/</url>
+  </evento>
+  <evento>
+    <nombre>Kazma – Al-Nasr SC</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Kuwait. Premier League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>18:35</hora>
+    <url>https://livetv.sx/es/eventinfo/779500480__/</url>
+  </evento>
+  <evento>
+    <nombre>Penybont – Holyhead Hotspur</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Gales. Copa</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779505947_penybont_holyhead_hotspur/</url>
   </evento>
   <evento>
     <nombre>Nea Salamina – Olympiakos Nicosia</nombre>
@@ -1697,6 +2321,14 @@
     <url>https://livetv.sx/es/eventinfo/751696137__/</url>
   </evento>
   <evento>
+    <nombre>San Luis – Antofagasta</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Chile. Primera B</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>01:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779502347__/</url>
+  </evento>
+  <evento>
     <nombre>Santa Fe – Atl Bucaramanga</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Colombia. Primera A</competicion>
@@ -1719,6 +2351,22 @@
     <fecha>14 de diciembre</fecha>
     <hora>04:07</hora>
     <url>https://livetv.sx/es/eventinfo/758643647__/</url>
+  </evento>
+  <evento>
+    <nombre>Yangon Utd – Shan Utd</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Myanmar. National League</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779169087__/</url>
+  </evento>
+  <evento>
+    <nombre>Myawady – ISPE</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Myanmar. National League</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779136606__/</url>
   </evento>
   <evento>
     <nombre>Kickstart (W) – Nita FA (W)</nombre>
@@ -1825,6 +2473,14 @@
     <url>https://livetv.sx/es/eventinfo/733676178__/</url>
   </evento>
   <evento>
+    <nombre>Kuwait SC – Al-Fahaheel</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Kuwait. Premier League</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>16:20</hora>
+    <url>https://livetv.sx/es/eventinfo/779500481__/</url>
+  </evento>
+  <evento>
     <nombre>ZED – Petrojet</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Egipto. Premier League</competicion>
@@ -1895,6 +2551,14 @@
     <fecha>14 de diciembre</fecha>
     <hora>18:00</hora>
     <url>https://livetv.sx/es/eventinfo/733988085__/</url>
+  </evento>
+  <evento>
+    <nombre>Sahel – Al-Jahra</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Kuwait. Premier League</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>18:35</hora>
+    <url>https://livetv.sx/es/eventinfo/779500482__/</url>
   </evento>
   <evento>
     <nombre>Kifisia FC – OFI</nombre>
@@ -3041,6 +3705,14 @@
     <url>https://livetv.sx/es/eventinfo/745761495__/</url>
   </evento>
   <evento>
+    <nombre>Sídney – Perth Glory</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. A-League</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>10:40</hora>
+    <url>https://livetv.sx/es/eventinfo/747726361__/</url>
+  </evento>
+  <evento>
     <nombre>Ingolstadt – Grizzlys Wolfsburgo</nombre>
     <deporte>Hockey</deporte>
     <competicion>Alemania. DEL</competicion>
@@ -3081,12 +3753,12 @@
     <url>https://livetv.sx/es/eventinfo/730111753__/</url>
   </evento>
   <evento>
-    <nombre>Augsburgo – Iserlohn Roosters</nombre>
+    <nombre>Adler Mannheim – Núremberg</nombre>
     <deporte>Hockey</deporte>
     <competicion>Alemania. DEL</competicion>
     <fecha>13 de diciembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/730512211__/</url>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/730111754__/</url>
   </evento>
   <evento>
     <nombre>Carolina – Boston</nombre>
@@ -3121,38 +3793,6 @@
     <url>https://livetv.sx/es/eventinfo/731649738__/</url>
   </evento>
   <evento>
-    <nombre>Sibirskie Snaypery – Omskiye Yastreby</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728627215__/</url>
-  </evento>
-  <evento>
-    <nombre>Gornyak Uchaly – Yuzhny Ural</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728921404__/</url>
-  </evento>
-  <evento>
-    <nombre>JHC Molot – Tolpar</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728921473__/</url>
-  </evento>
-  <evento>
-    <nombre>Hungría U18 (M) – República Checa U18 (M)</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Mujeres. Torneo amistoso. Selecciones</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/769514872_hungary_u18_w_czech_republic_u18_w/</url>
-  </evento>
-  <evento>
     <nombre>Reaktor – AKM-Junior</nombre>
     <deporte>Hockey</deporte>
     <competicion>Rusia. MHL</competicion>
@@ -3183,46 +3823,6 @@
     <fecha>13 de diciembre</fecha>
     <hora>12:00</hora>
     <url>https://livetv.sx/es/eventinfo/729216329__/</url>
-  </evento>
-  <evento>
-    <nombre>Belarus U18 – Dynamo-Olimpik</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776237559_belarus_u18_dynamo_olimpik/</url>
-  </evento>
-  <evento>
-    <nombre>Junior – Belarus U17</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776237560_junior_belarus_u17/</url>
-  </evento>
-  <evento>
-    <nombre>Rysi – Medvedi</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776237561_rysi_medvedi/</url>
-  </evento>
-  <evento>
-    <nombre>Dneprovskiye Lvy – Loko</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776237562_dneprovskiye_lvy_loko/</url>
-  </evento>
-  <evento>
-    <nombre>Yastreby – Zubry</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776237563_yastreby_zubry/</url>
   </evento>
   <evento>
     <nombre>AKM – Yugra</nombre>
@@ -3279,14 +3879,6 @@
     <fecha>13 de diciembre</fecha>
     <hora>13:00</hora>
     <url>https://livetv.sx/es/eventinfo/729216328__/</url>
-  </evento>
-  <evento>
-    <nombre>Belstal – Neftekhimik</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776237565_belstal_neftekhimik/</url>
   </evento>
   <evento>
     <nombre>Farjestad (M) –  Djurgarden (M)</nombre>
@@ -3353,6 +3945,14 @@
     <url>https://livetv.sx/es/eventinfo/774938194__/</url>
   </evento>
   <evento>
+    <nombre>Slovan – Zilina</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:15</hora>
+    <url>https://livetv.sx/es/eventinfo/779582256__/</url>
+  </evento>
+  <evento>
     <nombre>Suiza – Finlandia</nombre>
     <deporte>Hockey</deporte>
     <competicion>Euro Tour</competicion>
@@ -3361,20 +3961,20 @@
     <url>https://livetv.sx/es/eventinfo/729986076__/</url>
   </evento>
   <evento>
+    <nombre>Martin – Detva</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. 1. Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779582255__/</url>
+  </evento>
+  <evento>
     <nombre>Froelunda (M) –  SDE (M)</nombre>
     <deporte>Hockey</deporte>
     <competicion>Suecia. Mujeres. SDHL</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>17:00</hora>
     <url>https://livetv.sx/es/eventinfo/775946592__/</url>
-  </evento>
-  <evento>
-    <nombre>Adler Mannheim – Núremberg</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Alemania. DEL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/730111754__/</url>
   </evento>
   <evento>
     <nombre>Zeytinburnu – Buzadam</nombre>
@@ -3393,12 +3993,36 @@
     <url>https://livetv.sx/es/eventinfo/777892910__/</url>
   </evento>
   <evento>
+    <nombre>Augsburgo – Iserlohn Roosters</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Alemania. DEL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/730512211__/</url>
+  </evento>
+  <evento>
     <nombre>Halifax Mooseheads – Saint John Sea Dogs</nombre>
     <deporte>Hockey</deporte>
     <competicion>Canadá. QMJHL</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>20:00</hora>
     <url>https://livetv.sx/es/eventinfo/730512993__/</url>
+  </evento>
+  <evento>
+    <nombre>Hamilton Havoc (M) –  Ottawa (M)</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. Mujeres. NWHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779585802__/</url>
+  </evento>
+  <evento>
+    <nombre>Minnesota (M) –  Seattle Torrent (M)</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. Mujeres. NWHL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779585803__/</url>
   </evento>
   <evento>
     <nombre>Sherbrooke Phoenix – Shawinigan Cataractes</nombre>
@@ -4825,6 +5449,22 @@
     <url>https://livetv.sx/es/eventinfo/746710134__/</url>
   </evento>
   <evento>
+    <nombre>Nomad – Saryarka</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Kazajistán. Campeonato</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>11:00</hora>
+    <url>https://livetv.sx/es/eventinfo/747779157__/</url>
+  </evento>
+  <evento>
+    <nombre>Irbis – Avto</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/747932344__/</url>
+  </evento>
+  <evento>
     <nombre>Joventut – Obradoiro</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>España. Liga ACB</competicion>
@@ -4905,86 +5545,6 @@
     <url>https://livetv.sx/es/eventinfo/730924180__/</url>
   </evento>
   <evento>
-    <nombre>Adelaide 36ers – Sydney Kings</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728317784__/</url>
-  </evento>
-  <evento>
-    <nombre>Nagoya Diamond Dolphins – Saga Ballooners</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>06:05</hora>
-    <url>https://livetv.sx/es/eventinfo/766389334__/</url>
-  </evento>
-  <evento>
-    <nombre>Altiri Chiba – Sendai 89ers</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>07:05</hora>
-    <url>https://livetv.sx/es/eventinfo/766389335__/</url>
-  </evento>
-  <evento>
-    <nombre>SE Melbourne Phoenix – Perth Wildcats</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/728625208__/</url>
-  </evento>
-  <evento>
-    <nombre>San-en NeoPhoenix – Gunma Crane Thunders</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>08:05</hora>
-    <url>https://livetv.sx/es/eventinfo/766389336__/</url>
-  </evento>
-  <evento>
-    <nombre>Alvark Tokyo – Levanga Hokkaido</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Japón. B1.League</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>08:05</hora>
-    <url>https://livetv.sx/es/eventinfo/766389337__/</url>
-  </evento>
-  <evento>
-    <nombre>Perth Lynx (M) –  Tasmania Jewels (M)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. Mujeres. WNBL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776311428__/</url>
-  </evento>
-  <evento>
-    <nombre>Yankey Ark – Taoyuan Pauian Pilots</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Taiwán. P. League+</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/759571555_yankey_ark_taoyuan_pauian_pilots/</url>
-  </evento>
-  <evento>
-    <nombre>Formosa Dreamers – Taipei Taishin Mars</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Taiwán. TPBL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/759571559_formosa_dreamers_taipei_taishin_mars/</url>
-  </evento>
-  <evento>
-    <nombre>Dubai – Iliria</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Liga del Adriático</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/730347673__/</url>
-  </evento>
-  <evento>
     <nombre>Levharti Chomutov (M) –  DSK Brandys (M)</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>República Checa. Mujeres. ZBL</competicion>
@@ -5049,6 +5609,14 @@
     <url>https://livetv.sx/es/eventinfo/774046274__/</url>
   </evento>
   <evento>
+    <nombre>Milán – Reggiana</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Italia. Lega Basket</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779561342__/</url>
+  </evento>
+  <evento>
     <nombre>Barsy 2 – Tobol</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Kazajistán. Liga Nacional</competicion>
@@ -5063,30 +5631,6 @@
     <fecha>13 de diciembre</fecha>
     <hora>13:00</hora>
     <url>https://livetv.sx/es/eventinfo/773062374__/</url>
-  </evento>
-  <evento>
-    <nombre>Aris (W) – Panseraikos (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/759568891_aris_w_panseraikos_w/</url>
-  </evento>
-  <evento>
-    <nombre>Proteas Voulas (W) – Kavala (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/759568892_proteas_voulas_w_kavala_w/</url>
-  </evento>
-  <evento>
-    <nombre>Frankivsk-Prykarpattia (W) – Budivelnyk (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Ucrania. Mujeres. Superliga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>13:15</hora>
-    <url>https://livetv.sx/es/eventinfo/766150180_frankivsk_prykarpattia_w_budivelnyk_w/</url>
   </evento>
   <evento>
     <nombre>Cadi La Seu (M) –  Zaragoza (M)</nombre>
@@ -5281,6 +5825,14 @@
     <url>https://livetv.sx/es/eventinfo/769538720_radivoj_korac_w_spartak_subotica_w/</url>
   </evento>
   <evento>
+    <nombre>Rokiskis (W) – Liepajas Papirs/LSSS (W)</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Lituania. Mujeres. LMKL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779536921_rokiskis_w_liepajas_papirs_lsss_w/</url>
+  </evento>
+  <evento>
     <nombre>Panathinaikos – Iraklis</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Grecia. GBL</competicion>
@@ -5311,6 +5863,22 @@
     <fecha>13 de diciembre</fecha>
     <hora>16:00</hora>
     <url>https://livetv.sx/es/eventinfo/729863562__/</url>
+  </evento>
+  <evento>
+    <nombre>Lugano – Grasshopper Cyrih</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Suiza. NLB</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779532493_lugano_grasshopper_cyrih/</url>
+  </evento>
+  <evento>
+    <nombre>Aris (W) – Panseraikos (W)</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Grecia. Mujeres. A1 Ethniki</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/759568891_aris_w_panseraikos_w/</url>
   </evento>
   <evento>
     <nombre>Bourges (M) –  BLMA Montpellier (M)</nombre>
@@ -5431,6 +5999,14 @@
     <fecha>13 de diciembre</fecha>
     <hora>18:00</hora>
     <url>https://livetv.sx/es/eventinfo/773454145__/</url>
+  </evento>
+  <evento>
+    <nombre>Maccabi Bnot Ashdod (M) –  Elitzur Holon (M)</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Israel. Mujeres. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779548015__/</url>
   </evento>
   <evento>
     <nombre>Zadar – Viena</nombre>
@@ -5577,6 +6153,14 @@
     <url>https://livetv.sx/es/eventinfo/730375880__/</url>
   </evento>
   <evento>
+    <nombre>Virtus Bolonia – Udine</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Italia. Lega Basket</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>19:15</hora>
+    <url>https://livetv.sx/es/eventinfo/779548071__/</url>
+  </evento>
+  <evento>
     <nombre>Partizan – Spartak Subotica</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Liga del Adriático</competicion>
@@ -5593,6 +6177,14 @@
     <url>https://livetv.sx/es/eventinfo/759919386_world_tour_rio_de_janeiro/</url>
   </evento>
   <evento>
+    <nombre>Bonn 3x3 – Amberes</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779471158_bonn_3x3_antwerp/</url>
+  </evento>
+  <evento>
     <nombre>Ironi Ramat Gan – Maccabi T-A</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Israel. Ligat Ha'Al</competicion>
@@ -5607,6 +6199,54 @@
     <fecha>13 de diciembre</fecha>
     <hora>21:00</hora>
     <url>https://livetv.sx/es/eventinfo/776230936__/</url>
+  </evento>
+  <evento>
+    <nombre>Toronto 3x3 – DeQing</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779471159_toronto_3x3_deqing/</url>
+  </evento>
+  <evento>
+    <nombre>Leicester Riders (M) –  Caledonia Gladiators (M)</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Reino Unido. Mujeres. WBBL</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779539136__/</url>
+  </evento>
+  <evento>
+    <nombre>Ub 3x3 – Liman 3x3</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/779471160_ub_3x3_liman_3x3/</url>
+  </evento>
+  <evento>
+    <nombre>Amsterdam 3x3 – Shanghái 3x3</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/779471162_amsterdam_3x3_shanghai_3x3/</url>
+  </evento>
+  <evento>
+    <nombre>Valley Suns – Stockton Kings</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>NBA. G League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>23:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779061517__/</url>
+  </evento>
+  <evento>
+    <nombre>Iowa Wolves – Grand Rapids Gold</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>NBA. G League</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>23:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778949174__/</url>
   </evento>
   <evento>
     <nombre>World Tour, Rio de Janeiro</nombre>
@@ -5873,6 +6513,14 @@
     <url>https://livetv.sx/es/eventinfo/735401517__/</url>
   </evento>
   <evento>
+    <nombre>Austin Spurs – Texas Legends</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>NBA. G League</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>03:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778949196__/</url>
+  </evento>
+  <evento>
     <nombre>Houston – Nueva York</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>No especificado</competicion>
@@ -5895,6 +6543,14 @@
     <fecha>15 de diciembre</fecha>
     <hora>04:00</hora>
     <url>https://livetv.sx/es/eventinfo/735548930__/</url>
+  </evento>
+  <evento>
+    <nombre>Capitanes – Memphis Hustle</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>NBA. G League</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>04:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778949211__/</url>
   </evento>
   <evento>
     <nombre>LA Lakers – Nueva Orleans</nombre>
@@ -6857,6 +7513,102 @@
     <url>https://livetv.sx/es/eventinfo/746699007__/</url>
   </evento>
   <evento>
+    <nombre>NZ Breakers – Tasmania JackJumpers</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. NBL</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>08:30</hora>
+    <url>https://livetv.sx/es/eventinfo/747393054__/</url>
+  </evento>
+  <evento>
+    <nombre>Road Warriors – TNT Tropang Giga</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Filipinas. PBA Governors' Cup</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/773299653__/</url>
+  </evento>
+  <evento>
+    <nombre>Tianjin Pioneers – Beijing Ducks</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/748173208__/</url>
+  </evento>
+  <evento>
+    <nombre>Shanxi Loongs – Jilin Northeast Tigers</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/748173209__/</url>
+  </evento>
+  <evento>
+    <nombre>Shandong Kirin – Guangzhou</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/748173210__/</url>
+  </evento>
+  <evento>
+    <nombre>Qingdao Eagles – Shenzhen Aviators</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/748173211__/</url>
+  </evento>
+  <evento>
+    <nombre>Nanjing Monkey Kings – Shanghai Sharks</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/748173212__/</url>
+  </evento>
+  <evento>
+    <nombre>Jiangsu Dragons – Liaoning Flying Leopards</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>18 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/748173213__/</url>
+  </evento>
+  <evento>
+    <nombre>Tallon Griekspoor – Alexander Blockx</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779475476_tallon_griekspoor_alexander_blockx/</url>
+  </evento>
+  <evento>
+    <nombre>Felix Auger-Aliassime – Ugo Humbert</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779475478_felix_auger_aliassime_ugo_humbert/</url>
+  </evento>
+  <evento>
+    <nombre>Brandon Nakashima – Holger Vitus Nodskov Rune</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>16:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779475480_brandon_nakashima_holger_vitus_nodskov_rune/</url>
+  </evento>
+  <evento>
+    <nombre>Andrey Rublev – Leo Borg</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779475482_andrey_rublev_leo_borg/</url>
+  </evento>
+  <evento>
     <nombre>Martin Landaluce – Darwin Blanch</nombre>
     <deporte>Tenis</deporte>
     <competicion>ATP Next Gen Finals. Milán</competicion>
@@ -6865,27 +7617,27 @@
     <url>https://livetv.sx/es/eventinfo/777851567__/</url>
   </evento>
   <evento>
-    <nombre>Yaroslav Demin – Matthew Dellavedova</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502402__/</url>
-  </evento>
-  <evento>
     <nombre>James Kent Trotter – Amit Vales</nombre>
     <deporte>Tenis</deporte>
     <competicion>ATP Challenger. Nonthaburi 4</competicion>
     <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
+    <hora>08:00</hora>
     <url>https://livetv.sx/es/eventinfo/776502403__/</url>
+  </evento>
+  <evento>
+    <nombre>Florent Bax – Thijs Boogaard</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>08:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502406__/</url>
   </evento>
   <evento>
     <nombre>Karan Singh – Robert Strombachs</nombre>
     <deporte>Tenis</deporte>
     <competicion>ATP Challenger. Nonthaburi 4</competicion>
     <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
+    <hora>09:30</hora>
     <url>https://livetv.sx/es/eventinfo/776502404__/</url>
   </evento>
   <evento>
@@ -6893,56 +7645,8 @@
     <deporte>Tenis</deporte>
     <competicion>ATP Challenger. Nonthaburi 4</competicion>
     <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
+    <hora>09:30</hora>
     <url>https://livetv.sx/es/eventinfo/776502405__/</url>
-  </evento>
-  <evento>
-    <nombre>Florent Bax – Thijs Boogaard</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502406__/</url>
-  </evento>
-  <evento>
-    <nombre>Hiroki Moriya – Maximus Jones</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502407__/</url>
-  </evento>
-  <evento>
-    <nombre>Max Purcell – Oleg Prihodko</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502408__/</url>
-  </evento>
-  <evento>
-    <nombre>Jie Cui – Kasidit Samrej</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502409__/</url>
-  </evento>
-  <evento>
-    <nombre>Mitsuki Wei Kang Leong – Pawit Sornlaksup</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502410__/</url>
-  </evento>
-  <evento>
-    <nombre>Ognjen Milic – Moerani Bouzige</nombre>
-    <deporte>Tenis</deporte>
-    <competicion>ATP Challenger. Nonthaburi 4</competicion>
-    <fecha>14 de diciembre</fecha>
-    <hora>06:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776502411__/</url>
   </evento>
   <evento>
     <nombre>Amandine Monnot (M) –  Jessika Ponchet (M)</nombre>
@@ -7169,6 +7873,54 @@
     <url>https://livetv.sx/es/eventinfo/775929375__/</url>
   </evento>
   <evento>
+    <nombre>Yaroslav Demin – Matthew Dellavedova</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502402__/</url>
+  </evento>
+  <evento>
+    <nombre>Hiroki Moriya – Maximus Jones</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502407__/</url>
+  </evento>
+  <evento>
+    <nombre>Max Purcell – Oleg Prihodko</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502408__/</url>
+  </evento>
+  <evento>
+    <nombre>Jie Cui – Kasidit Samrej</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502409__/</url>
+  </evento>
+  <evento>
+    <nombre>Mitsuki Wei Kang Leong – Pawit Sornlaksup</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502410__/</url>
+  </evento>
+  <evento>
+    <nombre>Ognjen Milic – Moerani Bouzige</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>ATP Challenger. Nonthaburi 4</competicion>
+    <fecha>15 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776502411__/</url>
+  </evento>
+  <evento>
     <nombre>Villanueva / Dutra da Silva – Braga / Braga</nombre>
     <deporte>Tenis</deporte>
     <competicion>ATP Challenger. Blumenau. Doubles</competicion>
@@ -7265,44 +8017,12 @@
     <url>https://livetv.sx/es/eventinfo/730757915__/</url>
   </evento>
   <evento>
-    <nombre>Fujian – Pekín</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>China. CVL</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>09:30</hora>
-    <url>https://livetv.sx/es/eventinfo/778313269__/</url>
-  </evento>
-  <evento>
-    <nombre>Rys-DYSSH (W) – Bukovynka (W)</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Ucrania. Mujeres. Superliga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/769372010_rys_dyssh_w_bukovynka_w/</url>
-  </evento>
-  <evento>
     <nombre>Kuzeyboru (M) –  Fenerbahce (M)</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Turquía. Mujeres. Sultanlar Ligi</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>12:00</hora>
     <url>https://livetv.sx/es/eventinfo/729216603__/</url>
-  </evento>
-  <evento>
-    <nombre>Lokomotiv 1945 – Security Police-ZUNU-Dynamo</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/769373181_lokomotiv_1945_security_police_zunu_dynamo/</url>
-  </evento>
-  <evento>
-    <nombre>Podillya Khmelnytskyi – Burevesnik</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Ucrania. Superliga</competicion>
-    <fecha>13 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/769373182_podillya_khmelnytskyi_burevesnik/</url>
   </evento>
   <evento>
     <nombre>Guangdong – Jiangsu</nombre>
@@ -7313,12 +8033,28 @@
     <url>https://livetv.sx/es/eventinfo/778841056__/</url>
   </evento>
   <evento>
+    <nombre>Dinamo Krasnodar (M) –  Uralochka-NTMK (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Rusia. Mujeres. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779608087__/</url>
+  </evento>
+  <evento>
     <nombre>Halkbank – Gaziantep</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Turquía. Efeler Ligi</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>15:00</hora>
     <url>https://livetv.sx/es/eventinfo/726347076__/</url>
+  </evento>
+  <evento>
+    <nombre>Irtysh Kazkhrome (M) –  Karaganda (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Kazajistán. Mujeres. Liga Nacional</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779204199__/</url>
   </evento>
   <evento>
     <nombre>Besiktas (M) –  Ilbank (M)</nombre>
@@ -7367,6 +8103,30 @@
     <fecha>13 de diciembre</fecha>
     <hora>16:30</hora>
     <url>https://livetv.sx/es/eventinfo/729946344__/</url>
+  </evento>
+  <evento>
+    <nombre>Braga (M) –  Leixoes (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Portugal. Mujeres. A1</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779521792__/</url>
+  </evento>
+  <evento>
+    <nombre>Sporting (M) –  Fiaes (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Portugal. Mujeres. A1</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779608085__/</url>
+  </evento>
+  <evento>
+    <nombre>Marina Kastela (M) –  Brda (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Croacia. Mujeres. Superliga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779608088__/</url>
   </evento>
   <evento>
     <nombre>Horde (W) – Leschede (W)</nombre>
@@ -7497,6 +8257,22 @@
     <url>https://livetv.sx/es/eventinfo/730348811__/</url>
   </evento>
   <evento>
+    <nombre>Power Volley – Piacenza</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Serie A</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779608083__/</url>
+  </evento>
+  <evento>
+    <nombre>Benfica (M) –  Kairos (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Portugal. Mujeres. A1</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779608086__/</url>
+  </evento>
+  <evento>
     <nombre>Roma (M) –  Narconon Melendugno (M)</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Italia. Mujeres. Serie A2</competicion>
@@ -7505,12 +8281,36 @@
     <url>https://livetv.sx/es/eventinfo/778254661__/</url>
   </evento>
   <evento>
+    <nombre>Porto Viro – Lagonegro</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Portugal. A1</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779603623_porto_viro_lagonegro/</url>
+  </evento>
+  <evento>
     <nombre>Consolini Volley (M) –  Vallefoglia (M)</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Italia. Mujeres. Serie A</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>19:00</hora>
     <url>https://livetv.sx/es/eventinfo/774205143__/</url>
+  </evento>
+  <evento>
+    <nombre>Trentino – Monza</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Serie A</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779608084__/</url>
+  </evento>
+  <evento>
+    <nombre>Tent Obrenovac (M) –  Estrella Roja (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Serbia. Mujeres. Super Liga</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779200546__/</url>
   </evento>
   <evento>
     <nombre>Scuola Grottazzolina – Reggio Emilia</nombre>
@@ -7529,6 +8329,14 @@
     <url>https://livetv.sx/es/eventinfo/772764832_sonder_rosario_waiwen/</url>
   </evento>
   <evento>
+    <nombre>Hapoel Rehovot – Ashdod</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Israel. Liga Premier</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>20:10</hora>
+    <url>https://livetv.sx/es/eventinfo/779603631_hapoel_rehovot_ashdod/</url>
+  </evento>
+  <evento>
     <nombre>Estrella Roja – Radnicki</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Serbia. Superliga</competicion>
@@ -7537,12 +8345,28 @@
     <url>https://livetv.sx/es/eventinfo/722678272__/</url>
   </evento>
   <evento>
+    <nombre>Volei Bauru (M) –  Osasco (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Mujeres. Campeonato Mundial de Clubes</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/779369928__/</url>
+  </evento>
+  <evento>
     <nombre>Monteros – Ciudad</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Argentina. Copa ACLAV</competicion>
     <fecha>13 de diciembre</fecha>
     <hora>23:00</hora>
     <url>https://livetv.sx/es/eventinfo/772764833_monteros_ciudad/</url>
+  </evento>
+  <evento>
+    <nombre>Eczacibasi (M) –  Vakifbank (M)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Mujeres. Campeonato Mundial de Clubes</competicion>
+    <fecha>14 de diciembre</fecha>
+    <hora>00:55</hora>
+    <url>https://livetv.sx/es/eventinfo/779369929__/</url>
   </evento>
   <evento>
     <nombre>River Plate – Boca Juniors</nombre>
@@ -7719,5 +8543,21 @@
     <fecha>17 de diciembre</fecha>
     <hora>21:30</hora>
     <url>https://livetv.sx/es/eventinfo/745679602__/</url>
+  </evento>
+  <evento>
+    <nombre>Eurocopa</nombre>
+    <deporte>Deporte_9</deporte>
+    <competicion>Campeonato Europeo</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779539966_european_championship/</url>
+  </evento>
+  <evento>
+    <nombre>Eurocopa</nombre>
+    <deporte>Deporte_9</deporte>
+    <competicion>Campo a través</competicion>
+    <fecha>13 de diciembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/779543576_european_championship/</url>
   </evento>
 </eventos>
