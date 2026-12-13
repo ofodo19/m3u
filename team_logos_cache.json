@@ -51,6 +51,10 @@
 "logo": "",
 "ts": 1797141556
 },
+"football|monaco": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/exjf5l1678808044.png",
+"ts": 1797162008
+},
 "football|noia portus apostoli": {
 "logo": "",
 "ts": 1797159831
@@ -79,6 +83,10 @@
 "logo": "",
 "ts": 1797141556
 },
+"football|rennes": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png",
+"ts": 1797162008
+},
 "football|river plate": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/03dmi31645539717.png",
 "ts": 1797141556
@@ -90,6 +98,10 @@
 "football|stoke city": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png",
 "ts": 1797087777
+},
+"football|sur seeds el ejido fs": {
+"logo": "",
+"ts": 1797162008
 },
 "football|thailand u19": {
 "logo": "",
@@ -115,12 +127,40 @@
 "logo": "",
 "ts": 1797087777
 },
+"hockey|sporting": {
+"logo": "",
+"ts": 1797162008
+},
+"rugby|delta": {
+"logo": "",
+"ts": 1797162008
+},
+"rugby|dhl stormers": {
+"logo": "",
+"ts": 1797162008
+},
+"rugby|gloucester rugby": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/v9unxi1536943971.png",
+"ts": 1797162008
+},
 "rugby|lions": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/6y804o1649010370.png",
 "ts": 1797087777
 },
+"rugby|lusitanos": {
+"logo": "",
+"ts": 1797162008
+},
+"rugby|racing 92": {
+"logo": "",
+"ts": 1797162008
+},
 "rugby|stade toulousain": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/z7pjfg1622926113.png",
 "ts": 1797087777
+},
+"rugby|ubb": {
+"logo": "",
+"ts": 1797162008
 }
 }
