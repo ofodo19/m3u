@@ -87,5 +87,51 @@ class TimeAndStreams(unittest.TestCase):
         self.assertEqual(s["headers"], {"User-Agent": "UA/1", "Referer": "https://r.test/"})
 
 
+class StaleGuard(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.tmp = Path(tempfile.mkdtemp())
+        self._root = agg.ROOT
+        agg.ROOT = self.tmp
+
+    def tearDown(self):
+        agg.ROOT = self._root
+
+    def write_log(self, name, *lines):
+        (self.tmp / name).write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    def test_log_last_run_uses_last_dated_line(self):
+        self.write_log("lista_fancode.log",
+                       "2026-10-23 22:40:00,001 [INFO] start",
+                       "2026-10-23 22:50:31,170 [INFO] done",
+                       "trailing line without a date")
+        ts = agg.log_last_run(self.tmp / "lista_fancode.log")
+        self.assertEqual(ts, datetime(2026, 10, 23, 22, 50, 31, tzinfo=timezone.utc))
+
+    def test_live_only_source_goes_stale_after_3_hours(self):
+        self.write_log("lista_fancode.log", "2026-12-11 16:00:00,000 [INFO] done")
+        age, limit, stale = agg.source_freshness("fancode", NOW)   # NOW = 20:34 -> 4.6h old
+        self.assertEqual(limit, 3)
+        self.assertTrue(stale)
+        recent = datetime(2026, 12, 11, 17, 0, tzinfo=timezone.utc)  # 1h old
+        self.assertFalse(agg.source_freshness("fancode", recent)[2])
+
+    def test_timed_source_tolerates_a_day(self):
+        self.write_log("lista_sportsonline.log", "2026-12-10 21:00:00,000 [INFO] done")  # ~23.5h old
+        age, limit, stale = agg.source_freshness("sportsonline", NOW)
+        self.assertEqual(limit, 36)
+        self.assertFalse(stale)
+
+    def test_unknown_age_is_not_stale(self):
+        self.assertEqual(agg.source_freshness("streamed", NOW)[2], False)   # no log file at all
+
+    def test_ppv_token_expiry(self):
+        past = "https://x.test/secure/tok/1796947200/1796976000/index.m3u8"   # ends 2026-12-11 08:00 UTC
+        future = "https://x.test/secure/tok/1797000000/1797100000/index.m3u8"
+        self.assertTrue(agg.ppv_token_expired(past, NOW))
+        self.assertFalse(agg.ppv_token_expired(future, NOW))
+        self.assertFalse(agg.ppv_token_expired("https://x.test/live/index.m3u8", NOW))
+
+
 if __name__ == "__main__":
     unittest.main()

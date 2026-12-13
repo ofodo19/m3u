@@ -62,6 +62,71 @@ SOURCE_PRIORITY = {
     "ak47": 6, "playtorrio": 7,
 }
 
+# --------------------------------------------------------------------------- stale-source guard
+# A source list that stopped refreshing must not keep showing old matches as "live".
+# Freshness comes from the last timestamp in the scraper's own log (mtime is useless on CI
+# checkouts). Sources whose entries carry a real kick-off time can tolerate an older list;
+# "live-only" sources (no kick-off time, listed = on air now) cannot.
+SOURCE_LOGS = {
+    "rbtv": "lista_rbtv_futbol.log",
+    "sportsonline": "lista_sportsonline.log",
+    "streamed": "lista_streamed.log",
+    "ppv": "lista_ppv.log",
+    "fancode": "lista_fancode.log",
+    "ak47": "lista_ak47sports.log",
+}
+MAX_AGE_HOURS_TIMED = 36      # rbtv, sportsonline, streamed, playtorrio
+MAX_AGE_HOURS_LIVE_ONLY = 3   # fancode, ppv, ak47
+LIVE_ONLY_SOURCES = {"fancode", "ppv", "ak47"}
+LOG_TS_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2})")
+PPV_WINDOW_RE = re.compile(r"/(\d{10})/(\d{10})(?:/|$)")
+
+
+def log_last_run(path: Path) -> Optional[datetime]:
+    """Timestamp (UTC) of the last dated line in a scraper log, or None."""
+    if not path.exists():
+        return None
+    try:
+        lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
+    except OSError:
+        return None
+    for line in reversed(lines):
+        m = LOG_TS_RE.match(line.strip())
+        if m:
+            try:
+                return datetime.strptime(f"{m.group(1)} {m.group(2)}", "%Y-%m-%d %H:%M:%S").replace(tzinfo=UTC)
+            except ValueError:
+                return None
+    return None
+
+
+def source_freshness(source: str, now: datetime) -> tuple:
+    """-> (age_hours or None, max_hours, stale?)  Unknown age is never treated as stale."""
+    max_h = MAX_AGE_HOURS_LIVE_ONLY if source in LIVE_ONLY_SOURCES else MAX_AGE_HOURS_TIMED
+    ts = None
+    if source == "playtorrio":
+        try:
+            raw = json.loads((ROOT / "playtorrio_events.json").read_text(encoding="utf-8")).get("generated_at")
+            if raw:
+                ts = datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+                if ts.tzinfo is None:
+                    ts = ts.replace(tzinfo=UTC)
+        except (OSError, ValueError, json.JSONDecodeError):
+            ts = None
+    elif source in SOURCE_LOGS:
+        ts = log_last_run(ROOT / SOURCE_LOGS[source])
+    if ts is None:
+        return None, max_h, False
+    age_h = max((now - ts).total_seconds() / 3600.0, 0.0)
+    return age_h, max_h, age_h > max_h
+
+
+def ppv_token_expired(url: str, now: datetime) -> bool:
+    """PPV links embed their validity window (/from/until/); past `until` they are dead."""
+    m = PPV_WINDOW_RE.search(url)
+    return bool(m) and int(m.group(2)) < now.timestamp()
+
+
 # --------------------------------------------------------------------------- sport detection
 
 SPORT_RULES = [
@@ -498,6 +563,8 @@ def parse_ppv(now):
         s = make_stream(e["url"], "ppv", label="PPV", headers=e["headers"])
         if not s or not info["core"]:
             continue
+        if ppv_token_expired(s["url"], now):
+            continue  # signed link already expired
         sport = PPV_GROUPS.get(group.strip().lower()) or detect_sport(group, " ".join(info["tags"]), default="other")
         league = next((t for t in info["tags"] if t.lower() not in SPORT_WORDS), None)
         out.append(Raw(source="ppv", sport=sport, title=info["core"], league=league,
@@ -752,6 +819,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--now", help="override current time (ISO, UTC) for testing")
     ap.add_argument("--no-logos", action="store_true", help="skip TheSportsDB logo lookups")
+    ap.add_argument("--no-stale-guard", action="store_true",
+                    help="use every list even if its scraper has not run for a long time")
     ap.add_argument("--keep-untimed", action="store_true",
                     help="keep events that have no start time and are not known to be live")
     ap.add_argument("--out", default=str(OUTPUT))
@@ -759,13 +828,26 @@ def main() -> int:
     now = datetime.fromisoformat(args.now.replace("Z", "+00:00")) if args.now else datetime.now(UTC)
 
     raws = []
+    sources_status = {}
     for parser in PARSERS:
+        sid = parser.__name__.replace("parse_", "")
         try:
             got = parser(now)
         except Exception as exc:  # one broken source must never kill the whole file
             print(f"[error] {parser.__name__}: {exc!r}", file=sys.stderr)
             got = []
-        print(f"[info] {parser.__name__:<18} {len(got):>4} entries")
+        age_h, max_h, stale = source_freshness(sid, now)
+        status = {"entries": len(got), "age_hours": None if age_h is None else round(age_h, 1),
+                  "max_age_hours": max_h, "used": True}
+        if stale and not args.no_stale_guard:
+            status["used"] = False
+            status["reason"] = f"stale: list last refreshed {age_h:.1f}h ago (limit {max_h}h)"
+            print(f"[stale] {sid:<14} {len(got):>4} entries ignored - last refreshed {age_h:.1f}h ago (limit {max_h}h)")
+            got = []
+        else:
+            age_txt = "age unknown" if age_h is None else f"{age_h:.1f}h old"
+            print(f"[info] {sid:<14} {len(got):>4} entries ({age_txt})")
+        sources_status[sid] = status
         raws.extend(got)
 
     events = [build_event(g) for g in merge(raws)]
@@ -791,6 +873,7 @@ def main() -> int:
         "version": 1,
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total_events": len(kept),
+        "sources": sources_status,
         "events": kept,
     }
     Path(args.out).write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
