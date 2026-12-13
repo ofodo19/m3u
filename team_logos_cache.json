@@ -1,4 +1,12 @@
 {
+"basketball|chicago bulls": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+"ts": 1797170003
+},
+"basketball|houston rockets": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+"ts": 1797170003
+},
 "basketball|memphis grizzlies": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
 "ts": 1797141556
@@ -7,9 +15,29 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
 "ts": 1797141556
 },
+"basketball|oklahoma city thunder": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+"ts": 1797170003
+},
+"basketball|toronto raptors": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+"ts": 1797170003
+},
+"football|amarante": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/oo1lqi1720941451.png",
+"ts": 1797170003
+},
+"football|benfica": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png",
+"ts": 1797170003
+},
 "football|borussia mgladbach": {
 "logo": "",
 "ts": 1797087777
+},
+"football|braga": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png",
+"ts": 1797170003
 },
 "football|catgas energia": {
 "logo": "",
@@ -30,6 +58,10 @@
 "football|elpozo murcia costa calida": {
 "logo": "",
 "ts": 1797087777
+},
+"football|farense": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/0a09qc1690493592.png",
+"ts": 1797170003
 },
 "football|hertha bsc": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/8okmtm1621593943.png",
@@ -83,6 +115,10 @@
 "logo": "",
 "ts": 1797141556
 },
+"football|red stars": {
+"logo": "",
+"ts": 1797170003
+},
 "football|rennes": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png",
 "ts": 1797162008
@@ -126,6 +162,10 @@
 "football|yeka sub city": {
 "logo": "",
 "ts": 1797087777
+},
+"hockey|porto": {
+"logo": "",
+"ts": 1797170003
 },
 "hockey|sporting": {
 "logo": "",
