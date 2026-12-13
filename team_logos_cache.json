@@ -1,4 +1,12 @@
 {
+"basketball|memphis grizzlies": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
+"ts": 1797141556
+},
+"basketball|milwaukee bucks": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+"ts": 1797141556
+},
 "football|borussia mgladbach": {
 "logo": "",
 "ts": 1797087777
@@ -15,9 +23,41 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/8okmtm1621593943.png",
 "ts": 1797087777
 },
+"football|indonesia u19": {
+"logo": "",
+"ts": 1797141556
+},
+"football|inter jp financial": {
+"logo": "",
+"ts": 1797141556
+},
+"football|mkd": {
+"logo": "",
+"ts": 1797141556
+},
+"football|pkr": {
+"logo": "",
+"ts": 1797141556
+},
+"football|quesos el hidalgo manzanares": {
+"logo": "",
+"ts": 1797141556
+},
+"football|river plate": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/03dmi31645539717.png",
+"ts": 1797141556
+},
+"football|rosario central": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/y6q1ds1769660256.png",
+"ts": 1797141556
+},
 "football|stoke city": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png",
 "ts": 1797087777
+},
+"football|thailand u19": {
+"logo": "",
+"ts": 1797141556
 },
 "football|vina albali valdepenas": {
 "logo": "",
