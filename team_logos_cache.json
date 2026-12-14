@@ -3,17 +3,33 @@
 "logo": "",
 "ts": 1797198490
 },
+"american-football|jaguars": {
+"logo": "",
+"ts": 1797241432
+},
 "american-football|rams": {
 "logo": "",
 "ts": 1797198490
+},
+"american-football|steelers": {
+"logo": "",
+"ts": 1797241432
 },
 "basketball|chicago bulls": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
 "ts": 1797170003
 },
+"basketball|cleveland cavaliers": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
+"ts": 1797241432
+},
 "basketball|houston rockets": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
 "ts": 1797170003
+},
+"basketball|la lakers": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+"ts": 1797241432
 },
 "basketball|memphis grizzlies": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/v44qp21778197640.png",
@@ -23,9 +39,17 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
 "ts": 1797141556
 },
+"basketball|new orleans pelicans": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+"ts": 1797241432
+},
 "basketball|oklahoma city thunder": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
 "ts": 1797170003
+},
+"basketball|san antonio spurs": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+"ts": 1797241432
 },
 "basketball|toronto raptors": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
@@ -34,6 +58,10 @@
 "football|amarante": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/oo1lqi1720941451.png",
 "ts": 1797170003
+},
+"football|america cali": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/lwxcn71576156105.png",
+"ts": 1797241432
 },
 "football|benfica": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png",
@@ -99,6 +127,10 @@
 "logo": "",
 "ts": 1797159831
 },
+"football|once caldas": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/nuh9kd1778085916.png",
+"ts": 1797241432
+},
 "football|perseden denpasar": {
 "logo": "",
 "ts": 1797159831
@@ -155,6 +187,10 @@
 "logo": "",
 "ts": 1797159831
 },
+"football|uts touarga w": {
+"logo": "",
+"ts": 1797241432
+},
 "football|vina albali valdepenas": {
 "logo": "",
 "ts": 1797087777
@@ -170,6 +206,14 @@
 "football|yeka sub city": {
 "logo": "",
 "ts": 1797087777
+},
+"hockey|buffalo sabres": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/3m3jhp1619536655.png",
+"ts": 1797241432
+},
+"hockey|ottawa senators": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/2tc1qy1619536592.png",
+"ts": 1797241432
 },
 "hockey|porto": {
 "logo": "",
