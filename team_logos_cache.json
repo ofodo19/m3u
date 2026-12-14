@@ -55,6 +55,22 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
 "ts": 1797170003
 },
+"football|al ahli": {
+"logo": "",
+"ts": 1797268128
+},
+"football|al hazm": {
+"logo": "",
+"ts": 1797268128
+},
+"football|al ittifaq": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/rzx1ow1785947739.png",
+"ts": 1797268128
+},
+"football|al quadisiya": {
+"logo": "",
+"ts": 1797268128
+},
 "football|amarante": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/oo1lqi1720941451.png",
 "ts": 1797170003
@@ -63,17 +79,45 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lwxcn71576156105.png",
 "ts": 1797241432
 },
+"football|antequera": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/f7brqy1721094011.png",
+"ts": 1797268128
+},
+"football|athletico pr u17": {
+"logo": "",
+"ts": 1797268128
+},
+"football|bahcesehir istanbul": {
+"logo": "",
+"ts": 1797268128
+},
+"football|barcelona": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png",
+"ts": 1797268128
+},
 "football|benfica": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png",
 "ts": 1797170003
+},
+"football|bologna": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/2qi1u31655592366.png",
+"ts": 1797268128
 },
 "football|borussia mgladbach": {
 "logo": "",
 "ts": 1797087777
 },
+"football|bradford city": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/ebl8zx1781737432.png",
+"ts": 1797268128
+},
 "football|braga": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png",
 "ts": 1797170003
+},
+"football|cartagena": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/xzrxd71677472112.png",
+"ts": 1797268128
 },
 "football|catgas energia": {
 "logo": "",
@@ -82,6 +126,10 @@
 "football|cordoba patrimonio la humanidad": {
 "logo": "",
 "ts": 1797159831
+},
+"football|corinthians u17": {
+"logo": "",
+"ts": 1797268128
 },
 "football|darmstadt 98": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/5f3dyd1608236981.png",
@@ -94,6 +142,10 @@
 "football|elpozo murcia costa calida": {
 "logo": "",
 "ts": 1797087777
+},
+"football|europa": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/6sjygh1596488495.png",
+"ts": 1797268128
 },
 "football|farense": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/0a09qc1690493592.png",
@@ -115,6 +167,18 @@
 "logo": "",
 "ts": 1797159831
 },
+"football|malaga": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/upqyvr1473502952.png",
+"ts": 1797268128
+},
+"football|manchester city": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png",
+"ts": 1797268128
+},
+"football|manresa": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/fbkssg1784093954.png",
+"ts": 1797268128
+},
 "football|mkd": {
 "logo": "",
 "ts": 1797141556
@@ -130,6 +194,10 @@
 "football|once caldas": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/nuh9kd1778085916.png",
 "ts": 1797241432
+},
+"football|palermo": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/zi1tb01579708939.png",
+"ts": 1797268128
 },
 "football|perseden denpasar": {
 "logo": "",
@@ -155,6 +223,14 @@
 "logo": "",
 "ts": 1797141556
 },
+"football|real betis": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png",
+"ts": 1797268128
+},
+"football|real zaragoza": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/sxpwxs1473503702.png",
+"ts": 1797268128
+},
 "football|red stars": {
 "logo": "",
 "ts": 1797170003
@@ -170,6 +246,10 @@
 "football|rosario central": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/y6q1ds1769660256.png",
 "ts": 1797141556
+},
+"football|sevilla": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png",
+"ts": 1797268128
 },
 "football|stoke city": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png",
@@ -191,6 +271,10 @@
 "logo": "",
 "ts": 1797241432
 },
+"football|villarreal": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/vrypqy1473503073.png",
+"ts": 1797268128
+},
 "football|vina albali valdepenas": {
 "logo": "",
 "ts": 1797087777
@@ -206,6 +290,10 @@
 "football|yeka sub city": {
 "logo": "",
 "ts": 1797087777
+},
+"football|zamora": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/61dbsg1578737886.png",
+"ts": 1797268128
 },
 "hockey|buffalo sabres": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/3m3jhp1619536655.png",
