@@ -1,10 +1,10 @@
-2026-12-14 01:24:06,587 [INFO] Iniciando la extraccion completa de canales de AK47Sports...
-2026-12-14 01:24:06,682 [INFO] Usando servidor fallback: https://hellobabu.xyz/
-2026-12-14 01:24:06,682 [INFO] Obteniendo categorias desde https://hellobabu.xyz/sports.txt...
-2026-12-14 01:24:06,869 [WARNING] No se pudieron obtener categorias de sports.txt
-2026-12-14 01:24:06,869 [INFO] Obteniendo categorias desde https://hellobabu.xyz/categories.txt...
-2026-12-14 01:24:06,934 [WARNING] No se pudieron obtener categorias de categories.txt
-2026-12-14 01:24:06,935 [INFO] Total de canales extraidos en esta ejecucion: 0
-2026-12-14 01:24:06,935 [INFO] Total de eventos con equipos espanoles detectados: 0
-2026-12-14 01:24:06,936 [INFO] Lista guardada exitosamente en 'lista_ak47sports.m3u' (0 canales)
-2026-12-14 01:24:06,936 [INFO] Lista guardada exitosamente en 'lista_ak47sports_ES.m3u' (0 canales)
+2026-12-14 16:25:10,704 [INFO] Iniciando la extraccion completa de canales de AK47Sports...
+2026-12-14 16:25:10,808 [INFO] Usando servidor fallback: https://hellobabu.xyz/
+2026-12-14 16:25:10,808 [INFO] Obteniendo categorias desde https://hellobabu.xyz/sports.txt...
+2026-12-14 16:25:10,965 [WARNING] No se pudieron obtener categorias de sports.txt
+2026-12-14 16:25:10,965 [INFO] Obteniendo categorias desde https://hellobabu.xyz/categories.txt...
+2026-12-14 16:25:11,018 [WARNING] No se pudieron obtener categorias de categories.txt
+2026-12-14 16:25:11,018 [INFO] Total de canales extraidos en esta ejecucion: 0
+2026-12-14 16:25:11,018 [INFO] Total de eventos con equipos espanoles detectados: 0
+2026-12-14 16:25:11,018 [INFO] Lista guardada exitosamente en 'lista_ak47sports.m3u' (0 canales)
+2026-12-14 16:25:11,018 [INFO] Lista guardada exitosamente en 'lista_ak47sports_ES.m3u' (0 canales)
