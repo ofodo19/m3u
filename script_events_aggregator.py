@@ -56,11 +56,17 @@ SOURCE_NAMES = {
     "fancode": "FanCode", "ppv": "PPV", "ak47": "AK47", "streamed": "Streamed",
     "sportsonline": "SportsOnline", "rbtv": "RBTV", "playtorrio": "PlayTorrio",
     "daddylive": "DaddyLive", "zicotv": "ZicoTV",
+    "formaturamaxi": "Formatura Maxi", "icastresana": "Icastresana",
+    "skibid": "Skibid", "tv247us": "TV247US", "tvnow247": "TVNow247",
+    "golxu": "Golxu", "arena4viewer": "Arena4Viewer",
+    "acestream": "AceStream", "ipfs": "IPFS",
 }
 # Lower = shown first. Direct HLS sources first, then embed pages.
 SOURCE_PRIORITY = {
-    "rbtv": 1, "fancode": 2, "ppv": 3, "streamed": 4, "sportsonline": 5,
+    "sportsonline": 1, "fancode": 2, "ppv": 3, "streamed": 4, "rbtv": 5,
     "ak47": 6, "playtorrio": 7, "daddylive": 8, "zicotv": 9,
+    "formaturamaxi": 10, "golxu": 11, "skibid": 12, "tv247us": 13,
+    "tvnow247": 14, "icastresana": 15, "arena4viewer": 16, "acestream": 17, "ipfs": 18,
 }
 
 # --------------------------------------------------------------------------- stale-source guard
@@ -689,7 +695,230 @@ def parse_zicotv(now):
     return out
 
 
-PARSERS = [parse_rbtv, parse_sportsonline, parse_streamed, parse_ppv, parse_fancode, parse_ak47, parse_playtorrio, parse_daddylive, parse_zicotv]
+
+def parse_formaturamaxi(now):
+    """lista_formaturamaxi.m3u – 24/7 channels that sometimes carry live matches."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_formaturamaxi.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title:
+            continue
+        s = make_stream(e["url"], "formaturamaxi", label=title, headers=e["headers"])
+        if not s:
+            continue
+        group = a.get("group-title") or ""
+        sport = detect_sport(group, title, default="other")
+        out.append(Raw(
+            source="formaturamaxi", sport=sport,
+            title=title, league=group or None,
+            live_hint=True, streams=[s],
+        ))
+    return out
+
+
+def parse_skibid(now):
+    """lista_skibid.m3u – sports channels (sometimes live matches)."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_skibid.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title:
+            continue
+        s = make_stream(e["url"], "skibid", label=title, headers=e["headers"])
+        if not s:
+            continue
+        group = a.get("group-title") or ""
+        out.append(Raw(
+            source="skibid", sport=detect_sport(group, title, default="football"),
+            title=title, league=group or None,
+            live_hint=True, streams=[s],
+        ))
+    return out
+
+
+def parse_tv247us(now):
+    """lista_tv247us.m3u – 24/7 channels."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_tv247us.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title:
+            continue
+        s = make_stream(e["url"], "tv247us", label=title, headers=e["headers"])
+        if not s:
+            continue
+        group = a.get("group-title") or ""
+        out.append(Raw(
+            source="tv247us", sport=detect_sport(group, title, default="other"),
+            title=title, league=group or None,
+            live_hint=True, streams=[s],
+        ))
+    return out
+
+
+def parse_tvnow247(now):
+    """lista_tvnow247.m3u – 24/7 channels."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_tvnow247.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title:
+            continue
+        s = make_stream(e["url"], "tvnow247", label=title, headers=e["headers"])
+        if not s:
+            continue
+        group = a.get("group-title") or ""
+        out.append(Raw(
+            source="tvnow247", sport=detect_sport(group, title, default="other"),
+            title=title, league=group or None,
+            live_hint=True, streams=[s],
+        ))
+    return out
+
+
+def parse_golxu(now):
+    """lista_golxu.m3u – timed event titles."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_golxu.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        info = parse_title(title)
+        # Golxu titles often start with date: "2026-09-27 21:00 - Team vs Team"
+        start, rank = None, 9
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})\s+(\d{1,2}):(\d{2})\s*[-–]\s*(.+)$", title.strip())
+        if m:
+            try:
+                start = datetime.strptime(f"{m.group(1)} {m.group(2)}:{m.group(3)}", "%Y-%m-%d %H:%M").replace(tzinfo=UTC)
+                rank = 0
+                title = m.group(4).strip()
+                info = parse_title(title)
+            except ValueError:
+                pass
+        if info["time"] and start is None:
+            start, rank = resolve_hhmm(*info["time"], now), 2
+        if not info["core"] and not (info["home"] and info["away"]):
+            info["core"] = title
+        s = make_stream(e["url"], "golxu", label=info["label"] or "Golxu",
+                        lang=info["lang"], headers=e["headers"])
+        if not s:
+            continue
+        group = a.get("group-title") or ""
+        out.append(Raw(
+            source="golxu",
+            sport=detect_sport(group, info["prefix"], title, default="football"),
+            title=info["core"] or title,
+            league=group.replace("Golxu - ", "").strip() or None,
+            home=info["home"], away=info["away"],
+            start=start, start_rank=rank,
+            live_hint=info["live"] or (start is None),
+            streams=[s],
+        ))
+    return out
+
+
+def parse_icastresana(now):
+    """lista_icastresana.m3u – events + channels (AceStream links are dropped by make_stream)."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_icastresana.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title:
+            continue
+        info = parse_title(title)
+        start, rank = None, 9
+        if info["time"]:
+            start, rank = resolve_hhmm(*info["time"], now), 2
+        s = make_stream(e["url"], "icastresana", label=info["label"] or "Icastresana",
+                        headers=e["headers"])
+        if not s:
+            continue  # drops AceStream
+        out.append(Raw(
+            source="icastresana",
+            sport=detect_sport(a.get("group-title"), info["prefix"], title, default="other"),
+            title=info["core"] or title,
+            home=info["home"], away=info["away"],
+            start=start, start_rank=rank,
+            live_hint=info["live"] or True,
+            streams=[s],
+        ))
+    return out
+
+
+def parse_arena4viewer(now):
+    """arena4viewer.m3u – events (mostly AceStream → will be filtered)."""
+    out = []
+    for e in parse_m3u(ROOT / "arena4viewer.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title or title.strip().startswith("AV") and " - " not in title:
+            continue
+        info = parse_title(title)
+        start, rank = None, 9
+        # titles like: AV 7 - SOCCER - SPANISH LEAGUE - ELCHE-SEVILLA [11/12/2026 - 21:00 CET]
+        m = re.search(r"\[(\d{1,2})/(\d{1,2})/(\d{4})\s*[-–]\s*(\d{1,2}):(\d{2})", title)
+        if m:
+            try:
+                d, mo, y, hh, mm = int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4)), int(m.group(5))
+                start = datetime(y, mo, d, hh, mm, tzinfo=UTC)
+                rank = 0
+            except ValueError:
+                pass
+        s = make_stream(e["url"], "arena4viewer", label=info["label"] or "Arena4Viewer",
+                        headers=e["headers"])
+        if not s:
+            continue
+        group = a.get("group-title") or ""
+        out.append(Raw(
+            source="arena4viewer",
+            sport=detect_sport(group, info["prefix"], title, default="other"),
+            title=info["core"] or title,
+            home=info["home"], away=info["away"],
+            start=start, start_rank=rank,
+            live_hint=info["live"] or (start is None),
+            streams=[s],
+        ))
+    return out
+
+
+def parse_acestream(now):
+    """canales_acestream.m3u + lista_scraper_acestream_api.m3u – AceStream only (usually empty after filter)."""
+    out = []
+    for fname in ("canales_acestream.m3u", "lista_scraper_acestream_api.m3u"):
+        for e in parse_m3u(ROOT / fname):
+            a = e["attrs"]
+            title = a.get("tvg-name") or e["title"]
+            if not title:
+                continue
+            s = make_stream(e["url"], "acestream", label=title, headers=e["headers"])
+            if not s:
+                continue
+            out.append(Raw(
+                source="acestream", sport=detect_sport(title, default="other"),
+                title=title, live_hint=True, streams=[s],
+            ))
+    return out
+
+
+def parse_ipfs(now):
+    """ipfs_io.m3u – channels."""
+    out = []
+    for e in parse_m3u(ROOT / "ipfs_io.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        if not title:
+            continue
+        s = make_stream(e["url"], "ipfs", label=title, headers=e["headers"])
+        if not s:
+            continue
+        out.append(Raw(
+            source="ipfs", sport=detect_sport(title, default="other"),
+            title=title, live_hint=True, streams=[s],
+        ))
+    return out
+
+
+PARSERS = [parse_rbtv, parse_sportsonline, parse_streamed, parse_ppv, parse_fancode, parse_ak47, parse_playtorrio, parse_daddylive, parse_zicotv, parse_formaturamaxi, parse_skibid, parse_tv247us, parse_tvnow247, parse_golxu, parse_icastresana, parse_arena4viewer, parse_acestream, parse_ipfs]
 
 
 # --------------------------------------------------------------------------- merging
