@@ -55,9 +55,17 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
 "ts": 1797170003
 },
+"football|agorc": {
+"logo": "",
+"ts": 1797431395
+},
 "football|al ahli": {
 "logo": "",
 "ts": 1797268128
+},
+"football|al fayha": {
+"logo": "",
+"ts": 1797431395
 },
 "football|al hazm": {
 "logo": "",
@@ -66,6 +74,10 @@
 "football|al ittifaq": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/rzx1ow1785947739.png",
 "ts": 1797268128
+},
+"football|al nassr": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/84yvqi1748524565.png",
+"ts": 1797431395
 },
 "football|al quadisiya": {
 "logo": "",
@@ -87,6 +99,10 @@
 "logo": "",
 "ts": 1797268128
 },
+"football|azul claro numazu": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/mqknj41617289634.png",
+"ts": 1797431395
+},
 "football|bahcesehir istanbul": {
 "logo": "",
 "ts": 1797268128
@@ -95,9 +111,25 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png",
 "ts": 1797268128
 },
+"football|batu ketema": {
+"logo": "",
+"ts": 1797431395
+},
 "football|benfica": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png",
 "ts": 1797170003
+},
+"football|bharat bengaluru": {
+"logo": "",
+"ts": 1797431395
+},
+"football|bishoftu ketema": {
+"logo": "",
+"ts": 1797431395
+},
+"football|blitz": {
+"logo": "",
+"ts": 1797431395
 },
 "football|bologna": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/2qi1u31655592366.png",
@@ -114,6 +146,10 @@
 "football|braga": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png",
 "ts": 1797170003
+},
+"football|burayo ketema": {
+"logo": "",
+"ts": 1797431395
 },
 "football|cartagena": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/xzrxd71677472112.png",
@@ -134,6 +170,10 @@
 "football|darmstadt 98": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/5f3dyd1608236981.png",
 "ts": 1797087777
+},
+"football|deccan": {
+"logo": "",
+"ts": 1797431395
 },
 "football|donggala united": {
 "logo": "",
@@ -262,6 +302,10 @@
 "football|thailand u19": {
 "logo": "",
 "ts": 1797141556
+},
+"football|tiamo hirakata": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/oylql51737566594.png",
+"ts": 1797431395
 },
 "football|trival valderas u19": {
 "logo": "",
