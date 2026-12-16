@@ -55,11 +55,12 @@ DURATION_MIN = {
 SOURCE_NAMES = {
     "fancode": "FanCode", "ppv": "PPV", "ak47": "AK47", "streamed": "Streamed",
     "sportsonline": "SportsOnline", "rbtv": "RBTV", "playtorrio": "PlayTorrio",
+    "daddylive": "DaddyLive", "zicotv": "ZicoTV",
 }
 # Lower = shown first. Direct HLS sources first, then embed pages.
 SOURCE_PRIORITY = {
     "rbtv": 1, "fancode": 2, "ppv": 3, "streamed": 4, "sportsonline": 5,
-    "ak47": 6, "playtorrio": 7,
+    "ak47": 6, "playtorrio": 7, "daddylive": 8, "zicotv": 9,
 }
 
 # --------------------------------------------------------------------------- stale-source guard
@@ -622,7 +623,73 @@ def parse_playtorrio(now):
     return out
 
 
-PARSERS = [parse_rbtv, parse_sportsonline, parse_streamed, parse_ppv, parse_fancode, parse_ak47, parse_playtorrio]
+
+def parse_daddylive(now):
+    """lista_daddylive_deportes.m3u – event titles with [HH:MM] Team vs Team."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_daddylive_deportes.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        info = parse_title(title)
+        if not info["home"] or not info["away"]:
+            continue
+        start, rank = None, 9
+        if info["time"]:
+            start, rank = resolve_hhmm(*info["time"], now), 2
+        group = a.get("group-title") or ""
+        sport = detect_sport(group, info["prefix"], default="football")
+        s = make_stream(e["url"], "daddylive", label=info["label"] or "Link",
+                        lang=info["lang"], quality=info["quality"], headers=e["headers"])
+        if not s:
+            continue
+        out.append(Raw(
+            source="daddylive", sport=sport,
+            title=f"{info['home']} vs {info['away']}",
+            league=group.replace("Eventos En Vivo - ", "").strip() or None,
+            home=info["home"], away=info["away"],
+            start=start, start_rank=rank,
+            live_hint=info["live"] or (start is None),
+            streams=[s],
+        ))
+    return out
+
+
+def parse_zicotv(now):
+    """lista_zicotv.m3u – keep only match-style titles (vs / @ / Team - Team)."""
+    out = []
+    for e in parse_m3u(ROOT / "lista_zicotv.m3u"):
+        a = e["attrs"]
+        title = a.get("tvg-name") or e["title"]
+        # Skip pure channel names (no match separator)
+        if not re.search(r"\s+(?:vs\.?|x|@|-)\s+", title, re.I):
+            continue
+        info = parse_title(title)
+        if not info["home"] or not info["away"]:
+            # try "Team - Team" which split_teams may miss if no vs/@
+            m = re.search(r"^(.+?)\s+-\s+(.+)$", info["core"] or title)
+            if m:
+                info["home"], info["away"] = m.group(1).strip(), m.group(2).strip()
+                info["core"] = f"{info['home']} vs {info['away']}"
+            else:
+                continue
+        group = a.get("group-title") or ""
+        sport = detect_sport(group, info["prefix"], title, default="other")
+        s = make_stream(e["url"], "zicotv", label=info["label"] or "ZicoTV",
+                        lang=info["lang"], quality=info["quality"], headers=e["headers"])
+        if not s:
+            continue
+        out.append(Raw(
+            source="zicotv", sport=sport,
+            title=info["core"] or f"{info['home']} vs {info['away']}",
+            league=group or None,
+            home=info["home"], away=info["away"],
+            live_hint=True,  # listed = currently airing
+            streams=[s],
+        ))
+    return out
+
+
+PARSERS = [parse_rbtv, parse_sportsonline, parse_streamed, parse_ppv, parse_fancode, parse_ak47, parse_playtorrio, parse_daddylive, parse_zicotv]
 
 
 # --------------------------------------------------------------------------- merging
