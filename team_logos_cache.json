@@ -47,6 +47,14 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
 "ts": 1797170003
 },
+"basketball|panathinaikos": {
+"logo": "",
+"ts": 1797439039
+},
+"basketball|red star": {
+"logo": "",
+"ts": 1797439039
+},
 "basketball|san antonio spurs": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
 "ts": 1797241432
@@ -54,6 +62,10 @@
 "basketball|toronto raptors": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
 "ts": 1797170003
+},
+"football|addis ketema": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/dzm37w1630862331.png",
+"ts": 1797439039
 },
 "football|agorc": {
 "logo": "",
@@ -98,6 +110,10 @@
 "football|athletico pr u17": {
 "logo": "",
 "ts": 1797268128
+},
+"football|atletico cp": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/jozmvf1724861466.png",
+"ts": 1797439039
 },
 "football|azul claro numazu": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/mqknj41617289634.png",
@@ -174,6 +190,10 @@
 "football|deccan": {
 "logo": "",
 "ts": 1797431395
+},
+"football|dewa united w": {
+"logo": "",
+"ts": 1797439039
 },
 "football|donggala united": {
 "logo": "",
@@ -287,13 +307,29 @@
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/y6q1ds1769660256.png",
 "ts": 1797141556
 },
+"football|scf zezere": {
+"logo": "",
+"ts": 1797439039
+},
 "football|sevilla": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png",
 "ts": 1797268128
 },
+"football|sporting": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+"ts": 1797439039
+},
+"football|sporting cp": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+"ts": 1797439039
+},
 "football|stoke city": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png",
 "ts": 1797087777
+},
+"football|sululta ketema": {
+"logo": "",
+"ts": 1797439039
 },
 "football|sur seeds el ejido fs": {
 "logo": "",
@@ -306,6 +342,10 @@
 "football|tiamo hirakata": {
 "logo": "https://r2.thesportsdb.com/images/media/team/badge/oylql51737566594.png",
 "ts": 1797431395
+},
+"football|torreense": {
+"logo": "https://r2.thesportsdb.com/images/media/team/badge/byn6c21659694982.png",
+"ts": 1797439039
 },
 "football|trival valderas u19": {
 "logo": "",
