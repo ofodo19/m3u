@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<eventos generado="2026-12-17 21:20:49" total="1262">
+<eventos generado="2026-12-17 21:31:43" total="1262">
   <evento>
     <nombre>Lugano –  Sint-Truidense</nombre>
     <deporte>Fútbol</deporte>
@@ -113,12 +113,12 @@
     <url>https://livetv.sx/es/eventinfo/745762888_nordsjaelland_kups/</url>
   </evento>
   <evento>
-    <nombre>U Craiova –  Copenhague</nombre>
+    <nombre>Jablonec –  Iberia</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Liga Europa Conferencia</competicion>
     <fecha>17 de diciembre</fecha>
     <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/745762890_u_craiova_copenhague/</url>
+    <url>https://livetv.sx/es/eventinfo/745762889_jablonec_iberia/</url>
   </evento>
   <evento>
     <nombre>Simulcast</nombre>
@@ -135,14 +135,6 @@
     <fecha>17 de diciembre</fecha>
     <hora>20:00</hora>
     <url>https://livetv.sx/es/eventinfo/782516800_west_indies_w_pakistandaacute_n_m/</url>
-  </evento>
-  <evento>
-    <nombre>Sliedrecht (M) –   Vallefoglia (M)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Mujeres. Copa Challenge</competicion>
-    <fecha>17 de diciembre</fecha>
-    <hora>20:55</hora>
-    <url>https://livetv.sx/es/eventinfo/785446107__sliedrecht_m__vallefoglia_m/</url>
   </evento>
   <evento>
     <nombre>Wisla Plock –  Lech Poznan</nombre>
@@ -285,7 +277,7 @@
     <deporte>Fútbol</deporte>
     <competicion>Euroliga</competicion>
     <fecha>17 de diciembre</fecha>
-    <hora>79:68</hora>
+    <hora>86:71</hora>
     <url>https://livetv.sx/es/eventinfo/745717833_real_madrid_valencia/</url>
   </evento>
   <evento>
@@ -325,7 +317,7 @@
     <deporte>Fútbol</deporte>
     <competicion>Francia. Pro D2</competicion>
     <fecha>17 de diciembre</fecha>
-    <hora>22:00</hora>
+    <hora>17:12</hora>
     <url>https://livetv.sx/es/eventinfo/782344979_dax_grenoble/</url>
   </evento>
   <evento>
@@ -353,12 +345,12 @@
     <url>https://livetv.sx/es/eventinfo/745762874_twente_kairat/</url>
   </evento>
   <evento>
-    <nombre>Jablonec –  Iberia</nombre>
+    <nombre>U Craiova –  Copenhague</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Liga Europa Conferencia</competicion>
     <fecha>17 de diciembre</fecha>
     <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/745762889_jablonec_iberia/</url>
+    <url>https://livetv.sx/es/eventinfo/745762890_u_craiova_copenhague/</url>
   </evento>
   <evento>
     <nombre>Groenlandia sub-20 (F) –  Cuba U20 (M)</nombre>
@@ -391,14 +383,6 @@
     <fecha>17 de diciembre</fecha>
     <hora>23:00</hora>
     <url>https://livetv.sx/es/eventinfo/791636569_grand_slam_of_curling/</url>
-  </evento>
-  <evento>
-    <nombre>Ajax – Getafe</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Liga Europa Conferencia</competicion>
-    <fecha>17 de diciembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/745762882_aaks_hetafe/</url>
   </evento>
   <evento>
     <nombre>Atalanta – Mjaellby</nombre>
@@ -465,12 +449,12 @@
     <url>https://livetv.sx/es/eventinfo/755566664_real_avila_real_madrid/</url>
   </evento>
   <evento>
-    <nombre>UD Leiria – Porto</nombre>
+    <nombre>Granada – Athletic de Bilbao</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Portugal. Copa</competicion>
+    <competicion>España. Copa del Rey</competicion>
     <fecha>17 de diciembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/785342517_unian_leyria_portu/</url>
+    <hora>22:00</hora>
+    <url>https://livetv.sx/es/eventinfo/755566665_granada_atletik_bilbao/</url>
   </evento>
   <evento>
     <nombre>Crewe Alexandra – Salford City</nombre>
@@ -561,12 +545,12 @@
     <url>https://livetv.sx/es/eventinfo/745762881_as_monako_linkoln_red_imps/</url>
   </evento>
   <evento>
-    <nombre>Granada – Athletic de Bilbao</nombre>
+    <nombre>Ajax – Getafe</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>España. Copa del Rey</competicion>
+    <competicion>Liga Europa Conferencia</competicion>
     <fecha>17 de diciembre</fecha>
     <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/755566665_granada_atletik_bilbao/</url>
+    <url>https://livetv.sx/es/eventinfo/745762882_aaks_hetafe/</url>
   </evento>
   <evento>
     <nombre>Benfica – Tondela</nombre>
@@ -6153,20 +6137,36 @@
     <url>https://livetv.sx/es/eventinfo/763555061_davos_bil/</url>
   </evento>
   <evento>
-    <nombre>Fenerbahce – Maccabi T-A</nombre>
+    <nombre>SESI Bauru –  Suzano</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>Euroliga</competicion>
+    <competicion>Brasil. Superliga</competicion>
     <fecha>17 de diciembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/745602952_fenerbahche_makkabi_tel_aviv/</url>
+    <hora>23:30</hora>
+    <url>https://livetv.sx/es/eventinfo/782516794_sesi_bauru_suzano/</url>
   </evento>
   <evento>
-    <nombre>ASVEL – Dubai</nombre>
+    <nombre>Canterbury Kings –  Wellington Firebirds</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>Euroliga</competicion>
+    <competicion>Nueva Zelanda. Plunket Shield</competicion>
     <fecha>17 de diciembre</fecha>
-    <hora>21:00</hora>
-    <url>https://livetv.sx/es/eventinfo/745602953_asvel_dubay/</url>
+    <hora>23:30</hora>
+    <url>https://livetv.sx/es/eventinfo/782514743_canterbury_kings_wellington_firebirds/</url>
+  </evento>
+  <evento>
+    <nombre>Central Stags –  Auckland Aces</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Nueva Zelanda. Plunket Shield</competicion>
+    <fecha>17 de diciembre</fecha>
+    <hora>23:30</hora>
+    <url>https://livetv.sx/es/eventinfo/782514744_central_stags_auckland_aces/</url>
+  </evento>
+  <evento>
+    <nombre>Otago Volts –  Northern Brave</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Nueva Zelanda. Plunket Shield</competicion>
+    <fecha>17 de diciembre</fecha>
+    <hora>23:30</hora>
+    <url>https://livetv.sx/es/eventinfo/782514745_otago_volts_northern_brave/</url>
   </evento>
   <evento>
     <nombre>Real Madrid – Valencia</nombre>
