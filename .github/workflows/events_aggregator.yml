@@ -1,16 +1,45 @@
 name: Events Aggregator
 
 on:
+  # Run after key stream-update workflows finish so events.json picks up fresh playlists
+  workflow_run:
+    workflows:
+      - "Actualizar Lista RBTV Futbol"
+      - "Actualizar Lista RBTV Futbol Raw"
+      - "Actualizar Lista SportsOnline"
+      - "Actualizar Lista AK47Sports"
+      - "Actualizar Lista DaddyLiveHD"
+      - "Actualizar Lista Streamed"
+      - "Actualizar Lista zicotv"
+      - "Actualizar Lista ppv"
+      - "Actualizar Lista TV247US"
+      - "Actualizar Lista tvnow247"
+      - "Actualizar Lista Skibid Deportes"
+      - "Update Platinsport M3U"
+      - "Actualizar PlayTorrio Eventos Deportivos"
+      - "Scrape LiveTV Events"
+    types:
+      - completed
+  # Safety net: still run once per hour near the end of the hour
   schedule:
-    - cron: '20,50 * * * *'
+    - cron: '55 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
   pull-requests: write
 
+# Avoid stacking many concurrent aggregator runs when several scrapers finish together
+concurrency:
+  group: events-aggregator
+  cancel-in-progress: false
+
 jobs:
   build:
+    # Only aggregate when the triggering scraper succeeded (or on schedule / manual)
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
