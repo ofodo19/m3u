@@ -71,6 +71,15 @@ def channel_wanted(title: str, group: str = "") -> bool:
     return CHANNELS_MODE == "all" or bool(SPORT_CHANNEL_RE.search(title or ""))
 
 
+def channel_logo(url: Optional[str]) -> Optional[str]:
+    """tv247/tvnow247 list ~820 logos as logo.clearbit.com/<domain>; Clearbit's free logo service was
+    retired, so serve the same site's icon from Google's favicon service instead (no key needed)."""
+    if not url:
+        return None
+    m = re.match(r"https?://logo\.clearbit\.com/([^/?#]+)", url)
+    return f"https://www.google.com/s2/favicons?domain={m.group(1)}&sz=128" if m else url
+
+
 def channel_list_ts(path: Path) -> Optional[datetime]:
     """Newest 'ts' inside the base64 tokens of a tv247us/tvnow247 list (when it was generated)."""
     if not path.exists():
@@ -326,6 +335,10 @@ def make_stream(url: str, source: str, label: str = "", lang: str = "", quality:
     host = parts.hostname.lower()
     if host in ("127.0.0.1", "localhost", "0.0.0.0") or parts.port == 6878 or "acestream" in url.lower():
         return None  # needs a local AceStream engine
+    if not url.isascii():  # accents in a path make some HTTP stacks throw before playback starts
+        url = urlunsplit(urlsplit(url)._replace(path=quote(urlsplit(url).path, safe="/%:@!$&'()*+,;=-._~"),
+                                                query=quote(urlsplit(url).query, safe="/%:@!$&'()*+,;=-._~?")))
+        parts = urlsplit(url)
     if "@" in parts.netloc:  # strip user@ marker, it only confuses players
         url = urlunsplit(parts._replace(netloc=parts.netloc.rpartition("@")[2]))
     path = urlsplit(url).path.lower()
@@ -798,7 +811,7 @@ def parse_tv247us(now):
         group = a.get("group-title") or ""
         out.append(Raw(
             source="tv247us", sport=detect_sport(group, title, default="other"),
-            title=title, league=group or None,
+            title=title, league=group or None, image=channel_logo(a.get("tvg-logo")),
             live_hint=True, streams=[s],
         ))
     return out
@@ -820,7 +833,7 @@ def parse_tvnow247(now):
         group = a.get("group-title") or ""
         out.append(Raw(
             source="tvnow247", sport=detect_sport(group, title, default="other"),
-            title=title, league=group or None,
+            title=title, league=group or None, image=channel_logo(a.get("tvg-logo")),
             live_hint=True, streams=[s],
         ))
     return out
@@ -1127,7 +1140,7 @@ def _country_rank(code: Optional[str]) -> int:
 
 
 def build_event(g: Group) -> dict:
-    streams = sorted(g.streams, key=lambda s: (s.get("type") == "embed", SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # direct video before web pages
+    streams = sorted(g.streams, key=lambda s: (s.get("type") == "embed", s["url"].startswith("http://"), SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # direct video first, https before plain http, then web pages
     start_ms = int(g.start.timestamp() * 1000) if g.start else None
     duration = DURATION_MIN.get(g.sport, 150)
     return {
@@ -1140,7 +1153,7 @@ def build_event(g: Group) -> dict:
         "home_logo": g.home_logo,
         "away_logo": g.away_logo,
         "league_logo": g.league_logo,
-        "image": g.image,
+        "image": g.image or g.league_logo or g.home_logo,  # always give the app one picture to show
         "start_ms": start_ms,
         "start_iso": g.start.strftime("%Y-%m-%dT%H:%M:%SZ") if g.start else None,
         "duration_min": duration,
