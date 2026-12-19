@@ -1,57 +1,63 @@
 #EXTM3U
-# PPV.st Channels & Live Events - 2026-12-18 17:06:42
-# Canales activos: 19
+# PPV.st Channels & Live Events - 2026-12-19 16:26:21
+# Canales activos: 36
 
+
+# -------- BALONCESTO --------
+#EXTINF:-1 tvg-id="ppv-33993" tvg-name="Kansas Jayhawks at Ohio State Buckeyes (College Basketball)" tvg-logo="https://static.ppvservices.st/assets/thumb/0620a6d8839dfc74ecaf8600d6801c41-thumbnail.jpg" group-title="Baloncesto",Kansas Jayhawks at Ohio State Buckeyes (College Basketball)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-oec-eu-common-no.indianservers.st/secure/jvWbpJniADGpYeLsFgksERifcsWzTrOW/1797688800/1797717600/CBS/index.m3u8
 
 # -------- CANALES 24/7 --------
 #EXTINF:-1 tvg-id="ppv-3663" tvg-name="24/7 COWS" tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="Canales 24/7",24/7 COWS
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://netanyahu.indianservers.st/secure/ZHpnFoAcoojtNqvBntLYPjrMiDSyCjev/0/1797699947/cows/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/RAoRRGKSthdBAZcrxkKQbQzfhnxUlCuM/0/1797783923/cows/index.m3u8
 #EXTINF:-1 tvg-id="ppv-8008" tvg-name="24/7 Family Guy" tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="Canales 24/7",24/7 Family Guy
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://netanyahu.indianservers.st/secure/BebvUXjhfQkeluomcIZudVKGWXnNJDYi/0/1797699935/familyguy/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/rKAFxlJmXRgNHxLLTwxVyBelQKghGhUp/0/1797783923/familyguy/index.m3u8
 #EXTINF:-1 tvg-id="ppv-5112" tvg-name="24/7 South Park" tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="Canales 24/7",24/7 South Park
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p16-common-sign.indianservers.st/secure/ewpGTzGfGExYOJICLyomsKEnXwRnbRvS/0/1797699947/southpark/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/vJgkGmgNBsykHYxFNietDkkjpBXBtWWE/0/1797783922/southpark/index.m3u8
 #EXTINF:-1 tvg-id="ppv-16623" tvg-name="24/7 SpongeBob Squarepants" tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="Canales 24/7",24/7 SpongeBob Squarepants
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-general-useast5.indianservers.st/secure/RZtjlnjyHGIIjAvbPAHTCZflfjqWxJBl/0/1797699981/spongebob/index.m3u8
+https://vishnu.indianservers.st/secure/jWQlaykFTXUySLKgcLdbrKNJcoUIyBrZ/0/1797783944/spongebob/index.m3u8
 #EXTINF:-1 tvg-id="ppv-5191" tvg-name="24/7 The Simpsons" tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="Canales 24/7",24/7 The Simpsons
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-general-useast5.indianservers.st/secure/cDfUEEhfEwPTCQOIVyCMkxvrsRxfiJCu/0/1797699943/thesimpsons/index.m3u8
+https://vishnu.indianservers.st/secure/YPKFWpOIJzMdSPIEZlSSbEgYruEDlpJC/0/1797783969/thesimpsons/index.m3u8
 #EXTINF:-1 tvg-id="ppv-31729" tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/2560px-CNN.svg.png" group-title="Canales 24/7",CNN
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-eu-common-no.indianservers.st/secure/VbZgQsbXeCXncfxIRuCLtwRfiYSDyEKr/0/1797699946/CNN/index.m3u8
+https://p16-common-sign.indianservers.st/secure/JRBWbQahssKiUONzECHFLYzOzwVdUhFD/0/1797783956/CNN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27496" tvg-name="Fox Cricket" tvg-logo="https://logotyp.us/file/fox-cricket.svg" group-title="Canales 24/7",Fox Cricket
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-general-useast5.indianservers.st/secure/ywnQEYsncADVlpmJDqHAovnPtEUJokWP/0/1797699926/foxcricket/index.m3u8
+https://p19-common-sign.indianservers.st/secure/mWpKpXNZIiMZnNPexVCFkmnhxuSlkIVQ/0/1797783911/foxcricket/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27406" tvg-name="Fox Footy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg" group-title="Canales 24/7",Fox Footy
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://bharat.indianservers.st/secure/BdYTgIMcDFAkWYatmVsRgYOBYBkWXkwJ/0/1797699908/foxfooty/index.m3u8
+https://vishnu.indianservers.st/secure/hWKKEugKZlJSjDCDppLMRHtrAsjyizwh/0/1797783897/foxfooty/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27405" tvg-name="Fox League" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg" group-title="Canales 24/7",Fox League
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://vishnu.indianservers.st/secure/uhcFSSNlAxgnbVHwXdeizrNqpRXdUmeX/0/1797699929/foxleague/index.m3u8
+https://bharat.indianservers.st/secure/mzmdnHRvEoIAQyrTICHpLyEIJmnAdHLQ/0/1797783941/foxleague/index.m3u8
 #EXTINF:-1 tvg-id="ppv-31730" tvg-name="Fox News" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.1f3OJIciLly-SK5lYgE2KAHaG5&pid=Api&P=0&w=300&h=300" group-title="Canales 24/7",Fox News
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-eu-common-no.indianservers.st/secure/bCwoKEqixykWwFTsdoBzUEfhouvdvgKI/0/1797699947/FOXN/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/VqjaNWZwjpuqNrZWVBcTxNKRuCyXLFbJ/0/1797783979/FOXN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-18172" tvg-name="NFL Network" tvg-logo="https://cdn.worldvectorlogo.com/logos/nfl-network-logo.svg" group-title="Canales 24/7",NFL Network
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://bharat.indianservers.st/secure/OeTJaILYkUlzMHGPEbhtEexzCDNypRQQ/0/1797699907/NFLN/index.m3u8
+https://vishnu.indianservers.st/secure/tkyqnyRlNANeqDpECzeMWOunvvsPrLzD/0/1797783842/NFLN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-29780" tvg-name="NHL Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/NHL_Network_2012.svg/2560px-NHL_Network_2012.svg.png" group-title="Canales 24/7",NHL Network
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://bharat.indianservers.st/secure/BXOtmAQlOksnRNtJBPqtpquOngghRGRw/0/1797699933/NHLN/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/JsdoLRopLZmigcAHTshSOTMujBDftxsT/0/1797783931/NHLN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-17270" tvg-name="Rally TV" tvg-logo="https://static.ppvservices.st/assets/thumb/0b5137de6f5809a3c652fad1b9c1bd57-thumbnail.jpg" group-title="Canales 24/7",Rally TV
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
@@ -59,30 +65,98 @@ https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 tvg-id="ppv-17779" tvg-name="Tennis Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/1200px-Tennis_Channel_logo.svg.png" group-title="Canales 24/7",Tennis Channel
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://vishnu.indianservers.st/secure/WkaodmzjkXvLvZTjlisnWakDwuEwtYqe/0/1797699966/tennis/index.m3u8
+https://bharat.indianservers.st/secure/OmptqSuaZgmpRXJEPFIvXKjBuZmljWHz/0/1797783926/tennis/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27493" tvg-name="Willow" tvg-logo="https://mgpindia.com/wp-content/uploads/2021/10/willow-logo.jpg" group-title="Canales 24/7",Willow
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-general-useast5.indianservers.st/secure/iPcmuWyOpSJLZfLSgbhigJCdDqGduuin/0/1797699930/streamed-willow/index.m3u8
+https://p19-common-sign.indianservers.st/secure/keHQTamrLfGrwfClejzKSXqOryaLWZHL/0/1797783898/streamed-willow/index.m3u8
+
+# -------- COMBATE --------
+#EXTINF:-1 tvg-id="ppv-34009" tvg-name="PFL Lyon (Mixed Martial Arts)" tvg-logo="https://static.ppvservices.st/assets/thumb/ff7354f153dfafc4b05727c3f04fe177-thumbnail.jpg" group-title="Combate",PFL Lyon (Mixed Martial Arts)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-oec-eu-common-no.indianservers.st/secure/ptkxJCFNzwZtRdwTXwTfFoHVvKuEjvFJ/1797685200/1797732000/pfl_lyon/index.m3u8
 
 # -------- DARDOS --------
 #EXTINF:-1 tvg-id="ppv-33944" tvg-name="Sky Sports Darts (24/7 channel)" tvg-logo="https://static.ppvservices.st/assets/thumb/075d62b4d00630300ead26c08fe287e8-thumbnail.jpg" group-title="Dardos",Sky Sports Darts (24/7 channel)
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://p19-oec-eu-common-no.indianservers.st/secure/kfSbLUNWXRbTBwwndhZlPlxjPFvOKiqu/1796936400/1799546400/skyf1uk/index.m3u8
+https://p16-common-sign.indianservers.st/secure/DKPrRggtHPPAsNjjUVQoUPmmybdhUhDq/1796936400/1799546400/skyf1uk/index.m3u8
 
 # -------- FÚTBOL --------
-#EXTINF:-1 tvg-id="ppv-33802" tvg-name="Frosinone vs. Lazio (Serie A)" tvg-logo="https://static.ppvservices.st/assets/thumb/7884fb3a1f8e0d6da8716b1833e11453-thumbnail.jpg" group-title="Fútbol",Frosinone vs. Lazio (Serie A)
+#EXTINF:-1 tvg-id="ppv-33805" tvg-name="AC Milan vs. Como (Serie A)" tvg-logo="https://static.ppvservices.st/assets/thumb/47c50cf02aca77cb0bbe1e6db5f3bbbb-thumbnail.jpg" group-title="Fútbol",AC Milan vs. Como (Serie A)
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://netanyahu.indianservers.st/secure/JcCwSRzfdoOqBvHzTKUCSajEwJszlrVv/1797604200/1797631200/sa_fro/index.m3u8
-#EXTINF:-1 tvg-id="ppv-33832" tvg-name="Telstar vs. Willem II (Eredivisie)" tvg-logo="https://static.ppvservices.st/assets/thumb/ae3bdfd9050fc518218e41defebe707d-thumbnail.jpg" group-title="Fútbol",Telstar vs. Willem II (Eredivisie)
+https://netanyahu.indianservers.st/secure/kSQpoUVyawqpNlCAYCDBFrthtskveoMI/1797688800/1797715800/sa_mil/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33793" tvg-name="AFC Bournemouth vs. Coventry City (Premier League)" tvg-logo="https://static.ppvservices.st/assets/thumb/503ac4f87874782f4bd7cf7b1280a11c-thumbnail.jpg" group-title="Fútbol",AFC Bournemouth vs. Coventry City (Premier League)
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://netanyahu.indianservers.st/secure/OqDtJutBDUkEWsXjpIAzxOQwXWarNyFI/1797609600/1797636600/espn2nl/index.m3u8
+https://bharat.indianservers.st/secure/bzFeFSAsTcSXBlhbBPGGIzvpnpNXcYVf/1797681600/1797708600/pl_bou/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33784" tvg-name="Bayer Leverkusen vs. Eintracht Frankfurt (Bundesliga)" tvg-logo="https://static.ppvservices.st/assets/thumb/ad27feecae153ec519adf8731b74c48b-thumbnail.jpg" group-title="Fútbol",Bayer Leverkusen vs. Eintracht Frankfurt (Bundesliga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://vishnu.indianservers.st/secure/wVYiSrpIsiqnvplqEAablrfFDHKYmsZK/1797679800/1797706800/bl_b04/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33833" tvg-name="Excelsior vs. AZ Alkmaar (Eredivisie)" tvg-logo="https://static.ppvservices.st/assets/thumb/2ccacab1065284870edda0c6053e82eb-thumbnail.jpg" group-title="Fútbol",Excelsior vs. AZ Alkmaar (Eredivisie)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-oec-general-useast5.indianservers.st/secure/fKveXeldXhweAqFsINomwwIJTElCqEav/1797683400/1797710400/espn2nl/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33785" tvg-name="FC Augsburg vs. SC Paderborn 07 (Bundesliga)" tvg-logo="https://static.ppvservices.st/assets/thumb/f6c4185f9206d99b63b329d2574d0f1d-thumbnail.jpg" group-title="Fútbol",FC Augsburg vs. SC Paderborn 07 (Bundesliga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://vishnu.indianservers.st/secure/hNHqawcNgkrPwnHrrtQtVZtiPiWBhFWi/1797679800/1797706800/bl_fca/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33834" tvg-name="Fortuna Sittard vs. Sparta Rotterdam (Eredivisie)" tvg-logo="https://static.ppvservices.st/assets/thumb/1e48e85c266f6509226e5c8a48ecd114-thumbnail.jpg" group-title="Fútbol",Fortuna Sittard vs. Sparta Rotterdam (Eredivisie)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-oec-eu-common-no.indianservers.st/secure/BbdMhvqZlMIZfakSTFhsSXllLNUqQjFR/1797691500/1797718500/espn1nl/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33794" tvg-name="Leeds United vs. Fulham (Premier League)" tvg-logo="https://static.ppvservices.st/assets/thumb/759929073742531abf42d13f3ceb52ca-thumbnail.jpg" group-title="Fútbol",Leeds United vs. Fulham (Premier League)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://bharat.indianservers.st/secure/xUvHxFDPhZKRlMvCSRtTLgrfJsKBSUiL/1797681600/1797708600/pl_lee/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33796" tvg-name="Liverpool vs. Tottenham Hotspur (Premier League)" tvg-logo="https://static.ppvservices.st/assets/thumb/32645d61f85d6f550e7a1927f60b184a-thumbnail.jpg" group-title="Fútbol",Liverpool vs. Tottenham Hotspur (Premier League)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://vishnu.indianservers.st/secure/qmzAundYtHXjKheLwjPjaqSyNVpOJTkG/1797690600/1797717600/skypluk/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33786" tvg-name="Mainz vs. FC Cologne (Bundesliga)" tvg-logo="https://static.ppvservices.st/assets/thumb/fba5eebfe050740a63e8282c12ac4b7a-thumbnail.jpg" group-title="Fútbol",Mainz vs. FC Cologne (Bundesliga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-common-sign.indianservers.st/secure/RvTLGDMHsTasFqBYwlquhmJZnveNCEuo/1797679800/1797706800/bl_m05/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33795" tvg-name="Manchester City vs. Hull City (Premier League)" tvg-logo="https://static.ppvservices.st/assets/thumb/5a15e66df8fb8f9526458b203dd926ef-thumbnail.jpg" group-title="Fútbol",Manchester City vs. Hull City (Premier League)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://bharat.indianservers.st/secure/YBOGdgLSlUfCHxLlvkcutNDIHavJZhYJ/1797681600/1797708600/pl_mci/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33775" tvg-name="Osasuna vs. Villarreal (LaLiga)" tvg-logo="https://static.ppvservices.st/assets/thumb/c67c37cd0b18a538b0f4195c46a3cb73-thumbnail.jpg" group-title="Fútbol",Osasuna vs. Villarreal (LaLiga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://netanyahu.indianservers.st/secure/juRzhBCFEpSbVkcsqzNJwPGJBJPWZvIW/1797690600/1797717600/ll_osa/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33788" tvg-name="RB Leipzig vs. Borussia Dortmund (Bundesliga)" tvg-logo="https://static.ppvservices.st/assets/thumb/b5e4a3f17f6d91d0c29470d6204989a7-thumbnail.jpg" group-title="Fútbol",RB Leipzig vs. Borussia Dortmund (Bundesliga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://vishnu.indianservers.st/secure/QKNSLQDBnzZaitmdUSBurwPHifXCgDKz/1797690600/1797717600/skyfootballuk/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33787" tvg-name="SV Elversberg vs. Hamburg SV (Bundesliga)" tvg-logo="https://static.ppvservices.st/assets/thumb/db182a9969f88b8df8b87316d41f85ff-thumbnail.jpg" group-title="Fútbol",SV Elversberg vs. Hamburg SV (Bundesliga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-common-sign.indianservers.st/secure/lRTxZVeHRspDchTxlBAyGHrtuzCVTTlE/1797679800/1797706800/bl_elv/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33804" tvg-name="Sassuolo vs. Parma (Serie A)" tvg-logo="https://static.ppvservices.st/assets/thumb/9b726440995d25108e03faa143e4b1f4-thumbnail.jpg" group-title="Fútbol",Sassuolo vs. Parma (Serie A)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p16-common-sign.indianservers.st/secure/wJmifhebKVmOjNaVASHbTQuQOUfcRQlp/1797678000/1797705000/sa_sas/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33774" tvg-name="Valencia vs. Espanyol (LaLiga)" tvg-logo="https://static.ppvservices.st/assets/thumb/a2d71f16655336636a973dbcf938161f-thumbnail.jpg" group-title="Fútbol",Valencia vs. Espanyol (LaLiga)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-oec-general-useast5.indianservers.st/secure/xespiThUPFEktQeZjJxqYpmkQzXPaYoa/1797682500/1797709500/ll_val/index.m3u8
+
+# -------- FÚTBOL AMERICANO --------
+#EXTINF:-1 tvg-id="ppv-33760" tvg-name="Iowa Hawkeyes at Tennessee Volunteers (College Football)" tvg-logo="https://static.ppvservices.st/assets/thumb/cd991eccfa14fbeb7857a59c6b642efa-thumbnail.jpg" group-title="Fútbol Americano",Iowa Hawkeyes at Tennessee Volunteers (College Football)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://vishnu.indianservers.st/secure/ATUUIqFqJoJojPmkcSQcUJHyhhebITjM/1797688800/1797721200/ABC/index.m3u8
 
 # -------- HOCKEY HIELO --------
-#EXTINF:-1 tvg-id="ppv-33945" tvg-name="Chicago Blackhawks vs. Ottawa Senators (NHL)" tvg-logo="https://static.ppvservices.st/assets/thumb/456ac12af6fc8f3e6cb2b5f64926f6aa-thumbnail.jpg" group-title="Hockey Hielo",Chicago Blackhawks vs. Ottawa Senators (NHL)
+#EXTINF:-1 tvg-id="ppv-33963" tvg-name="Boston Bruins vs. New Jersey Devils (NHL)" tvg-logo="https://static.ppvservices.st/assets/thumb/c41166fa1e8137a82a93d921ea471b5e-thumbnail.jpg" group-title="Hockey Hielo",Boston Bruins vs. New Jersey Devils (NHL)
 #EXTVLCOPT:http-referrer=https://taifood-blog.asia/
 #EXTVLCOPT:http-origin=https://taifood-blog.asia
-https://bharat.indianservers.st/secure/QfnjLYNzaDVcKFThPeugxzUyTAyfHSiA/1797606000/1797634800/ottawasenators/index.m3u8
+https://p19-common-sign.indianservers.st/secure/hSWbLyyuEvwNXVyFNkNVcHWrtTyQJRUm/1797688800/1797717600/newjerseydevils/index.m3u8
+#EXTINF:-1 tvg-id="ppv-33964" tvg-name="Calgary Flames vs. Florida Panthers (NHL)" tvg-logo="https://static.ppvservices.st/assets/thumb/a4be31badbfc2d8c824571a3aaa7ec2a-thumbnail.jpg" group-title="Hockey Hielo",Calgary Flames vs. Florida Panthers (NHL)
+#EXTVLCOPT:http-referrer=https://taifood-blog.asia/
+#EXTVLCOPT:http-origin=https://taifood-blog.asia
+https://p19-common-sign.indianservers.st/secure/flsdkBxqmBfIUXPffUbIzPqEAZxHLIqh/1797692400/1797721200/floridapanthers/index.m3u8
