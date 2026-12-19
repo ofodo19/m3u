@@ -1,0 +1,25 @@
+{
+  "_comment": "Rules for script_tv_safe.py. Host entries match as substrings of the URL hostname.",
+  "allow_page_hosts": [
+    "sportsonline",
+    "sportsonliinne",
+    "sportsoonline"
+  ],
+  "block_hosts": [
+    "strmfree.st",
+    "embed.st",
+    "cdnlivetv.tv",
+    "cdn-live.tv",
+    "fctv33",
+    "pirlotv",
+    "golxu.st",
+    "streamtp",
+    "104game.click",
+    "bygeremixd.alwaysdata.net",
+    "rundle.tv",
+    "hjhf42",
+    "ballooni4myqoterm"
+  ],
+  "skip_sources": [],
+  "keep_localhost_in_combined": false
+}
