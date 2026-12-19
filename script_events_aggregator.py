@@ -23,10 +23,12 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
@@ -42,6 +44,10 @@ UTC = timezone.utc
 
 # Keep events until this long after the expected end (feeds the app's "Recent" tab).
 KEEP_AFTER_END_MIN = 360
+# Sources left out of events.json. RBTV only yields embed pages that never play; tv247us and
+# tvnow247 are 24/7 TV channels (identical lists), not matches. Override with the env var
+# EVENTS_DISABLED_SOURCES (comma separated ids, empty string = disable nothing).
+DISABLED_SOURCES = {x.strip() for x in os.environ.get("EVENTS_DISABLED_SOURCES", "rbtv,tv247us,tvnow247").split(",") if x.strip()}
 MAX_STREAMS_PER_EVENT = 14
 THESPORTSDB_KEY = "123"  # public test key of TheSportsDB (free tier)
 
@@ -1026,44 +1032,84 @@ def build_event(g: Group) -> dict:
     }
 
 
+LOGO_MISS_RETRY_DAYS = 7
+LOGO_BUDGET_SECONDS = 150
+LOGO_WORKERS = 4
+
+
+def _lookup_team_logo(name: str) -> Optional[str]:
+    try:
+        url = f"https://www.thesportsdb.com/api/v1/json/{THESPORTSDB_KEY}/searchteams.php?t={quote(name)}"
+        req = Request(url, headers={"User-Agent": "VertexStream/1.0"})
+        with urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+    except Exception:
+        return None  # network/rate-limit error: not a real miss, retry next run
+    for t in data.get("teams") or []:
+        logo = t.get("strTeamBadge") or t.get("strTeamLogo")
+        if logo:
+            return logo
+    return ""  # TheSportsDB answered but has no such team
+
+
 def enrich_logos(events: list, now: datetime) -> int:
-    cache = {}
+    cache, misses = {}, {}
     if LOGO_CACHE.exists():
         try:
             cache = json.loads(LOGO_CACHE.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
             cache = {}
-    n = 0
+    misses = cache.pop("__misses__", {}) if isinstance(cache.get("__misses__"), dict) else {}
+    cache.pop("__misses__", None)
+    today = now.date()
+    retry_after = timedelta(days=LOGO_MISS_RETRY_DAYS)
+
+    def recently_missed(key):
+        try:
+            return today - datetime.fromisoformat(misses[key]).date() < retry_after
+        except (KeyError, ValueError):
+            return False
+
+    todo = {}  # key -> original name, only teams that need a network lookup
     for ev in events:
         for side in ("home", "away"):
             name = ev.get(side)
             if not name or ev.get(f"{side}_logo"):
                 continue
             key = deaccent(name).lower()
-            if key in cache:
-                ev[f"{side}_logo"] = cache[key]
-                continue
-            # TheSportsDB free tier
-            try:
-                q = quote(name)
-                url = f"https://www.thesportsdb.com/api/v1/json/{THESPORTSDB_KEY}/searchteams.php?t={q}"
-                req = Request(url, headers={"User-Agent": "VertexStream/1.0"})
-                with urlopen(req, timeout=6) as resp:
-                    data = json.loads(resp.read().decode("utf-8", errors="replace"))
-                teams = data.get("teams") or []
-                logo = None
-                for t in teams:
-                    logo = t.get("strTeamBadge") or t.get("strTeamLogo")
-                    if logo:
-                        break
+            if key not in cache and not recently_missed(key):
+                todo[key] = name
+
+    n = 0
+    if todo:
+        deadline = time.monotonic() + LOGO_BUDGET_SECONDS
+
+        def work(item):
+            key, name = item
+            if time.monotonic() > deadline:
+                return key, None
+            return key, _lookup_team_logo(name)
+
+        with ThreadPoolExecutor(max_workers=LOGO_WORKERS) as pool:
+            for key, logo in pool.map(work, todo.items()):
                 if logo:
                     cache[key] = logo
-                    ev[f"{side}_logo"] = logo
                     n += 1
-            except Exception:
-                pass
+                elif logo == "":
+                    misses[key] = now.strftime("%Y-%m-%d")
+
+    for ev in events:
+        for side in ("home", "away"):
+            name = ev.get(side)
+            if name and not ev.get(f"{side}_logo"):
+                logo = cache.get(deaccent(name).lower())
+                if logo:
+                    ev[f"{side}_logo"] = logo
+
+    out = dict(cache)
+    out["__misses__"] = {k: v for k, v in misses.items() if k not in cache}
     try:
-        LOGO_CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+        LOGO_CACHE.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     except OSError:
         pass
     return n
@@ -1083,6 +1129,10 @@ def main() -> int:
     sources_status = {}
     for parser in PARSERS:
         sid = parser.__name__.replace("parse_", "")
+        if sid in DISABLED_SOURCES:
+            print(f"[skip] {sid:<14} disabled")
+            sources_status[sid] = {"entries": 0, "used": False, "reason": "disabled"}
+            continue
         try:
             got = parser(now)
         except Exception as exc:  # one broken source must never kill the whole file
