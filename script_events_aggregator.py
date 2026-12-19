@@ -60,6 +60,15 @@ if RBTV_MODE == "off":
     DISABLED_SOURCES.add("rbtv")
 if CHANNELS_MODE == "off":
     DISABLED_SOURCES.update({"tv247us", "tvnow247"})
+# EMBED_MODE     allowed (default) = streams of type "embed" (web pages the app can only open in a WebView,
+#                which crashes Android TV / devices without a working WebView) are kept ONLY for the sources
+#                listed in EMBED_ALLOWED_SOURCES. none = drop every embed. all = old behaviour (keep all).
+# EMBED_ALLOWED_SOURCES  comma separated source ids allowed to stay as embeds (default: sportsonline)
+# DEFAULT_STREAM_SOURCE  source whose stream is listed first in every event, i.e. the app's default server
+#                (default: sportsonline)
+EMBED_MODE = os.environ.get("EMBED_MODE", "allowed").strip().lower()
+EMBED_ALLOWED_SOURCES = {x.strip() for x in os.environ.get("EMBED_ALLOWED_SOURCES", "sportsonline").split(",") if x.strip()}
+DEFAULT_STREAM_SOURCE = os.environ.get("DEFAULT_STREAM_SOURCE", "sportsonline").strip()
 CHANNEL_SOURCES = {"tv247us": "lista_tv247us.m3u", "tvnow247": "lista_tvnow247.m3u"}
 SPORT_CHANNEL_RE = re.compile(
     r"sport|espn|bein|dazn|tnt\b|eurosport|nfl|nba|nhl|mlb|\bf1\b|golf|tennis|tenis|premier|laliga|"
@@ -1140,7 +1149,7 @@ def _country_rank(code: Optional[str]) -> int:
 
 
 def build_event(g: Group) -> dict:
-    streams = sorted(g.streams, key=lambda s: (s["source_id"] != "sportsonline", s.get("type") == "embed", s["url"].startswith("http://"), SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # SportsOnline is the default server (the only one that plays on TV); then direct video, https before http, then web pages
+    streams = sorted(g.streams, key=lambda s: (s["source_id"] != DEFAULT_STREAM_SOURCE, s.get("type") == "embed", s["url"].startswith("http://"), SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # DEFAULT_STREAM_SOURCE (SportsOnline) is the default server; then direct video, https before http, then web pages
     start_ms = int(g.start.timestamp() * 1000) if g.start else None
     duration = DURATION_MIN.get(g.sport, 150)
     return {
@@ -1161,6 +1170,14 @@ def build_event(g: Group) -> dict:
         "sources_count": len(g.sources),
         "streams": streams,
     }
+
+
+def filter_embeds(streams: list) -> list:
+    """Drop streams that need a WebView (type "embed") unless their source is allowed to stay."""
+    if EMBED_MODE == "all":
+        return streams
+    allowed = EMBED_ALLOWED_SOURCES if EMBED_MODE == "allowed" else set()
+    return [s for s in streams if s.get("type") != "embed" or s.get("source_id") in allowed]
 
 
 LOGO_MISS_RETRY_DAYS = 7
@@ -1285,6 +1302,12 @@ def main() -> int:
 
     events = [build_event(g) for g in merge(raws)]
 
+    removed_by_event = {}
+    for ev in events:
+        kept_streams = filter_embeds(ev["streams"])
+        removed_by_event[ev["id"]] = len(ev["streams"]) - len(kept_streams)
+        ev["streams"] = kept_streams
+
     if RBTV_MODE == "fallback":
         for ev in events:  # RBTV never stands alone: without another source the event is dropped
             if all(st["source_id"] == "rbtv" for st in ev["streams"]):
@@ -1301,6 +1324,10 @@ def main() -> int:
             if end < now.timestamp():
                 continue
         kept.append(ev)
+    if EMBED_MODE != "all":
+        removed = sum(removed_by_event.get(ev["id"], 0) for ev in kept)
+        print(f"[info] embed filter ({EMBED_MODE}, allowed: {', '.join(sorted(EMBED_ALLOWED_SOURCES)) or 'none'}): "
+              f"{removed} WebView streams removed from published events")
     for ev in kept:
         ev["priority"] = popularity_tier(ev)  # 0 = England Premier League ... higher = less prominent
     kept.sort(key=lambda e: (e["priority"], e["start_ms"] is None, e["start_ms"] or 0, e.get("league") or "", e["title"]))

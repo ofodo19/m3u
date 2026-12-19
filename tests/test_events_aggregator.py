@@ -133,5 +133,39 @@ class StaleGuard(unittest.TestCase):
         self.assertFalse(agg.ppv_token_expired("https://x.test/live/index.m3u8", NOW))
 
 
+class EmbedFilterAndDefaultStream(unittest.TestCase):
+    STREAMS = [
+        {"type": "embed", "url": "https://embed.st/embed/x/1", "source_id": "streamed"},
+        {"type": "embed", "url": "https://sportsonliinne.click/channels/hd/hd1.php", "source_id": "sportsonline"},
+        {"type": "hls", "url": "https://cdn.example/a.m3u8", "source_id": "ppv"},
+    ]
+
+    def run_mode(self, mode, allowed=("sportsonline",)):
+        old = (agg.EMBED_MODE, agg.EMBED_ALLOWED_SOURCES)
+        agg.EMBED_MODE, agg.EMBED_ALLOWED_SOURCES = mode, set(allowed)
+        try:
+            return [s["source_id"] for s in agg.filter_embeds(list(self.STREAMS))]
+        finally:
+            agg.EMBED_MODE, agg.EMBED_ALLOWED_SOURCES = old
+
+    def test_default_keeps_only_sportsonline_embeds(self):
+        self.assertEqual(self.run_mode("allowed"), ["sportsonline", "ppv"])
+
+    def test_none_drops_all_embeds(self):
+        self.assertEqual(self.run_mode("none"), ["ppv"])
+
+    def test_all_keeps_everything(self):
+        self.assertEqual(self.run_mode("all"), ["streamed", "sportsonline", "ppv"])
+
+    def test_sportsonline_is_default_stream(self):
+        g = agg.Group(key="k", sport="football", title="A vs B", home="A", away="B")
+        for sid, typ, url in [("ppv", "hls", "https://cdn.example/a.m3u8"),
+                              ("daddylive", "hls", "https://x.example/b.m3u8"),
+                              ("sportsonline", "embed", "https://sportsonliinne.click/channels/hd/hd1.php")]:
+            g.streams.append({"type": typ, "url": url, "source_id": sid, "source": sid})
+        ev = agg.build_event(g)
+        self.assertEqual(ev["streams"][0]["source_id"], "sportsonline")
+
+
 if __name__ == "__main__":
     unittest.main()
