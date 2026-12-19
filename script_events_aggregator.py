@@ -1140,7 +1140,7 @@ def _country_rank(code: Optional[str]) -> int:
 
 
 def build_event(g: Group) -> dict:
-    streams = sorted(g.streams, key=lambda s: (s.get("type") == "embed", s["url"].startswith("http://"), SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # direct video first, https before plain http, then web pages
+    streams = sorted(g.streams, key=lambda s: (s["source_id"] != "sportsonline", s.get("type") == "embed", s["url"].startswith("http://"), SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # SportsOnline is the default server (the only one that plays on TV); then direct video, https before http, then web pages
     start_ms = int(g.start.timestamp() * 1000) if g.start else None
     duration = DURATION_MIN.get(g.sport, 150)
     return {
