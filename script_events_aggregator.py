@@ -21,6 +21,7 @@ Only the standard library is needed.
 from __future__ import annotations
 
 import argparse
+import base64
 import hashlib
 import json
 import os
@@ -44,10 +45,45 @@ UTC = timezone.utc
 
 # Keep events until this long after the expected end (feeds the app's "Recent" tab).
 KEEP_AFTER_END_MIN = 360
-# Sources left out of events.json. RBTV only yields embed pages that never play; tv247us and
-# tvnow247 are 24/7 TV channels (identical lists), not matches. Override with the env var
-# EVENTS_DISABLED_SOURCES (comma separated ids, empty string = disable nothing).
-DISABLED_SOURCES = {x.strip() for x in os.environ.get("EVENTS_DISABLED_SOURCES", "rbtv,tv247us,tvnow247").split(",") if x.strip()}
+# --- how the awkward sources are handled (all overridable from the workflow's env: block) ---
+# EVENTS_DISABLED_SOURCES  comma separated source ids to leave out entirely (default: none)
+# RBTV_MODE      fallback (default) = RBTV is only ever an extra, last-ranked server on a match that
+#                already has another source; it never makes an event on its own and is never first.
+#                Its links are web pages, not video, so they are a last resort. full | off also work.
+# CHANNELS_MODE  sport (default) = only sports TV channels from tv247us/tvnow247, all | off also work.
+# CHANNEL_MAX_AGE_HOURS  channel lists whose newest token is older than this are ignored (default 6).
+DISABLED_SOURCES = {x.strip() for x in os.environ.get("EVENTS_DISABLED_SOURCES", "").split(",") if x.strip()}
+RBTV_MODE = os.environ.get("RBTV_MODE", "fallback").strip().lower()
+CHANNELS_MODE = os.environ.get("CHANNELS_MODE", "sport").strip().lower()
+CHANNEL_MAX_AGE_HOURS = float(os.environ.get("CHANNEL_MAX_AGE_HOURS", "6"))
+if RBTV_MODE == "off":
+    DISABLED_SOURCES.add("rbtv")
+if CHANNELS_MODE == "off":
+    DISABLED_SOURCES.update({"tv247us", "tvnow247"})
+CHANNEL_SOURCES = {"tv247us": "lista_tv247us.m3u", "tvnow247": "lista_tvnow247.m3u"}
+SPORT_CHANNEL_RE = re.compile(
+    r"sport|espn|bein|dazn|tnt\b|eurosport|nfl|nba|nhl|mlb|\bf1\b|golf|tennis|tenis|premier|laliga|"
+    r"supersport|setanta|willow|viaplay|eleven|sky\s*cricket|fight|wwe|ufc|racing|motogp|cricket|"
+    r"match\s*(tv|premier)|canal\+|movistar|digi\b|arena|sony\s*(ten|sports)|star\s*sports|\bbt\b", re.I)
+
+
+def channel_wanted(title: str, group: str = "") -> bool:
+    return CHANNELS_MODE == "all" or bool(SPORT_CHANNEL_RE.search(title or ""))
+
+
+def channel_list_ts(path: Path) -> Optional[datetime]:
+    """Newest 'ts' inside the base64 tokens of a tv247us/tvnow247 list (when it was generated)."""
+    if not path.exists():
+        return None
+    newest = None
+    for tok in re.findall(r"token=([A-Za-z0-9_\-]+)", path.read_text(encoding="utf-8", errors="replace")):
+        try:
+            ts = json.loads(base64.urlsafe_b64decode(tok + "=" * (-len(tok) % 4))).get("ts")
+        except (ValueError, json.JSONDecodeError, AttributeError):
+            continue
+        if isinstance(ts, (int, float)) and (newest is None or ts > newest):
+            newest = ts
+    return datetime.fromtimestamp(newest / 1000, UTC) if newest else None
 MAX_STREAMS_PER_EVENT = 14
 THESPORTSDB_KEY = "123"  # public test key of TheSportsDB (free tier)
 
@@ -69,7 +105,7 @@ SOURCE_NAMES = {
 }
 # Lower = shown first. Direct HLS sources first, then embed pages.
 SOURCE_PRIORITY = {
-    "sportsonline": 1, "fancode": 2, "ppv": 3, "streamed": 4, "rbtv": 5,
+    "sportsonline": 1, "fancode": 2, "ppv": 3, "streamed": 4, "rbtv": 5 if RBTV_MODE == "full" else 99,
     "ak47": 6, "playtorrio": 7, "daddylive": 8, "zicotv": 9,
     "formaturamaxi": 10, "golxu": 11, "skibid": 12, "tv247us": 13,
     "tvnow247": 14, "icastresana": 15, "arena4viewer": 16, "acestream": 17, "ipfs": 18,
@@ -128,6 +164,9 @@ def source_freshness(source: str, now: datetime) -> tuple:
             ts = None
     elif source in SOURCE_LOGS:
         ts = log_last_run(ROOT / SOURCE_LOGS[source])
+    elif source in CHANNEL_SOURCES:
+        ts = channel_list_ts(ROOT / CHANNEL_SOURCES[source])
+        max_h = CHANNEL_MAX_AGE_HOURS
     if ts is None:
         return None, max_h, False
     age_h = max((now - ts).total_seconds() / 3600.0, 0.0)
@@ -290,7 +329,7 @@ def make_stream(url: str, source: str, label: str = "", lang: str = "", quality:
     if "@" in parts.netloc:  # strip user@ marker, it only confuses players
         url = urlunsplit(parts._replace(netloc=parts.netloc.rpartition("@")[2]))
     path = urlsplit(url).path.lower()
-    kind = "hls" if ".m3u8" in path else "dash" if path.endswith(".mpd") else "embed"
+    kind = "hls" if (".m3u8" in path or "/api/proxy/playlist" in url) else "dash" if path.endswith(".mpd") else "embed"
     out = {"type": kind, "url": url, "source": SOURCE_NAMES.get(source, source), "source_id": source}
     if label:
         out["label"] = label
@@ -751,6 +790,8 @@ def parse_tv247us(now):
         title = a.get("tvg-name") or e["title"]
         if not title:
             continue
+        if not channel_wanted(title):
+            continue
         s = make_stream(e["url"], "tv247us", label=title, headers=e["headers"])
         if not s:
             continue
@@ -770,6 +811,8 @@ def parse_tvnow247(now):
         a = e["attrs"]
         title = a.get("tvg-name") or e["title"]
         if not title:
+            continue
+        if not channel_wanted(title):
             continue
         s = make_stream(e["url"], "tvnow247", label=title, headers=e["headers"])
         if not s:
@@ -1008,8 +1051,83 @@ def merge(raws: list) -> list:
     return groups
 
 
+# --------------------------------------------------------------------------- popularity ranking
+# Lower tier = listed first. Matches inside one tier stay in kick-off order (live ones first).
+# Edit the lists below to change the order; each regex is tested against the deaccented league name.
+LEAGUE_TIERS = [
+    (0, r"(english|england).*premier league|^premier league$|\bepl\b"),
+    (1, r"^(uefa )?champions league|world cup|\beuro(pean championship)?\b 20|copa america|africa cup|nations league"),
+    (2, r"la ?liga(?! 2)|spanish la liga|primera division"),
+    (3, r"bundesliga(?! 2)|german bundesliga"),
+    (4, r"serie a\b|italian serie a"),
+    (5, r"ligue 1|french ligue 1"),
+    (6, r"europa (league|conference)|conference league"),
+    (7, r"england|english|\befl\b|championship|fa cup|carabao|league (one|two)|\bwsl\b|premier league 2"),
+    (8, r"spanish|spain|copa del rey|segunda|supercopa|la liga 2"),
+    (9, r"french|france|coupe de france|ligue 2"),
+    (10, r"german|germany|dfb|2\. ?bundesliga"),
+    (11, r"portug|primeira|primeria|liga portugal|taca"),
+    (12, r"italian|italy|coppa italia|serie b"),
+    (13, r"eredivisie|dutch|netherlands|scottish|scotland|turkish|super lig|belgian|pro league|mls|major league soccer|saudi|"
+         r"brasileir|brazil|argentin|libertadores|sudamericana|liga mx|mexic"),
+]
+SPORT_TIERS = [  # when the league did not match: football 30, then the other big sports
+    (31, r"nba|basketball"), (32, r"nfl|american.football"), (33, r"formula|\bf1\b|motorsport|motogp"),
+    (34, r"ufc|fighting|boxing|\bmma\b|wwe"), (35, r"nhl|hockey"), (36, r"mlb|baseball"),
+    (37, r"tennis|tenis"), (38, r"rugby|cricket|golf|volleyball|handball|padel"),
+]
+COUNTRY_ORDER = ["GB", "UK", "ES", "FR", "DE", "PT", "IT", "US", "NL", "BR", "AR", "MX", "TR", "SA", "BE", "SE"]  # channel groups
+CLUB_TIERS = [  # only used for football events whose league name is missing or generic
+    (0, ("arsenal", "chelsea", "liverpool", "manchester city", "man city", "manchester united", "man united", "tottenham",
+         "newcastle", "aston villa", "west ham", "brighton", "everton", "fulham", "crystal palace", "wolves", "brentford",
+         "nottingham forest", "bournemouth", "leeds", "burnley", "sunderland")),
+    (2, ("real madrid", "barcelona", "atletico madrid", "sevilla", "real sociedad", "villarreal", "athletic club", "valencia", "betis")),
+    (3, ("bayern", "dortmund", "leverkusen", "leipzig", "frankfurt", "stuttgart")),
+    (4, ("juventus", "inter milan", "internazionale", "ac milan", "napoli", "roma", "lazio", "atalanta", "fiorentina")),
+    (5, ("paris saint", "psg", "marseille", "lyon", "monaco", "lille")),
+    (11, ("benfica", "sporting cp", "sporting lisbon", "fc porto", "braga")),
+]
+_LEAGUE_RX = [(t, re.compile(rx, re.I)) for t, rx in LEAGUE_TIERS]
+_CLUB_RX = [(t, re.compile(r"\b(?:" + "|".join(re.escape(c) for c in clubs) + r")\b")) for t, clubs in CLUB_TIERS]
+_SPORT_TIER_RX = [(t, re.compile(rx, re.I)) for t, rx in SPORT_TIERS]
+_GENERIC_LEAGUE = re.compile(r"^(soccer|football|futbol|deportes?.*|eventos.*|basketball|hockey)\W*$", re.I)
+
+
+def popularity_tier(ev: dict) -> int:
+    league = deaccent(ev.get("league") or "").lower().strip()
+    sport = ev.get("sport") or "other"
+    is_country_group = bool(re.fullmatch(r"[A-Z]{2}|WW", ev.get("league") or ""))
+    if league and not is_country_group:
+        for tier, rx in _LEAGUE_RX:
+            if rx.search(league):
+                return tier
+    title = ev.get("title") or ""
+    if "🏈" in title:   # some sources file American football under "football"
+        return 32
+    if "🏀" in title:
+        return 31
+    if sport == "football" and not is_country_group:
+        teams = " ".join(deaccent(ev.get(k) or "").lower() for k in ("home", "away"))
+        if teams.strip():
+            for tier, rx in _CLUB_RX:
+                if rx.search(teams):
+                    return tier
+    if sport == "football":
+        return 30 if not is_country_group else 40 + _country_rank(ev.get("league"))
+    for tier, rx in _SPORT_TIER_RX:
+        if rx.search(f"{league} {sport}"):
+            return tier
+    if is_country_group:
+        return 40 + _country_rank(ev.get("league"))
+    return 39
+
+
+def _country_rank(code: Optional[str]) -> int:
+    return COUNTRY_ORDER.index(code) if code in COUNTRY_ORDER else len(COUNTRY_ORDER)
+
+
 def build_event(g: Group) -> dict:
-    streams = sorted(g.streams, key=lambda s: (SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))
+    streams = sorted(g.streams, key=lambda s: (s.get("type") == "embed", SOURCE_PRIORITY.get(s["source_id"], 50), s.get("label") or ""))  # direct video before web pages
     start_ms = int(g.start.timestamp() * 1000) if g.start else None
     duration = DURATION_MIN.get(g.sport, 150)
     return {
@@ -1154,6 +1272,11 @@ def main() -> int:
 
     events = [build_event(g) for g in merge(raws)]
 
+    if RBTV_MODE == "fallback":
+        for ev in events:  # RBTV never stands alone: without another source the event is dropped
+            if all(st["source_id"] == "rbtv" for st in ev["streams"]):
+                ev["streams"] = []
+
     kept = []
     for ev in events:
         if not ev["streams"]:
@@ -1165,7 +1288,9 @@ def main() -> int:
             if end < now.timestamp():
                 continue
         kept.append(ev)
-    kept.sort(key=lambda e: (e["start_ms"] is None, e["start_ms"] or 0, e.get("league") or "", e["title"]))
+    for ev in kept:
+        ev["priority"] = popularity_tier(ev)  # 0 = England Premier League ... higher = less prominent
+    kept.sort(key=lambda e: (e["priority"], e["start_ms"] is None, e["start_ms"] or 0, e.get("league") or "", e["title"]))
 
     if not args.no_logos:
         n = enrich_logos(kept, now)
