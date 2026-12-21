@@ -1090,14 +1090,31 @@ class Group:
     image: Optional[str] = None
     start: Optional[datetime] = None
     start_rank: int = 9
+    start_source_prio: int = 50  # SOURCE_PRIORITY of the stream that supplied `start`
     live_hint: bool = False
     streams: list = field(default_factory=list)
     sources: set = field(default_factory=set)
 
     def absorb(self, r: Raw):
         self.sources.add(r.source)
-        if r.start and (self.start is None or r.start_rank < self.start_rank):
-            self.start, self.start_rank = r.start, r.start_rank
+        if r.start:
+            new_prio = SOURCE_PRIORITY.get(r.source, 50)
+            take = False
+            if self.start is None:
+                take = True
+            elif r.start_rank < self.start_rank:
+                # Better precision — but do not let a low-priority "exact" stamp
+                # overwrite a high-priority kickoff when they disagree by >2h
+                # (e.g. Reproductor Web 15:00 stamping over SportsOnline 20:00).
+                delta_h = abs((r.start - self.start).total_seconds()) / 3600.0
+                if new_prio <= self.start_source_prio or delta_h <= 2.0:
+                    take = True
+            elif r.start_rank == self.start_rank and new_prio < self.start_source_prio:
+                take = True
+            if take:
+                self.start = r.start
+                self.start_rank = r.start_rank
+                self.start_source_prio = new_prio
         if r.live_hint:
             self.live_hint = True
         if r.league and not self.league:
@@ -1145,11 +1162,15 @@ def merge(raws: list) -> list:
                     matched = g
                     break
         if matched is None:
-            matched = Group(key=title_key(r.title) or r.title, sport=r.sport, title=r.title,
-                            league=r.league, home=r.home, away=r.away,
-                            home_logo=r.home_logo, away_logo=r.away_logo,
-                            league_logo=r.league_logo, image=r.image,
-                            start=r.start, start_rank=r.start_rank, live_hint=r.live_hint)
+            matched = Group(
+                key=title_key(r.title) or r.title, sport=r.sport, title=r.title,
+                league=r.league, home=r.home, away=r.away,
+                home_logo=r.home_logo, away_logo=r.away_logo,
+                league_logo=r.league_logo, image=r.image,
+                start=r.start, start_rank=r.start_rank,
+                start_source_prio=SOURCE_PRIORITY.get(r.source, 50),
+                live_hint=r.live_hint,
+            )
             groups.append(matched)
         matched.absorb(r)
     return groups
