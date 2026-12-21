@@ -3,8 +3,10 @@
 """
 script_events_aggregator.py
 
-Merges the sports playlists already produced by this repo into ONE file, events.json,
+Merges a trimmed set of sports playlists into ONE file, events.json,
 that the VertexStream app reads. One entry per real match, with every stream found for it.
+
+Active sources (priority order): SportsOnline, Reproductor Web, Skibid, Formatura Maxi.
 
 Per event: sport, league, home/away team (+logos), start time (UTC, ISO + epoch ms),
 expected duration, a "live_hint" flag and a list of streams ({type, url, headers, label, ...}).
@@ -113,20 +115,27 @@ DURATION_MIN = {
 }
 
 SOURCE_NAMES = {
+    "sportsonline": "SportsOnline",
+    "reproductor_web": "Reproductor Web",
+    "skibid": "Skibid",
+    "formaturamaxi": "Formatura Maxi",
+    # kept for any residual env / merge edge cases
     "fancode": "FanCode", "ppv": "PPV", "ak47": "AK47", "streamed": "Streamed",
-    "sportsonline": "SportsOnline", "rbtv": "RBTV", "playtorrio": "PlayTorrio",
-    "daddylive": "DaddyLive", "zicotv": "ZicoTV",
-    "formaturamaxi": "Formatura Maxi", "icastresana": "Icastresana",
-    "skibid": "Skibid", "tv247us": "TV247US", "tvnow247": "TVNow247",
-    "golxu": "Golxu", "arena4viewer": "Arena4Viewer",
+    "rbtv": "RBTV", "playtorrio": "PlayTorrio", "daddylive": "DaddyLive",
+    "zicotv": "ZicoTV", "icastresana": "Icastresana", "tv247us": "TV247US",
+    "tvnow247": "TVNow247", "golxu": "Golxu", "arena4viewer": "Arena4Viewer",
     "acestream": "AceStream", "ipfs": "IPFS",
 }
 # Lower = shown first. Direct HLS sources first, then embed pages.
 SOURCE_PRIORITY = {
-    "sportsonline": 1, "fancode": 2, "ppv": 3, "streamed": 4, "rbtv": 5 if RBTV_MODE == "full" else 99,
-    "ak47": 6, "playtorrio": 7, "daddylive": 8, "zicotv": 9,
-    "formaturamaxi": 10, "golxu": 11, "skibid": 12, "tv247us": 13,
-    "tvnow247": 14, "icastresana": 15, "arena4viewer": 16, "acestream": 17, "ipfs": 18,
+    "sportsonline": 1,
+    "reproductor_web": 2,
+    "skibid": 3,
+    "formaturamaxi": 4,
+    "fancode": 50, "ppv": 50, "streamed": 50, "rbtv": 99,
+    "ak47": 50, "playtorrio": 50, "daddylive": 50, "zicotv": 50,
+    "golxu": 50, "tv247us": 50, "tvnow247": 50, "icastresana": 50,
+    "arena4viewer": 50, "acestream": 50, "ipfs": 50,
 }
 
 # --------------------------------------------------------------------------- stale-source guard
@@ -596,6 +605,74 @@ def parse_sportsonline(now):
     return out
 
 
+
+def parse_reproductor_web(now):
+    """lista_reproductor_web.m3u – PHP endpoints like SportsOnline (pirlotv style).
+
+    Titles look like: '2026-12-19 09:00 - Serie A - Sassuolo vs Parma - Canal 17 (HD)'
+    """
+    out = []
+    for e in parse_m3u(ROOT / "lista_reproductor_web.m3u"):
+        a = e["attrs"]
+        raw_title = a.get("tvg-name") or e["title"] or ""
+        if not raw_title:
+            continue
+        start, rank = None, 9
+        # ISO-ish leading date+time
+        m = re.match(
+            r"^(\d{4}-\d{2}-\d{2})\s+(\d{1,2}):(\d{2})\s*[-–]\s*(.+)$",
+            raw_title.strip(),
+        )
+        core = raw_title
+        league = a.get("group-title") or None
+        if m:
+            y, mo, d = map(int, m.group(1).split("-"))
+            hh, mm = int(m.group(2)), int(m.group(3))
+            rest = m.group(4).strip()
+            try:
+                start = datetime(y, mo, d, hh, mm, tzinfo=UTC)
+                rank = 0
+            except ValueError:
+                start = None
+            # rest often: "Serie A - Team vs Team - Canal N (HD)"
+            parts = re.split(r"\s[-–]\s", rest)
+            if len(parts) >= 2:
+                league = league or parts[0].strip()
+                # drop trailing canal / option tags for the match core
+                team_part = parts[1].strip()
+                for p in parts[2:]:
+                    if re.search(r"(?i)canal|opci[oó]n|server|hd\b|sd\b", p):
+                        continue
+                    if " vs " in p.lower() or " x " in p.lower():
+                        team_part = p.strip()
+                core = team_part
+            else:
+                core = rest
+        info = parse_title(core if start else raw_title)
+        if info["time"] and start is None:
+            start, rank = resolve_hhmm(*info["time"], now), 2
+        label = info["label"] or "Reproductor Web"
+        s = make_stream(
+            e["url"], "reproductor_web",
+            label=label, lang=info["lang"], quality=info["quality"],
+            headers=e["headers"],
+        )
+        if not s:
+            continue
+        sport = detect_sport(league or "", info["prefix"], info["core"] or core, default="football")
+        title = info["core"] or core
+        if info["home"] and info["away"]:
+            title = f"{info['home']} vs {info['away']}"
+        out.append(Raw(
+            source="reproductor_web", sport=sport,
+            title=title, league=league,
+            home=info["home"], away=info["away"],
+            start=start, start_rank=rank,
+            streams=[s],
+        ))
+    return out
+
+
 def parse_streamed(now):
     out = []
     for e in parse_m3u(ROOT / "lista_streamed.m3u"):
@@ -989,7 +1066,12 @@ def parse_ipfs(now):
     return out
 
 
-PARSERS = [parse_rbtv, parse_sportsonline, parse_streamed, parse_ppv, parse_fancode, parse_ak47, parse_playtorrio, parse_daddylive, parse_zicotv, parse_formaturamaxi, parse_skibid, parse_tv247us, parse_tvnow247, parse_golxu, parse_icastresana, parse_arena4viewer, parse_acestream, parse_ipfs]
+PARSERS = [
+    parse_sportsonline,      # default / highest priority
+    parse_reproductor_web,   # PHP endpoints, same style as SportsOnline
+    parse_skibid,            # clean direct HLS
+    parse_formaturamaxi,     # clean direct HLS
+]
 
 
 # --------------------------------------------------------------------------- merging
