@@ -1,388 +1,444 @@
 <?xml version="1.0" encoding="utf-8"?>
-<eventos generado="2026-12-25 02:29:54" total="779">
+<eventos generado="2026-12-26 13:03:49" total="960">
   <evento>
-    <nombre>Philadelphia Eagles –  Houston Texans</nombre>
+    <nombre>Aston Villa –  Leeds Utd</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>EUA. NFL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>03:15</hora>
-    <url>https://livetv.sx/es/eventinfo/799172232_philadelphia_eagles_houston_texans/</url>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/776402347_aston_villa_leeds_utd/</url>
   </evento>
   <evento>
-    <nombre>TNA Impact</nombre>
+    <nombre>Brujas –  Charleroi</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Lucha</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>04:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810862834_tna_impact/</url>
+    <competicion>Bélgica. Pro League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/776402448_brujas_charleroi/</url>
   </evento>
   <evento>
-    <nombre>Aryna Sabalenka –  Naomi Osaka</nombre>
+    <nombre>Galatasaray –  Turk Telekom</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Torneo amistoso</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/808303667_aryna_sabalenka_naomi_osaka/</url>
+    <competicion>Turquía. BSL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>26:27</hora>
+    <url>https://livetv.sx/es/eventinfo/776406310_galatasaray_turk_telekom/</url>
   </evento>
   <evento>
-    <nombre>Magnitka –  Dinamo St Pburg</nombre>
+    <nombre>Sydney Sixers –  Brisbane Heat</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521122_magnitka_dinamo_st_pburg/</url>
+    <competicion>Australia. BBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>09:05</hora>
+    <url>https://livetv.sx/es/eventinfo/805603627_sydney_sixers_brisbane_heat/</url>
   </evento>
   <evento>
-    <nombre>Tbilisi University –  Lomisa</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Georgia. Campeonato</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/805309526_tbilisi_university_lomisa/</url>
-  </evento>
-  <evento>
-    <nombre>Sydney Kings –  The Hawks</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/772376737_sydney_kings_the_hawks/</url>
-  </evento>
-  <evento>
-    <nombre>PWD SC –  Bashundhara Kings</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/805975629_pwd_sc_bashundhara_kings/</url>
-  </evento>
-  <evento>
-    <nombre>Dhaka Wanderers Club –  Bangladesh Police</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/806243706_dhaka_wanderers_club_bangladesh_police/</url>
-  </evento>
-  <evento>
-    <nombre>Mohammedan –  Chattogram City</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/807824574_mohammedan_chattogram_city/</url>
-  </evento>
-  <evento>
-    <nombre>Amur –  Admiral</nombre>
+    <nombre>Sudáfrica –  Inglaterra</nombre>
     <deporte>Fútbol</deporte>
     <competicion>No especificado</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772444088_amur_admiral/</url>
+    <fecha>26 de diciembre</fecha>
+    <hora>10:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802613778_sud__frica_inglaterra/</url>
   </evento>
   <evento>
-    <nombre>Nomad –  Irtysh Pavlodar</nombre>
+    <nombre>Campeonato Mundial</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Campeonato mundial</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/810716639_campeonato_mundial/</url>
+  </evento>
+  <evento>
+    <nombre>Perth Scorchers –  Melbourne Stars</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. BBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>12:15</hora>
+    <url>https://livetv.sx/es/eventinfo/803017929_perth_scorchers_melbourne_stars/</url>
+  </evento>
+  <evento>
+    <nombre>JHC Spartak –  Krylia Sovetov</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. MHL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776187446_jhc_spartak_krylia_sovetov/</url>
+  </evento>
+  <evento>
+    <nombre>Ziraat Bankasy –  Istanbul Genclik</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. Efeler Ligi</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776922192_ziraat_bankasy_istanbul_genclik/</url>
+  </evento>
+  <evento>
+    <nombre>Fenerbahce 2 –  Ted Ankara</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. TBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802480783_fenerbahce_2_ted_ankara/</url>
+  </evento>
+  <evento>
+    <nombre>Salavat Yulaev –  Avtomobilist</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>13:30</hora>
+    <url>https://livetv.sx/es/eventinfo/776256259_salavat_yulaev_avtomobilist/</url>
+  </evento>
+  <evento>
+    <nombre>Zielona Gora –  Wilki Morskie</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Polonia. PLK</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>75:59</hora>
+    <url>https://livetv.sx/es/eventinfo/776256617_zielona_gora_wilki_morskie/</url>
+  </evento>
+  <evento>
+    <nombre>Beijing Ducks –  Guangdong Southern Tigers</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>87:73</hora>
+    <url>https://livetv.sx/es/eventinfo/776268546_beijing_ducks_guangdong_southern_tigers/</url>
+  </evento>
+  <evento>
+    <nombre>Shanxi Loongs –  Qingdao Eagles</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>74:66</hora>
+    <url>https://livetv.sx/es/eventinfo/776268547_shanxi_loongs_qingdao_eagles/</url>
+  </evento>
+  <evento>
+    <nombre>Jilin Northeast Tigers –  Beijing Royal Fighters</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>55:73</hora>
+    <url>https://livetv.sx/es/eventinfo/776268548_jilin_northeast_tigers_beijing_royal_fighters/</url>
+  </evento>
+  <evento>
+    <nombre>Zenit Kazan –  Belogorie</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Rusia. Copa</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/814110517_zenit_kazan_belogorie/</url>
+  </evento>
+  <evento>
+    <nombre>PSS Sleman –  Persija Yakarta</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815513818_pss_sleman_persija_yakarta/</url>
+  </evento>
+  <evento>
+    <nombre>Persijap –  PSM Macasar</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815513819_persijap_psm_macasar/</url>
+  </evento>
+  <evento>
+    <nombre>Garudayaksa –  Isenmulang Kalteng</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815513820_garudayaksa_isenmulang_kalteng/</url>
+  </evento>
+  <evento>
+    <nombre>Port –  Uthai Thani</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Tailandia. Thai League 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815588308_port_uthai_thani/</url>
+  </evento>
+  <evento>
+    <nombre>Dnipro Kherson –  Bohuslavski Shershni</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. UHL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/807693960_dnipro_kherson_bohuslavski_shershni/</url>
+  </evento>
+  <evento>
+    <nombre>Torpedo U-K –  Saryarka</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Kazajistán. Campeonato</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772443799_nomad_irtysh_pavlodar/</url>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776330769_torpedo_u_k_saryarka/</url>
   </evento>
   <evento>
-    <nombre>Yastreby –  Neftekhimik</nombre>
+    <nombre>Gornyak Rudny –  Kulager</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810582149_yastreby_neftekhimik/</url>
+    <competicion>Kazajistán. Campeonato</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776330770_gornyak_rudny_kulager/</url>
   </evento>
   <evento>
-    <nombre>Belarus U18 –  Medvedi</nombre>
+    <nombre>Almaty –  Arlan Kokshetau</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810582150_belarus_u18_medvedi/</url>
+    <competicion>Kazajistán. Campeonato</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776330771_almaty_arlan_kokshetau/</url>
   </evento>
   <evento>
-    <nombre>Junior –  Dneprovskiye Lvy</nombre>
+    <nombre>Orbi –  TSU</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810582151_junior_dneprovskiye_lvy/</url>
+    <competicion>Georgia. Superliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>40:33</hora>
+    <url>https://livetv.sx/es/eventinfo/811902562_orbi_tsu/</url>
   </evento>
   <evento>
-    <nombre>Rysi –  Belarus U17</nombre>
+    <nombre>Odeschina –  UAT-UKT</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810582152_rysi_belarus_u17/</url>
+    <competicion>Ucrania. 1 Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815596230_odeschina_uat_ukt/</url>
   </evento>
   <evento>
-    <nombre>Torpedo UK (Juvenil) –  Munaishy (Youth)</nombre>
+    <nombre>Drammen –  Ullern</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Juvenil</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/791821352_torpedo_uk_juvenil_munaishy_youth/</url>
+    <competicion>Noruega. Elitserien</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802484391_drammen_ullern/</url>
   </evento>
   <evento>
-    <nombre>Iga Swiatek –  Jasmine Paolini</nombre>
+    <nombre>NTNUИ –  Sarpsborg</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Torneo amistoso</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/808303669_iga_swiatek_jasmine_paolini/</url>
+    <competicion>Noruega. Elitserien</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802484392_ntnui_sarpsborg/</url>
   </evento>
   <evento>
-    <nombre>Caballeros –  Loko</nombre>
+    <nombre>Solberg –  Mjondalen</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/810582153_caballeros_loko/</url>
+    <competicion>Noruega. Elitserien</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802484393_solberg_mjondalen/</url>
   </evento>
   <evento>
-    <nombre>East Bengal (W) –  Nita FA (W)</nombre>
+    <nombre>Stabaek –  Roa</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>India. Mujeres. IWL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/805390110_east_bengal_w_nita_fa_w/</url>
+    <competicion>Noruega. Elitserien</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802484394_stabaek_roa/</url>
   </evento>
   <evento>
-    <nombre>Belstal –  Progress</nombre>
+    <nombre>Ulleval –  Ready</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810582154_belstal_progress/</url>
+    <competicion>Noruega. Elitserien</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802484395_ulleval_ready/</url>
   </evento>
   <evento>
-    <nombre>PWD SC – Bashundhara Kings</nombre>
+    <nombre>Astana –  Aktobe</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/805975629_pvd_sk_bashundhara_kingz/</url>
+    <competicion>Kazajistán. Liga Nacional</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776619385_astana_aktobe/</url>
   </evento>
   <evento>
-    <nombre>Dhaka Wanderers Club – Bangladesh Police</nombre>
+    <nombre>Ho Chi Minh –  Truong Tuoi Dong Nai</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/806243706_dakka_uonderers_klab_bangladesh_polis/</url>
+    <competicion>Vietnam. V.League 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:15</hora>
+    <url>https://livetv.sx/es/eventinfo/815586326_ho_chi_minh_truong_tuoi_dong_nai/</url>
   </evento>
   <evento>
-    <nombre>Mohammedan – Chattogram City</nombre>
+    <nombre>Eastleigh –  Worthing</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/807824574_mohammedan_dakka_chattogram_siti/</url>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815140911_eastleigh_worthing/</url>
   </evento>
   <evento>
-    <nombre>Nassaji – Sanat Naft</nombre>
+    <nombre>Aldershot Town –  Woking</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Irán. Pro League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/772768169_nassadzhi_mazandaran_sanat_naft/</url>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815140912_aldershot_town_woking/</url>
   </evento>
   <evento>
-    <nombre>Persépolis – Chadormalu</nombre>
+    <nombre>Sheffield Utd –  Middlesbrough</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Irán. Pro League</competicion>
-    <fecha>25 de diciembre</fecha>
+    <competicion>Inglaterra. Championship</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/776402381_sheffield_utd_middlesbrough/</url>
+  </evento>
+  <evento>
+    <nombre>Bolton Wanderers –  Burnley</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Championship</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/776402382_bolton_wanderers_burnley/</url>
+  </evento>
+  <evento>
+    <nombre>Chiangrai Utd –  Rayong FK</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Tailandia. Thai League 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815590718_chiangrai_utd_rayong_fk/</url>
+  </evento>
+  <evento>
+    <nombre>Copa del Mundo, Gavere</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ciclocrós</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/802421496_copa_del_mundo_gavere/</url>
+  </evento>
+  <evento>
+    <nombre>iLab –  Kecioren Baglum</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. TBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/802480784_ilab_kecioren_baglum/</url>
+  </evento>
+  <evento>
+    <nombre>Kaisar –  Ulytau</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Kazajistán. Vysheyshaya Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815158957_kaisar_ulytau/</url>
+  </evento>
+  <evento>
+    <nombre>Trefelin –  Briton Ferry</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Gales. Cymru Premier</competicion>
+    <fecha>26 de diciembre</fecha>
     <hora>14:45</hora>
-    <url>https://livetv.sx/es/eventinfo/772930666_persepolis_chadormalu/</url>
+    <url>https://livetv.sx/es/eventinfo/805388317_trefelin_briton_ferry/</url>
   </evento>
   <evento>
-    <nombre>Al Jazira – Al Dhafra</nombre>
+    <nombre>Lada Tl –  Torpedo NN</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>EÁU. Pro League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>14:50</hora>
-    <url>https://livetv.sx/es/eventinfo/772944285_al_dzhazira_abu_dabi_al_zafra/</url>
+    <competicion>No especificado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776476156_lada_tl_torpedo_nn/</url>
   </evento>
   <evento>
-    <nombre>Foolad – Gol Gohar</nombre>
+    <nombre>Bnei Sajnin –  Hapoel Beerseba</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Irán. Pro League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773042783_fulad_gohar/</url>
+    <competicion>Israel. Copa del Estado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815127531_bnei_sajnin_hapoel_beerseba/</url>
   </evento>
   <evento>
-    <nombre>Manama – Al-Najma</nombre>
+    <nombre>Zenit Kazan –  Belogorie</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bahréin. Liga Premier</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773267013_manama_al_nadzhma/</url>
+    <competicion>Rusia. Supercopa</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815529397_zenit_kazan_belogorie/</url>
   </evento>
   <evento>
-    <nombre>Al Ittifaq Maqaba – A`Ali</nombre>
+    <nombre>Izhstal –  Bars</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bahréin. Liga Premier</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773267014_al_ittifak_makaba_aali/</url>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788521130_izhstal_bars/</url>
   </evento>
   <evento>
-    <nombre>Shabab Al Ahli – Al Wahda</nombre>
+    <nombre>Gaziantep –  Sultanbeyli</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>EÁU. Pro League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:35</hora>
-    <url>https://livetv.sx/es/eventinfo/773350479_shabab_al_ahli_al_vahda/</url>
+    <competicion>Turquía. Efeler Ligi</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776477398_gaziantep_sultanbeyli/</url>
   </evento>
   <evento>
-    <nombre>Zaqatala – Sahdag</nombre>
+    <nombre>TFL Altekma –  Fenerbahce</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. Efeler Ligi</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776477407_tfl_altekma_fenerbahce/</url>
+  </evento>
+  <evento>
+    <nombre>Alanya –  Sungurlu</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. Efeler Ligi</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776477416_alanya_sungurlu/</url>
+  </evento>
+  <evento>
+    <nombre>Phantom-2 –  Warta Poznan</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. 1 Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815598211_phantom_2_warta_poznan/</url>
+  </evento>
+  <evento>
+    <nombre>Sarmaty –  Kharkiv</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Ucrania. 1 Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815600192_sarmaty_kharkiv/</url>
+  </evento>
+  <evento>
+    <nombre>Gaziantep BB –  Balikesir</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. TBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802480785_gaziantep_bb_balikesir/</url>
+  </evento>
+  <evento>
+    <nombre>Ormansport –  Mersin</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. TBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802480786_ormansport_mersin/</url>
+  </evento>
+  <evento>
+    <nombre>Mersin (W) –  Emlak Konut Gelisim 2 (W)</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Turquía. Mujeres. TKBL</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/802480791_mersin_w_emlak_konut_gelisim_2_w/</url>
+  </evento>
+  <evento>
+    <nombre>Khankendi –  Simal</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Azerbaiyan. 1 Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/812097991_zagatala_shahdag_kusari/</url>
-  </evento>
-  <evento>
-    <nombre>Al-Shorta – Al-Quwa</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773414193_al_shorta_al_kuva/</url>
-  </evento>
-  <evento>
-    <nombre>Ghaz Al-Shamal – Al-Naft</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773414185_gaz_al_shamal_al_naft/</url>
-  </evento>
-  <evento>
-    <nombre>Al-Zawraa – Al-Karma</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773414188_al_zavraa_al_karma/</url>
-  </evento>
-  <evento>
-    <nombre>HOPS (W) – Kickstart (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>India. Mujeres. IWL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/805390111_hops_w_kickstart_w/</url>
-  </evento>
-  <evento>
-    <nombre>Al-Ramtha – Al-Wehdat</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Jordania. Premier League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/770076754_al_ramtha_al_vehdat/</url>
-  </evento>
-  <evento>
-    <nombre>Newroz – Al-Karkh</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773268175_nevroz_al_karh/</url>
-  </evento>
-  <evento>
-    <nombre>Al-Minaa – Al Jolan</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irak. Stars League</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773414200_al_minaa_al_dzholan/</url>
-  </evento>
-  <evento>
-    <nombre>Al Tadamun Buri – Al-Shabab Manama</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bahréin. 2 Division</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802917131_al_tadamun_buri_al_shabab/</url>
-  </evento>
-  <evento>
-    <nombre>Al Tadamun Buri – Al-Shabab Manama</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bahréin. 2 Division</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:30</hora>
-    <url>https://livetv.sx/es/eventinfo/810674964_al_tadamun_buri_al_shabab/</url>
-  </evento>
-  <evento>
-    <nombre>KACM – FUS Rabat</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Marruecos. Botola Pro</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/786032657_kavkab_marrakesh_fys_rabat/</url>
-  </evento>
-  <evento>
-    <nombre>Valkyrie (W) – AC Taipei (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Mujeres. Mulan League</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>06:30</hora>
-    <url>https://livetv.sx/es/eventinfo/808170050_valkyrie_w_ac_taipei_w/</url>
-  </evento>
-  <evento>
-    <nombre>Hualien (W) – Kaohsiung (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Mujeres. Mulan League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/808170051_hualien_w_kaohsiung_w/</url>
-  </evento>
-  <evento>
-    <nombre>Taichung Sakura (W) – Taipei Bravo (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Mujeres. Mulan League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>09:00</hora>
-    <url>https://livetv.sx/es/eventinfo/808170052_taichung_sakura_w_taipei_bravo_w/</url>
-  </evento>
-  <evento>
-    <nombre>Hang Yuan (W) – Taichung Blue (W)</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Taiwán. Mujeres. Mulan League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>09:30</hora>
-    <url>https://livetv.sx/es/eventinfo/808170053_hang_yuan_w_taichung_blue_w/</url>
-  </evento>
-  <evento>
-    <nombre>City Club – Abahani</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/805977445_siti_klab_abahani/</url>
-  </evento>
-  <evento>
-    <nombre>Rahmatganj – Fortis</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bangladés. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/805986533_rahmatganzh_fortis/</url>
-  </evento>
-  <evento>
-    <nombre>Western Sídney – Newcastle Jets</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Australia. A-League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>10:40</hora>
-    <url>https://livetv.sx/es/eventinfo/775853149_vestern_sidney_uonderers_nykasl_dzhets/</url>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/807567808_khankendi_simal/</url>
   </evento>
   <evento>
     <nombre>Aston Villa – Leeds Utd</nombre>
@@ -391,6 +447,110 @@
     <fecha>26 de diciembre</fecha>
     <hora>14:30</hora>
     <url>https://livetv.sx/es/eventinfo/776402347_aston_villa_lids_ynayted/</url>
+  </evento>
+  <evento>
+    <nombre>Tottenham – Bournemouth</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776767573_tottenhem_bornmut/</url>
+  </evento>
+  <evento>
+    <nombre>Ipswich Town – Brentford</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776767574_ipsvich_taun_brentford/</url>
+  </evento>
+  <evento>
+    <nombre>Fulham – Brighton</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776767575_fulhem_brayton/</url>
+  </evento>
+  <evento>
+    <nombre>Everton – Sunderland</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776767576_everton_sanderlend/</url>
+  </evento>
+  <evento>
+    <nombre>Cortrique – Cercle</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bélgica. Pro League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776767690_kortreyk_serkl_brygge/</url>
+  </evento>
+  <evento>
+    <nombre>Hull City – Liverpool</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/777148732_hall_siti_liverpul/</url>
+  </evento>
+  <evento>
+    <nombre>Standard Lieja – Union Saint-Gilloise</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bélgica. Pro League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/777489020_standard_ynion_sent_zhillua/</url>
+  </evento>
+  <evento>
+    <nombre>RAAL La Louviere – Waasland-Beveren</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Bélgica. Pro League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/777489021_raal_la_luver_vasland_beveren/</url>
+  </evento>
+  <evento>
+    <nombre>Newcastle United – Manchester City</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>22:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777527618_nykasl_ynayted_manchester_siti/</url>
+  </evento>
+  <evento>
+    <nombre>PSS Sleman – Persija Yakarta</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815513818_pss_sleman_persia_dzhakarta/</url>
+  </evento>
+  <evento>
+    <nombre>Persijap – PSM Macasar</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815513819_persidzhap_dzhepara_psm_makassar/</url>
+  </evento>
+  <evento>
+    <nombre>Garudayaksa – Isenmulang Kalteng</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Indonesia. Liga 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815513820_garudaaksa_izenmulang_kalteng/</url>
+  </evento>
+  <evento>
+    <nombre>Ho Chi Minh – Truong Tuoi Dong Nai</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Vietnam. V.League 1</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:15</hora>
+    <url>https://livetv.sx/es/eventinfo/815586326_hoshimin_siti_binfiok_dongnay/</url>
   </evento>
   <evento>
     <nombre>Sheffield Utd – Middlesbrough</nombre>
@@ -417,6 +577,22 @@
     <url>https://livetv.sx/es/eventinfo/776402448_brygge_sharlerua/</url>
   </evento>
   <evento>
+    <nombre>Eastleigh – Worthing</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815140911_istli_uorting/</url>
+  </evento>
+  <evento>
+    <nombre>Aldershot Town – Woking</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815140912_oldershot_taun_uoking/</url>
+  </evento>
+  <evento>
     <nombre>Trefelin – Briton Ferry</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Gales. Cymru Premier</competicion>
@@ -431,6 +607,14 @@
     <fecha>26 de diciembre</fecha>
     <hora>15:00</hora>
     <url>https://livetv.sx/es/eventinfo/807567808_hankendi_shimal/</url>
+  </evento>
+  <evento>
+    <nombre>Bnei Sajnin – Hapoel Beerseba</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Israel. Copa del Estado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815127531_bney_sahnin_hapoel_beer_sheva/</url>
   </evento>
   <evento>
     <nombre>Gokulam (W) – Sethu (W)</nombre>
@@ -641,38 +825,6 @@
     <url>https://livetv.sx/es/eventinfo/776767524_barnet_kolchester_ynayted/</url>
   </evento>
   <evento>
-    <nombre>Tottenham – Bournemouth</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776767573_tottenhem_bornmut/</url>
-  </evento>
-  <evento>
-    <nombre>Ipswich Town – Brentford</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776767574_ipsvich_taun_brentford/</url>
-  </evento>
-  <evento>
-    <nombre>Fulham – Brighton</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776767575_fulhem_brayton/</url>
-  </evento>
-  <evento>
-    <nombre>Everton – Sunderland</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776767576_everton_sanderlend/</url>
-  </evento>
-  <evento>
     <nombre>Wolverhampton – Swansea City</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Inglaterra. Championship</competicion>
@@ -769,14 +921,6 @@
     <url>https://livetv.sx/es/eventinfo/776767642_al_ahli_al_riffa/</url>
   </evento>
   <evento>
-    <nombre>Cortrique – Cercle</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776767690_kortreyk_serkl_brygge/</url>
-  </evento>
-  <evento>
     <nombre>Al-Faisaly Amán – Al Buqa'a</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Jordania. Premier League</competicion>
@@ -817,12 +961,100 @@
     <url>https://livetv.sx/es/eventinfo/776772422_seltik_moteruell/</url>
   </evento>
   <evento>
+    <nombre>Yeovil Town – Sutton United</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140913_yovil_taun_satton_ynayted/</url>
+  </evento>
+  <evento>
+    <nombre>Southend Utd – Hornchurch</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140914_sautend_ynayted_horncherch/</url>
+  </evento>
+  <evento>
+    <nombre>Solihull Moors – Tamworth</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140915_solihall_murs_tamuort/</url>
+  </evento>
+  <evento>
+    <nombre>Scunthorpe Utd – Altrincham</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140916_skantorp_ynayted_oltringem/</url>
+  </evento>
+  <evento>
+    <nombre>Kidderminster – Forest Green Rovers</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140917_kidderminster_harriers_forest_grin_rovers/</url>
+  </evento>
+  <evento>
+    <nombre>Hartlepool Utd – Boston Utd</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140918_hartlpul_ynayted_boston_ynayted/</url>
+  </evento>
+  <evento>
+    <nombre>Harrogate Town – Halifax Town</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140919_harrogeyt_taun_galifaks_taun/</url>
+  </evento>
+  <evento>
+    <nombre>Gateshead – Carlisle Utd</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140920_geytshed_karlayl_ynayted/</url>
+  </evento>
+  <evento>
+    <nombre>Boreham Wood – Wealdstone</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140921_borem_vud_ueldston/</url>
+  </evento>
+  <evento>
+    <nombre>Barrow – AFC Fylde</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. National League</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815140922_barrou_fayld/</url>
+  </evento>
+  <evento>
     <nombre>Newroz – Al-Karkh</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Irak. Stars League</competicion>
     <fecha>26 de diciembre</fecha>
     <hora>17:30</hora>
     <url>https://livetv.sx/es/eventinfo/773414158_navruz_al_karh/</url>
+  </evento>
+  <evento>
+    <nombre>Maccabi Haifa – Hapoel Raanana</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Israel. Copa del Estado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815127532_makkabi_hayfa_hapoel_raanana/</url>
   </evento>
   <evento>
     <nombre>Union Touarga – RS Zemamra</nombre>
@@ -857,14 +1089,6 @@
     <url>https://livetv.sx/es/eventinfo/777109798_aud_heverle_leven_vesterlo/</url>
   </evento>
   <evento>
-    <nombre>Hull City – Liverpool</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/777148732_hall_siti_liverpul/</url>
-  </evento>
-  <evento>
     <nombre>Kilmarnock – Rangers</nombre>
     <deporte>Fútbol</deporte>
     <competicion>Escocia. Premiership</competicion>
@@ -881,28 +1105,12 @@
     <url>https://livetv.sx/es/eventinfo/786032659_ma_tetuan_asfar/</url>
   </evento>
   <evento>
-    <nombre>Standard Lieja – Union Saint-Gilloise</nombre>
+    <nombre>Beitar Jerusalén – Asdod</nombre>
     <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
+    <competicion>Israel. Copa del Estado</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>21:45</hora>
-    <url>https://livetv.sx/es/eventinfo/777489020_standard_ynion_sent_zhillua/</url>
-  </evento>
-  <evento>
-    <nombre>RAAL La Louviere – Waasland-Beveren</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Bélgica. Pro League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>21:45</hora>
-    <url>https://livetv.sx/es/eventinfo/777489021_raal_la_luver_vasland_beveren/</url>
-  </evento>
-  <evento>
-    <nombre>Newcastle United – Manchester City</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Inglaterra. Premier League</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>22:00</hora>
-    <url>https://livetv.sx/es/eventinfo/777527618_nykasl_ynayted_manchester_siti/</url>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815127533_beytar_ashdod/</url>
   </evento>
   <evento>
     <nombre>CODM Meknes – Maghreb de Fès</nombre>
@@ -1095,6 +1303,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>18:00</hora>
     <url>https://livetv.sx/es/eventinfo/786032661_amal_tiznit_radzha_kasablanka/</url>
+  </evento>
+  <evento>
+    <nombre>Al Nassr – Al Wasl</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Liga de Campeones Élite de la AFC</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815523555_al_nassr_al_wasl/</url>
   </evento>
   <evento>
     <nombre>Cesena – Pisa</nombre>
@@ -1301,7 +1517,7 @@
     <deporte>Fútbol</deporte>
     <competicion>Australia. A-League</competicion>
     <fecha>29 de diciembre</fecha>
-    <hora>10:00</hora>
+    <hora>10:45</hora>
     <url>https://livetv.sx/es/eventinfo/785041355_melburn_viktori_vellington_feniks/</url>
   </evento>
   <evento>
@@ -1311,14 +1527,6 @@
     <fecha>29 de diciembre</fecha>
     <hora>14:00</hora>
     <url>https://livetv.sx/es/eventinfo/785522833_heybar_horramabad_esteglal_tegeran/</url>
-  </evento>
-  <evento>
-    <nombre>Mes Shahr Babak – Tractor Sazi</nombre>
-    <deporte>Fútbol</deporte>
-    <competicion>Irán. Pro League</competicion>
-    <fecha>29 de diciembre</fecha>
-    <hora>14:45</hora>
-    <url>https://livetv.sx/es/eventinfo/785612125_mes_shahr_babak_traktor_tebriz/</url>
   </evento>
   <evento>
     <nombre>Sharjah – Al Nasr Dubái</nombre>
@@ -1351,6 +1559,14 @@
     <fecha>29 de diciembre</fecha>
     <hora>15:30</hora>
     <url>https://livetv.sx/es/eventinfo/808170049_garhwal_united_w_gokulam_w/</url>
+  </evento>
+  <evento>
+    <nombre>Mes Shahr Babak – Tractor Sazi</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irán. Pro League</competicion>
+    <fecha>29 de diciembre</fecha>
+    <hora>15:45</hora>
+    <url>https://livetv.sx/es/eventinfo/785612125_mes_shahr_babak_traktor_tebriz/</url>
   </evento>
   <evento>
     <nombre>Al-Talaba – Al-Mosul</nombre>
@@ -1777,212 +1993,412 @@
     <url>https://livetv.sx/es/eventinfo/786585330_benfika_sporting/</url>
   </evento>
   <evento>
-    <nombre>Magnitka – Dinamo St Pburg</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
+    <nombre>Brisbane Roar – Perth Glory</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. Mujeres. A-League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>07:50</hora>
+    <url>https://livetv.sx/es/eventinfo/787687715_brisben_roar_pert_glori/</url>
+  </evento>
+  <evento>
+    <nombre>Brisbane Roar – Perth Glory</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. A-League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>10:40</hora>
+    <url>https://livetv.sx/es/eventinfo/788020532_brisben_roar_pert_glori/</url>
+  </evento>
+  <evento>
+    <nombre>Al Wahda – Hatta</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>EÁU. Pro League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>14:55</hora>
+    <url>https://livetv.sx/es/eventinfo/811075476_al_vahda_hatta/</url>
+  </evento>
+  <evento>
+    <nombre>Shabab Al Ahli – Kalba</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>EÁU. Pro League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>14:55</hora>
+    <url>https://livetv.sx/es/eventinfo/811075477_shabab_al_ahli_al_ittihad_kalba/</url>
+  </evento>
+  <evento>
+    <nombre>Al Buqa'a – Shabab Al-Ordon</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Jordania. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788538234_al_bakaa_shabab_al_ordon/</url>
+  </evento>
+  <evento>
+    <nombre>Al-Naft – Al-Zawraa</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/783143151_al_naft_al_zavraa/</url>
+  </evento>
+  <evento>
+    <nombre>Al-Minaa – Al-Shorta</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>15:30</hora>
+    <url>https://livetv.sx/es/eventinfo/783143152_al_minaa_al_shorta/</url>
+  </evento>
+  <evento>
+    <nombre>Al Jazira – Bani Yas</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>EÁU. Pro League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>17:45</hora>
+    <url>https://livetv.sx/es/eventinfo/811075478_al_dzhazira_abu_dabi_bani_as/</url>
+  </evento>
+  <evento>
+    <nombre>Newroz – Erbil</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/783143149_navruz_erbil/</url>
+  </evento>
+  <evento>
+    <nombre>Al-Quwa – Al Jolan</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/783143150_al_kuva_al_dzholan/</url>
+  </evento>
+  <evento>
+    <nombre>Al-Faisaly Amán – Al-Salt</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Jordania. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788921473_al_faysali_amman_al_salt/</url>
+  </evento>
+  <evento>
+    <nombre>Widad Témara – Raja CA</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Marruecos. Botola Pro</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788922033_vidad_temara_radzha_kasablanka/</url>
+  </evento>
+  <evento>
+    <nombre>Hapoel Haifa – Maccabi Netanya</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Israel. Liga Premier</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789149276_hapoel_hayfa_makkabi_netania/</url>
+  </evento>
+  <evento>
+    <nombre>Hapoel Ramat Gan – Hapoel Tel Aviv</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Israel. Liga Premier</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789181480_hapoel_ramat_gan_hapoel_tel_aviv/</url>
+  </evento>
+  <evento>
+    <nombre>WAC – ASFAR</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Marruecos. Botola Pro</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789182079_vidad_kasablanka_asfar/</url>
+  </evento>
+  <evento>
+    <nombre>Feirense – Tondela</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Segunda Liga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789182392_feyrense_tondela/</url>
+  </evento>
+  <evento>
+    <nombre>Benfica B – Sporting B</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Segunda Liga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789182393_benfika_2_sporting_2/</url>
+  </evento>
+  <evento>
+    <nombre>Maccabi Tel Aviv – Hapoel Beerseba</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Israel. Liga Premier</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789250981_makkabi_tel_aviv_hapoel_beer_sheva/</url>
+  </evento>
+  <evento>
+    <nombre>Newcastle United – Nottingham Forest</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789385086_nykasl_ynayted_nottingem_forest/</url>
+  </evento>
+  <evento>
+    <nombre>Manchester Utd – Sunderland</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789385087_manchester_ynayted_sanderlend/</url>
+  </evento>
+  <evento>
+    <nombre>Fulham – Arsenal</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789385088_fulhem_arsenal/</url>
+  </evento>
+  <evento>
+    <nombre>Crystal Palace – Bournemouth</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789385089_kristal_pelas_bornmut/</url>
+  </evento>
+  <evento>
+    <nombre>Coventry City – Brentford</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789385090_koventri_siti_brentford/</url>
+  </evento>
+  <evento>
+    <nombre>St Johnstone – Heart</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Escocia. Premiership</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789417429_sent_dzhonston_hart_of_midlotian/</url>
+  </evento>
+  <evento>
+    <nombre>Rangers – Dundee</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Escocia. Premiership</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789417430_reyndzhers_dandi/</url>
+  </evento>
+  <evento>
+    <nombre>Kilmarnock – Falkirk</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Escocia. Premiership</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789417431_kilmarnok_falkirk/</url>
+  </evento>
+  <evento>
+    <nombre>Hibernian – St Mirren</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Escocia. Premiership</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789417432_hibernian_sent_mirren/</url>
+  </evento>
+  <evento>
+    <nombre>Dundee United – Celtic</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Escocia. Premiership</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789417433_dandi_ynayted_seltik/</url>
+  </evento>
+  <evento>
+    <nombre>Aberdeen – Motherwell</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Escocia. Premiership</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789417434_aberdin_moteruell/</url>
+  </evento>
+  <evento>
+    <nombre>DHJ – Maghreb de Fès</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Marruecos. Botola Pro</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789453639_difaa_el_dzhadida_magrib_de_fes/</url>
+  </evento>
+  <evento>
+    <nombre>RS Berkan – FUS Rabat</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Marruecos. Botola Pro</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789453640_renessans_berkan_fys_rabat/</url>
+  </evento>
+  <evento>
+    <nombre>Ipswich Town – Chelsea</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/789485229_ipsvich_taun_chelsi/</url>
+  </evento>
+  <evento>
+    <nombre>Aston Villa – Liverpool</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Inglaterra. Premier League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/789485230_aston_villa_liverpul/</url>
+  </evento>
+  <evento>
+    <nombre>Estoril Praia – Alverca</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Primeira Liga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/789486591_eshtoril_praa_alverka/</url>
+  </evento>
+  <evento>
+    <nombre>Lusitania – UD Leiria</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Portugal. Segunda Liga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:15</hora>
+    <url>https://livetv.sx/es/eventinfo/789486608_luzitania_unian_leyria/</url>
+  </evento>
+  <evento>
+    <nombre>Central Coast Mariners – Melbourne City</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. Mujeres. A-League</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>07:15</hora>
+    <url>https://livetv.sx/es/eventinfo/790671826_central_kost_mariners_melburn_siti/</url>
+  </evento>
+  <evento>
+    <nombre>Central Coast Mariners – Melbourne City</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Australia. A-League</competicion>
+    <fecha>31 de diciembre</fecha>
     <hora>10:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521122_magnitka_magnitogorsk_dinamo_sankt_peterburg/</url>
+    <url>https://livetv.sx/es/eventinfo/791023409_central_kost_mariners_melburn_siti/</url>
   </evento>
   <evento>
-    <nombre>Zauralie – Norilsk</nombre>
+    <nombre>Al-Karkh – Zakho</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Irak. Stars League</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>13:15</hora>
+    <url>https://livetv.sx/es/eventinfo/783143153_al_karh_zahu/</url>
+  </evento>
+  <evento>
+    <nombre>Doqarah – Al-Ramtha</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Jordania. Premier League</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/791525532_dokara_al_ramtha/</url>
+  </evento>
+  <evento>
+    <nombre>Zamalek – Al Sharkeyah-ENPPI</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Egipto. Copa</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/791901647_zamalek_al_sharkia_enppi/</url>
+  </evento>
+  <evento>
+    <nombre>Pyramids – National Bank</nombre>
+    <deporte>Fútbol</deporte>
+    <competicion>Egipto. Copa</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/791901648_piramids_neyshnl_bank/</url>
+  </evento>
+  <evento>
+    <nombre>República Checa – Noruega</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/788521123_zaurale_norilsk/</url>
+    <competicion>Campeonato mundial Sub-20</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777229095_chehia_norvegia/</url>
   </evento>
   <evento>
-    <nombre>Chelmet – SKA-VMF</nombre>
+    <nombre>Suecia – Finlandia</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/788521124_chelmet_ska_neva/</url>
+    <competicion>Campeonato mundial Sub-20</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>22:30</hora>
+    <url>https://livetv.sx/es/eventinfo/777605782_shvecia_finlandia/</url>
   </evento>
   <evento>
-    <nombre>Yuzhny Ural – Zvezda Moscú</nombre>
+    <nombre>Canadá – Suiza</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/788521125_yzhniy_ural_zvezda/</url>
+    <competicion>Campeonato mundial Sub-20</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>01:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777963616_kanada_shveycaria/</url>
   </evento>
   <evento>
-    <nombre>Metallurg Mg – Avangard</nombre>
+    <nombre>Minnesota – Winnipeg</nombre>
     <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773120534_metallurg_magnitogorsk_avangard/</url>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105648_minnesota_uayld_vinnipeg_dzhets/</url>
   </evento>
   <evento>
-    <nombre>Rubin Tyumen – Sokol Krasnoyarsk</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521126_rubin_sokol/</url>
-  </evento>
-  <evento>
-    <nombre>Barys – Traktor</nombre>
+    <nombre>Montreal – Toronto</nombre>
     <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773193972_baris_traktor/</url>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105649_monreal_kanadiens_toronto_meypl_lifs/</url>
   </evento>
   <evento>
-    <nombre>Tambov – AKM</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>17:30</hora>
-    <url>https://livetv.sx/es/eventinfo/788521127_tambov_akm/</url>
-  </evento>
-  <evento>
-    <nombre>Neftekhimik – Ak Bars</nombre>
+    <nombre>Boston – NY Islanders</nombre>
     <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773415258_neftehimik_ak_bars/</url>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105650_boston_bryinz_ny_york_aylenders/</url>
   </evento>
   <evento>
-    <nombre>Nomad – Irtysh Pavlodar</nombre>
+    <nombre>Buffalo – New Jersey</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Kazajistán. Campeonato</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772443799_nomad_irtish/</url>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105651_baffalo_seybrz_ny_dzhersi_devilz/</url>
   </evento>
   <evento>
-    <nombre>Torpedo UK (Juvenil) – Munaishy (Youth)</nombre>
+    <nombre>Carolina – Pittsburgh</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Juvenil</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/791821352_torpedo_uk_youth_munaishy_youth/</url>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105652_karolina_harrikeynz_pittsburg_pingvinz/</url>
   </evento>
   <evento>
-    <nombre>Caballeros – Loko</nombre>
+    <nombre>Nashville – Detroit</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>11:30</hora>
-    <url>https://livetv.sx/es/eventinfo/810582153_knights_loko/</url>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105653_neshvill_predatorz_detroyt_red_uingz/</url>
   </evento>
   <evento>
-    <nombre>Zubry – Dynamo-Olimpik</nombre>
+    <nombre>EUA – Alemania</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Bielorrusia. Vysheyshaya Liga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810582155_zubry_dynamo_olimpik/</url>
-  </evento>
-  <evento>
-    <nombre>Tolpar – Dinamo Szynnik</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>15:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773043854_tolpar_dinamo_shinnik/</url>
-  </evento>
-  <evento>
-    <nombre>Gornyak Rudny – Kulager</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Kazajistán. Campeonato</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773120194_gornak_kulager/</url>
-  </evento>
-  <evento>
-    <nombre>Aktobe – Beibarys Atyrau</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Kazajistán. Campeonato</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773120196_aktobe_beybaris/</url>
-  </evento>
-  <evento>
-    <nombre>Almaty – Arlan Kokshetau</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Kazajistán. Campeonato</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773193675_almati_arlan/</url>
-  </evento>
-  <evento>
-    <nombre>Red Machine – Almaz</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773415863_krasnaa_mashina_ynior_almaz/</url>
-  </evento>
-  <evento>
-    <nombre>Dizel – Ryazan</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521128_dizel_razan/</url>
-  </evento>
-  <evento>
-    <nombre>Buran Voronezh – Kaluga</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521129_buran_voronezh_kaluga/</url>
-  </evento>
-  <evento>
-    <nombre>Tohoku Free Blades – Red Eagles Hokkaido</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>ALIH</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>07:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802534677_tohoku_free_blades_red_eagles_hokkaido/</url>
-  </evento>
-  <evento>
-    <nombre>Sakhalinskie Akuly – Amurskie Tigry</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/775474476_sahalinskie_akuli_amurskie_tigri/</url>
-  </evento>
-  <evento>
-    <nombre>Barys (Juvenil) – Karmet (Juvenil)</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Juvenil</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>08:00</hora>
-    <url>https://livetv.sx/es/eventinfo/791821362_barys_youth_karmet_youth/</url>
-  </evento>
-  <evento>
-    <nombre>Nomad – Irtysh Pavlodar</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Kazajistán. Campeonato</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/775903340_nomad_irtish/</url>
-  </evento>
-  <evento>
-    <nombre>Krasnoyarskiye Rysi – AKM-Junior</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776048539_krasnoarskie_risi_akm_ynior/</url>
-  </evento>
-  <evento>
-    <nombre>Mikhailov Academy – JHC Atlant</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. MHL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776048540_akademia_mihaylova_atlant/</url>
+    <competicion>Campeonato mundial Sub-20</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>03:30</hora>
+    <url>https://livetv.sx/es/eventinfo/778311923_ssha_germania/</url>
   </evento>
   <evento>
     <nombre>JHC Spartak – Krylia Sovetov</nombre>
@@ -2033,28 +2449,12 @@
     <url>https://livetv.sx/es/eventinfo/807693960_dnepr_boguslavskie_shershni/</url>
   </evento>
   <evento>
-    <nombre>Dnipro Kherson – Boguslavskie Hornets</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Ucrania. UHL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/808153765_dnipro_kherson_boguslavskie_hornets/</url>
-  </evento>
-  <evento>
     <nombre>Lada Tl – Torpedo NN</nombre>
     <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
     <fecha>26 de diciembre</fecha>
     <hora>15:00</hora>
     <url>https://livetv.sx/es/eventinfo/776476156_lada_torpedo/</url>
-  </evento>
-  <evento>
-    <nombre>Izhstal – Bars</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521130_izhstal_bars/</url>
   </evento>
   <evento>
     <nombre>Lokomotiv – Spartak M</nombre>
@@ -2087,6 +2487,14 @@
     <fecha>26 de diciembre</fecha>
     <hora>16:10</hora>
     <url>https://livetv.sx/es/eventinfo/803255813_langnau_taygers_adler_mangeym/</url>
+  </evento>
+  <evento>
+    <nombre>Langnau – Mannheim</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Copa Spengler</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>16:10</hora>
+    <url>https://livetv.sx/es/eventinfo/815540768_langnau_mannheim/</url>
   </evento>
   <evento>
     <nombre>Skelleftea – Lulea</nombre>
@@ -2225,6 +2633,38 @@
     <url>https://livetv.sx/es/eventinfo/802365673_germany_u18_czech_republic_u18/</url>
   </evento>
   <evento>
+    <nombre>Poprad – Liptovsky Mikulas</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116081_poprad_liptovski_mikulash/</url>
+  </evento>
+  <evento>
+    <nombre>Nitra – Zvolen</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116082_nitra_zvolen/</url>
+  </evento>
+  <evento>
+    <nombre>Kosice – Dukla Michalovce</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116083_koshice_dukla_mihalovce/</url>
+  </evento>
+  <evento>
+    <nombre>Slovan – Trencin</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116084_slovan_dukla_trenchin/</url>
+  </evento>
+  <evento>
     <nombre>Ocelari Trinec – Vitkovice</nombre>
     <deporte>Hockey</deporte>
     <competicion>República Checa. Extraliga</competicion>
@@ -2239,6 +2679,14 @@
     <fecha>26 de diciembre</fecha>
     <hora>18:00</hora>
     <url>https://livetv.sx/es/eventinfo/776922450_olomouc_kometa/</url>
+  </evento>
+  <evento>
+    <nombre>Zilina – Banska Bystrica</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116085_zhilina_banska_bistrica/</url>
   </evento>
   <evento>
     <nombre>Oerebro – Vaxjo</nombre>
@@ -2265,12 +2713,28 @@
     <url>https://livetv.sx/es/eventinfo/777075570_ferestad_borkleven/</url>
   </evento>
   <evento>
-    <nombre>República Checa – Noruega</nombre>
+    <nombre>Olimpija – Salzburgo</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Campeonato mundial Sub-20</competicion>
+    <competicion>Austria. Eishockey-Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116079_olimpia_red_bull_zalcburg/</url>
+  </evento>
+  <evento>
+    <nombre>Nove Zamky – Topolcany</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. 1. Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815116080_nove_zamki_topolchani/</url>
+  </evento>
+  <evento>
+    <nombre>Presov – Spisska Nova Ves</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Eslovaquia. Extraliga</competicion>
     <fecha>26 de diciembre</fecha>
     <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/777229095_chehia_norvegia/</url>
+    <url>https://livetv.sx/es/eventinfo/815116086_hk_21_preshov_spishska_nova_ves/</url>
   </evento>
   <evento>
     <nombre>Eslovaquia U18 – Suiza U18</nombre>
@@ -2297,14 +2761,6 @@
     <url>https://livetv.sx/es/eventinfo/810824624_frelunda_sbornaa_studentov_ssha/</url>
   </evento>
   <evento>
-    <nombre>Suecia – Finlandia</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Campeonato mundial Sub-20</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>22:30</hora>
-    <url>https://livetv.sx/es/eventinfo/777605782_shvecia_finlandia/</url>
-  </evento>
-  <evento>
     <nombre>Florida – Tampa Bay</nombre>
     <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
@@ -2313,60 +2769,20 @@
     <url>https://livetv.sx/es/eventinfo/777963037_florida_panterz_tampa_bey_laytning/</url>
   </evento>
   <evento>
-    <nombre>Canadá – Suiza</nombre>
+    <nombre>Hamilton Havoc – Toronto</nombre>
     <deporte>Hockey</deporte>
-    <competicion>Campeonato mundial Sub-20</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>01:00</hora>
-    <url>https://livetv.sx/es/eventinfo/777963616_kanada_shveycaria/</url>
-  </evento>
-  <evento>
-    <nombre>Minnesota – Winnipeg</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
+    <competicion>EUA. Mujeres. NWHL</competicion>
     <fecha>27 de diciembre</fecha>
     <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105648_minnesota_uayld_vinnipeg_dzhets/</url>
+    <url>https://livetv.sx/es/eventinfo/815548941_gamilton_hevok_toronto/</url>
   </evento>
   <evento>
-    <nombre>Montreal – Toronto</nombre>
+    <nombre>Vegas Vanguards – Boston</nombre>
     <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
+    <competicion>EUA. Mujeres. NWHL</competicion>
     <fecha>27 de diciembre</fecha>
     <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105649_monreal_kanadiens_toronto_meypl_lifs/</url>
-  </evento>
-  <evento>
-    <nombre>Boston – NY Islanders</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105650_boston_bryinz_ny_york_aylenders/</url>
-  </evento>
-  <evento>
-    <nombre>Buffalo – New Jersey</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105651_baffalo_seybrz_ny_dzhersi_devilz/</url>
-  </evento>
-  <evento>
-    <nombre>Carolina – Pittsburgh</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105652_karolina_harrikeynz_pittsburg_pingvinz/</url>
-  </evento>
-  <evento>
-    <nombre>Nashville – Detroit</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105653_neshvill_predatorz_detroyt_red_uingz/</url>
+    <url>https://livetv.sx/es/eventinfo/815548942_vegas_vangards_boston/</url>
   </evento>
   <evento>
     <nombre>Washington – Columbus</nombre>
@@ -2375,14 +2791,6 @@
     <fecha>27 de diciembre</fecha>
     <hora>03:00</hora>
     <url>https://livetv.sx/es/eventinfo/778243710_vashington_kepitalz_kolambus_bly_dzhekets/</url>
-  </evento>
-  <evento>
-    <nombre>EUA – Alemania</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Campeonato mundial Sub-20</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>03:30</hora>
-    <url>https://livetv.sx/es/eventinfo/778311923_ssha_germania/</url>
   </evento>
   <evento>
     <nombre>Calgary – Vancouver</nombre>
@@ -2617,6 +3025,14 @@
     <url>https://livetv.sx/es/eventinfo/807708437_luleo_shellefteo/</url>
   </evento>
   <evento>
+    <nombre>Graz – Klagenfurt</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Austria. Eishockey-Liga</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>16:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815517713_grac_naynti_nayners_klagenfurt/</url>
+  </evento>
+  <evento>
     <nombre>Straubing Tigers – Krefeld Pinguine</nombre>
     <deporte>Hockey</deporte>
     <competicion>Alemania. DEL</competicion>
@@ -2801,6 +3217,14 @@
     <url>https://livetv.sx/es/eventinfo/780853913_chikago_vulvz_grand_rapids_griffins/</url>
   </evento>
   <evento>
+    <nombre>San Jose Sea Lions – New York</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. Mujeres. NWHL</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>23:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815548943_san_hose_si_layons_ny_york/</url>
+  </evento>
+  <evento>
     <nombre>Medicine Hat Tigers – Red Deer Rebels</nombre>
     <deporte>Hockey</deporte>
     <competicion>Canadá. WHL</competicion>
@@ -2919,6 +3343,14 @@
     <fecha>28 de diciembre</fecha>
     <hora>02:00</hora>
     <url>https://livetv.sx/es/eventinfo/781240888_monreal_kanadiens_dallas_starz/</url>
+  </evento>
+  <evento>
+    <nombre>Seattle Torrent – Minnesota</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. Mujeres. NWHL</competicion>
+    <fecha>28 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815548944_sietl_torrent_minnesota/</url>
   </evento>
   <evento>
     <nombre>Seattle Thunderbirds – Spokane Chiefs</nombre>
@@ -3481,20 +3913,20 @@
     <url>https://livetv.sx/es/eventinfo/784377352_vankuver_kenaks_los_andzheles_kingz/</url>
   </evento>
   <evento>
+    <nombre>Omskiye Kryliya – Zauralie</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Rusia. VHL</competicion>
+    <fecha>29 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788521140_omskie_krila_zaurale/</url>
+  </evento>
+  <evento>
     <nombre>Yugra – Norilsk</nombre>
     <deporte>Hockey</deporte>
     <competicion>Rusia. VHL</competicion>
     <fecha>29 de diciembre</fecha>
     <hora>14:00</hora>
     <url>https://livetv.sx/es/eventinfo/788521139_ygra_norilsk/</url>
-  </evento>
-  <evento>
-    <nombre>Omskiye Kryliya – Zauralie</nombre>
-    <deporte>Hockey</deporte>
-    <competicion>Rusia. VHL</competicion>
-    <fecha>29 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/788521140_omskie_krila_zaurale/</url>
   </evento>
   <evento>
     <nombre>Avangard – Neftekhimik</nombre>
@@ -3961,244 +4393,580 @@
     <url>https://livetv.sx/es/eventinfo/787232404_kolorado_evelansh_sent_luis_blyz/</url>
   </evento>
   <evento>
-    <nombre>Sydney Kings – The Hawks</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/772376737_sidney_kingz_illavarra_hoks/</url>
-  </evento>
-  <evento>
-    <nombre>Hapoel T-A – Hapoel Galil Elion</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Israel. Ligat Ha'Al</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/780319660_hapoel_tel_aviv_hapoel_galil_elion_cfat/</url>
-  </evento>
-  <evento>
-    <nombre>Galatasaray – Botas</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. Mujeres. Copa</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/811289383_galatasaray_botash/</url>
-  </evento>
-  <evento>
-    <nombre>Bahcesehir Koleji – Trabzonspor</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. BSL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773416143_bahcheshehir_trabzonspor/</url>
-  </evento>
-  <evento>
-    <nombre>Dubai – Bosna Royal</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Liga del Adriático</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773562595_dubay_bosna/</url>
-  </evento>
-  <evento>
-    <nombre>Nueva York – San Antonio</nombre>
-    <deporte>Baloncesto</deporte>
+    <nombre>Seattle Kraken – Filadelfia</nombre>
+    <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773564053_ny_york_niks_san_antonio_spers/</url>
+    <fecha>30 de diciembre</fecha>
+    <hora>04:40</hora>
+    <url>https://livetv.sx/es/eventinfo/787311562_sietl_kraken_filadelfia_flayerz/</url>
   </evento>
   <evento>
-    <nombre>Fenerbahce – Nesibe Aydin</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. Mujeres. Copa</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/811289384_fenerbahche_nesibe_aydin/</url>
-  </evento>
-  <evento>
-    <nombre>Boston – Miami</nombre>
-    <deporte>Baloncesto</deporte>
+    <nombre>Anaheim – Toronto</nombre>
+    <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>21:30</hora>
-    <url>https://livetv.sx/es/eventinfo/773931849_boston_seltiks_mayami_hit/</url>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:00</hora>
+    <url>https://livetv.sx/es/eventinfo/787351063_anahaym_daks_toronto_meypl_lifs/</url>
   </evento>
   <evento>
-    <nombre>LA Lakers – Filadelfia</nombre>
-    <deporte>Baloncesto</deporte>
+    <nombre>Tri-City Americans – Portland Winterhawks</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:05</hora>
+    <url>https://livetv.sx/es/eventinfo/787361524_tray_siti_amerikans_portlend_vinterhoks/</url>
+  </evento>
+  <evento>
+    <nombre>Spokane Chiefs – Wenatchee Wild</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:05</hora>
+    <url>https://livetv.sx/es/eventinfo/787361525_spokan_chifs_uenatchi_uayld/</url>
+  </evento>
+  <evento>
+    <nombre>Seattle Thunderbirds – Edmonton Oil Kings</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:05</hora>
+    <url>https://livetv.sx/es/eventinfo/787361526_sietl_tanderberdz_edmonton_oyl_kingz/</url>
+  </evento>
+  <evento>
+    <nombre>Amur – Sochi</nombre>
+    <deporte>Hockey</deporte>
     <competicion>No especificado</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>00:00</hora>
-    <url>https://livetv.sx/es/eventinfo/774307624_los_andzheles_leykers_filadelfia_seventi_siksers/</url>
-  </evento>
-  <evento>
-    <nombre>Minnesota – Oklahoma</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/774755240_minnesota_timbervulvz_oklahoma_siti_tander/</url>
-  </evento>
-  <evento>
-    <nombre>Taiwan Beer Leopards – New Taipei CTBC DEA</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Taiwán. TPBL</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/794813270_taiwan_beer_leopards_new_taipei_ctbc_dea/</url>
-  </evento>
-  <evento>
-    <nombre>TNT Tropang Giga – Road Warriors</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Filipinas. PBA Governors' Cup</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/800746082_tnt_katropa_nleks_road_varriors/</url>
-  </evento>
-  <evento>
-    <nombre>Hapoel Haifa – Kiryat Motzkin</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Israel. Liga Leumit</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:15</hora>
-    <url>https://livetv.sx/es/eventinfo/811183539_hapoel_hayfa_makkabi_kirat_mockin/</url>
-  </evento>
-  <evento>
-    <nombre>Zhetysu (W) – Turan (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Kazajistán. Mujeres. Liga Nacional</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:30</hora>
-    <url>https://livetv.sx/es/eventinfo/808159191_zhetysu_w_turan_w/</url>
-  </evento>
-  <evento>
-    <nombre>Sichuan Blue Whales – Guangzhou</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:35</hora>
-    <url>https://livetv.sx/es/eventinfo/772776173_sichuan_bly_ueyls_guanchzhou_long_layons/</url>
-  </evento>
-  <evento>
-    <nombre>Shenzhen Aviators – Zhejiang Lions</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:35</hora>
-    <url>https://livetv.sx/es/eventinfo/772776174_shenchzhen_aviators_chzheczan_layons/</url>
-  </evento>
-  <evento>
-    <nombre>Shanghai Sharks – Shandong Kirin</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:35</hora>
-    <url>https://livetv.sx/es/eventinfo/772776175_shanhay_sharks_shandun_kirin/</url>
-  </evento>
-  <evento>
-    <nombre>Ningbo Rockets – Jiangsu Dragons</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:35</hora>
-    <url>https://livetv.sx/es/eventinfo/772776176_ninbo_rokets_czansu_dregons/</url>
-  </evento>
-  <evento>
-    <nombre>Nanjing Monkey Kings – Zhejiang Golden Bulls</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>13:35</hora>
-    <url>https://livetv.sx/es/eventinfo/772776177_nankin_manki_kings_chzheczan_golden_bullz/</url>
-  </evento>
-  <evento>
-    <nombre>Liaoning Flying Leopards – Tianjin Pioneers</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772776178_laonin_flain_leopards_tanczin_payonirs/</url>
-  </evento>
-  <evento>
-    <nombre>Xinjiang Flying Tigers – Fujian Xunxing</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>China. CBA</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>14:00</hora>
-    <url>https://livetv.sx/es/eventinfo/772829477_sinczan_flaing_taygers_fuczan_synsin/</url>
-  </evento>
-  <evento>
-    <nombre>Astana – Aktobe</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Kazajistán. Liga Nacional</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773120165_astana_aktobe/</url>
-  </evento>
-  <evento>
-    <nombre>Golden State – Denver</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>05:30</hora>
-    <url>https://livetv.sx/es/eventinfo/775117483_golden_steyt_uorriorz_denver_naggets/</url>
-  </evento>
-  <evento>
-    <nombre>Kaohsiung Aquas – Hsinchu Jko Lioneers</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Taiwán. TPBL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>08:30</hora>
-    <url>https://livetv.sx/es/eventinfo/802480104_kaohsiung_aquas_hsinchu_jko_lioneers/</url>
-  </evento>
-  <evento>
-    <nombre>Tasmania JackJumpers – SE Melbourne Phoenix</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Australia. NBL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>10:30</hora>
-    <url>https://livetv.sx/es/eventinfo/775828588_tasmania_dzhekdzhampers_saut_ist_melburn_feniks/</url>
-  </evento>
-  <evento>
-    <nombre>Taipei Taishin Mars – New Taipei Kings</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Taiwán. TPBL</competicion>
-    <fecha>26 de diciembre</fecha>
+    <fecha>30 de diciembre</fecha>
     <hora>11:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802480107_taipei_taishin_mars_new_taipei_kings/</url>
+    <url>https://livetv.sx/es/eventinfo/788060705_amur_sochi/</url>
   </evento>
   <evento>
-    <nombre>Almaty Legion – Barsy 2</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Kazajistán. Liga Nacional</competicion>
-    <fecha>26 de diciembre</fecha>
+    <nombre>Admiral – Sibir</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>11:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788119161_admiral_sibir/</url>
+  </evento>
+  <evento>
+    <nombre>Finlandia U18 – República Checa U18</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Partido amistoso</competicion>
+    <fecha>30 de diciembre</fecha>
     <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776046041_almatinskiy_legion_barsi_2/</url>
+    <url>https://livetv.sx/es/eventinfo/808296659_finland_u18_czech_republic_u18/</url>
   </evento>
   <evento>
-    <nombre>Denizli – Fenerbahce</nombre>
+    <nombre>Avtomobilist – Metallurg Mg</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788665468_avtomobilist_metallurg_magnitogorsk/</url>
+  </evento>
+  <evento>
+    <nombre>Suiza U18 – Alemania U18</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Partido amistoso</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/808296660_switzerland_u18_germany_u18/</url>
+  </evento>
+  <evento>
+    <nombre>Ocelari Trinec – Rytiri Kladno</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788922918_ocelarzhi_trshinec_ritirzhi_kladno/</url>
+  </evento>
+  <evento>
+    <nombre>Karlovy Vary – Kometa Brno</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054379_energia_kometa/</url>
+  </evento>
+  <evento>
+    <nombre>Dinamo Mn – Lada Tl</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985177_dinamo_minsk_lada/</url>
+  </evento>
+  <evento>
+    <nombre>Torpedo NN – Severstal</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985178_torpedo_severstal/</url>
+  </evento>
+  <evento>
+    <nombre>Lokomotiv – Ak Bars</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985179_lokomotiv_ak_bars/</url>
+  </evento>
+  <evento>
+    <nombre>TPS – HPK</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Liiga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985963_tps_hpk/</url>
+  </evento>
+  <evento>
+    <nombre>Saipa – Lukko</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Liiga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985964_saypa_lukko/</url>
+  </evento>
+  <evento>
+    <nombre>Karpat – Tappara</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Liiga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985965_karpat_oulu_tappara/</url>
+  </evento>
+  <evento>
+    <nombre>KooKoo – Jokerit</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Liiga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985966_kookoo_kouvola_yokerit/</url>
+  </evento>
+  <evento>
+    <nombre>Jyvaskyla – Sport Vaasan</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Liiga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985967_yvaskyla_sport/</url>
+  </evento>
+  <evento>
+    <nombre>RoKi – Hermes</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Mestis</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985981_roki_germes/</url>
+  </evento>
+  <evento>
+    <nombre>Pyry – KeuPa</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Mestis</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985982_piri_keupa/</url>
+  </evento>
+  <evento>
+    <nombre>K-Vantaa – TuTo</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Mestis</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985983_k_vantaa_tuto/</url>
+  </evento>
+  <evento>
+    <nombre>IPK – JoKP</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Finlandia. Mestis</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985984_ipk_yokipoat/</url>
+  </evento>
+  <evento>
+    <nombre>Mladá-Boleslav – Pilsen</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788986162_mlada_boleslav_shkoda/</url>
+  </evento>
+  <evento>
+    <nombre>Litvinov – Bili Tygri Liberec</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788986163_litvinov_bili_tigrzhi/</url>
+  </evento>
+  <evento>
+    <nombre>Mountfield – Sparta Praga</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054378_mauntfild_gradec_kralove_sparta_praga/</url>
+  </evento>
+  <evento>
+    <nombre>Olomouc – Vitkovice</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054380_olomouc_vitkovice/</url>
+  </evento>
+  <evento>
+    <nombre>Dynamo Pardubice – Ceske Budejovice</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054381_dinamo_pardubice_cheske_budeevice/</url>
+  </evento>
+  <evento>
+    <nombre>Leksand – Kalmar</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. Allsvenskan</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183073_leksand_kalmar/</url>
+  </evento>
+  <evento>
+    <nombre>Farjestad – Linkoeping</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. SHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183104_ferestad_lincheping/</url>
+  </evento>
+  <evento>
+    <nombre>Brynas – Djurgarden</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. SHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183105_brynes_yrgorden/</url>
+  </evento>
+  <evento>
+    <nombre>Malmoe – Vaxjo</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. SHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183106_malme_redhoks_vekshe_leykers/</url>
+  </evento>
+  <evento>
+    <nombre>Lulea – Timra</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. SHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183107_luleo_timro/</url>
+  </evento>
+  <evento>
+    <nombre>Bjorkloven – Skelleftea</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. SHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183108_borkleven_shellefteo/</url>
+  </evento>
+  <evento>
+    <nombre>HV71 – Oerebro</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Suecia. SHL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789183109_hv71_erebru/</url>
+  </evento>
+  <evento>
+    <nombre>Ingolstadt – Iserlohn Roosters</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Alemania. DEL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789250767_ingolshtadt_izerlon_rusters/</url>
+  </evento>
+  <evento>
+    <nombre>Noruega – Letonia</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Campeonato mundial Sub-20</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789319663_norvegia_latvia/</url>
+  </evento>
+  <evento>
+    <nombre>NY Islanders – Washington</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>23:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789590532_ny_york_aylenders_vashington_kepitalz/</url>
+  </evento>
+  <evento>
+    <nombre>Alemania – Eslovaquia</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Campeonato mundial Sub-20</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>00:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789791955_germania_slovakia/</url>
+  </evento>
+  <evento>
+    <nombre>Saint John Sea Dogs – Newfoundland Regiment</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. QMJHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>01:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789860511_sent_dzhon_si_dogz_nyfaundlend_redzhiment/</url>
+  </evento>
+  <evento>
+    <nombre>Cape Breton Eagles – Halifax Mooseheads</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. QMJHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>01:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789860512_keyp_breton_skrimin_iglz_galifaks_musheds/</url>
+  </evento>
+  <evento>
+    <nombre>Wilkes-Barre/Scranton – Providence Bruins</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>01:35</hora>
+    <url>https://livetv.sx/es/eventinfo/789937352_uilks_barre_skrenton_pingvinz_providens_bryinz/</url>
+  </evento>
+  <evento>
+    <nombre>Quebec Remparts – Rimouski Oceanic</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. QMJHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789995324_kvebek_remparts_rimuski_oushenik/</url>
+  </evento>
+  <evento>
+    <nombre>Drummondville – Gatineau Olympiques</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. QMJHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789995325_drammondvill_voltizhirz_gatino_olimpiks/</url>
+  </evento>
+  <evento>
+    <nombre>Rouyn-Noranda Huskies – Val-d`Or Foreurs</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. QMJHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789995326_ruen_noranda_haskis_val_dor_forerz/</url>
+  </evento>
+  <evento>
+    <nombre>Florida – Buffalo</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789995872_florida_panterz_baffalo_seybrz/</url>
+  </evento>
+  <evento>
+    <nombre>Hamilton Hammers – Syracuse Crunch</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789996238_gamilton_hammers_sirakyz_kranch/</url>
+  </evento>
+  <evento>
+    <nombre>Stockton Heat – Henderson Silver Knights</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789996239_stokton_hit_kalgari_renglers_henderson_silver_nayts/</url>
+  </evento>
+  <evento>
+    <nombre>Laval Rocket – Belleville Senators</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789996240_laval_roket_belvill_senatorz/</url>
+  </evento>
+  <evento>
+    <nombre>Hershey Bears – Rochester Americans</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789996242_hershi_bears_rochester_amerikans/</url>
+  </evento>
+  <evento>
+    <nombre>Springfield Thunderbirds – Hartford Wolf Pack</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:05</hora>
+    <url>https://livetv.sx/es/eventinfo/790004678_springfild_tanderberds_hartford_vulf_pek/</url>
+  </evento>
+  <evento>
+    <nombre>Boston – Edmonton</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:30</hora>
+    <url>https://livetv.sx/es/eventinfo/790058145_boston_bryinz_edmonton_oylerz/</url>
+  </evento>
+  <evento>
+    <nombre>Milwaukee – Chicago Wolves</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:30</hora>
+    <url>https://livetv.sx/es/eventinfo/790059735_miluoki_edmirals_chikago_vulvz/</url>
+  </evento>
+  <evento>
+    <nombre>Medicine Hat Tigers – Lethbridge Hurricanes</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>03:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790124235_medisin_hat_taygers_letbridzh_harrikeynz/</url>
+  </evento>
+  <evento>
+    <nombre>Swift Current Broncos – Red Deer Rebels</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>03:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790124236_svift_karrent_bronkos_red_dir_rebelz/</url>
+  </evento>
+  <evento>
+    <nombre>Penticton Vees – Prince George Cougars</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>03:35</hora>
+    <url>https://livetv.sx/es/eventinfo/790201829_pentikton_viis_prins_dzhordzh_kugarz/</url>
+  </evento>
+  <evento>
+    <nombre>Kamloops Blazers – Victoria Royals</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Canadá. WHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>04:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790258753_kamlups_bleyzers_viktoria_roals/</url>
+  </evento>
+  <evento>
+    <nombre>Vancouver – Seattle Kraken</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>04:30</hora>
+    <url>https://livetv.sx/es/eventinfo/790325755_vankuver_kenaks_sietl_kraken/</url>
+  </evento>
+  <evento>
+    <nombre>Los Ángeles – Toronto</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>05:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790387583_los_andzheles_kingz_toronto_meypl_lifs/</url>
+  </evento>
+  <evento>
+    <nombre>San Diego Gulls – San José Barracuda</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>EUA. AHL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>05:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790387914_san_diego_gallz_san_hose_barrakuda/</url>
+  </evento>
+  <evento>
+    <nombre>Koelner Haie – Fischtown Pinguins</nombre>
+    <deporte>Hockey</deporte>
+    <competicion>Alemania. DEL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/791525328_kelner_haye_fishtaun_pingvinz/</url>
+  </evento>
+  <evento>
+    <nombre>Besiktas – Korfez</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Turquía. BSL</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776048801_denizli_merkezefendi_fenerbahche/</url>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776769505_beshiktash_kerfez/</url>
   </evento>
   <evento>
-    <nombre>Fenerbahce 2 – Ted Ankara</nombre>
+    <nombre>Cayirova – Anadolu Efes</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>Turquía. TBL</competicion>
+    <competicion>Turquía. BSL</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>13:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802480783_fenerbahce_2_ted_ankara/</url>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/777150669_chayirova_anadolu_efes/</url>
   </evento>
   <evento>
-    <nombre>Eastern – Taoyuan Pilots</nombre>
+    <nombre>Paris – San Quintín</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>EASL</competicion>
+    <competicion>Francia. LNB Pro A</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>13:10</hora>
-    <url>https://livetv.sx/es/eventinfo/810856165_istern_taoyan_pilots/</url>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/813027979_parizh_sen_kanten/</url>
+  </evento>
+  <evento>
+    <nombre>Washington – Portland</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777228324_vashington_uizards_portlend_treyl_bleyzers/</url>
+  </evento>
+  <evento>
+    <nombre>Atlanta – Charlotte</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>22:30</hora>
+    <url>https://livetv.sx/es/eventinfo/777604913_atlanta_hoks_sharlott_hornets/</url>
+  </evento>
+  <evento>
+    <nombre>Utah – Indiana</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>00:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777817793_yta_dzhaz_indiana_peysers/</url>
+  </evento>
+  <evento>
+    <nombre>Brooklyn Nets – Nueva Orleans</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>01:00</hora>
+    <url>https://livetv.sx/es/eventinfo/777962904_bruklin_nets_ny_orlean_pelikans/</url>
+  </evento>
+  <evento>
+    <nombre>Orlando – Toronto</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778105515_orlando_medzhik_toronto_reptors/</url>
+  </evento>
+  <evento>
+    <nombre>Dallas – Phoenix</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>03:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778243570_dallas_maveriks_finiks_sanz/</url>
+  </evento>
+  <evento>
+    <nombre>Chicago – Detroit</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>03:00</hora>
+    <url>https://livetv.sx/es/eventinfo/778243571_chikago_bullz_detroyt_pistons/</url>
   </evento>
   <evento>
     <nombre>Zielona Gora – Wilki Morskie</nombre>
@@ -4249,38 +5017,6 @@
     <url>https://livetv.sx/es/eventinfo/776406310_galatasaray_tyrk_telekom/</url>
   </evento>
   <evento>
-    <nombre>iLab – Kecioren Baglum</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. TBL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>14:30</hora>
-    <url>https://livetv.sx/es/eventinfo/802480784_ilab_kecioren_baglum/</url>
-  </evento>
-  <evento>
-    <nombre>Gaziantep BB – Balikesir</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. TBL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802480785_gaziantep_bb_balikesir/</url>
-  </evento>
-  <evento>
-    <nombre>Ormansport – Mersin</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. TBL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802480786_ormansport_mersin/</url>
-  </evento>
-  <evento>
-    <nombre>Mersin (W) – Emlak Konut Gelisim 2 (W)</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. Mujeres. TKBL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/802480791_mersin_w_emlak_konut_gelisim_2_w/</url>
-  </evento>
-  <evento>
     <nombre>Goztepe – Buyukcekmece</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Turquía. TBL</competicion>
@@ -4295,14 +5031,6 @@
     <fecha>26 de diciembre</fecha>
     <hora>15:30</hora>
     <url>https://livetv.sx/es/eventinfo/808384702_tesvikiye_itu/</url>
-  </evento>
-  <evento>
-    <nombre>Astana – Aktobe</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Kazajistán. Liga Nacional</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>16:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776619385_astana_aktobe/</url>
   </evento>
   <evento>
     <nombre>Czarni Slupsk – Trefl Sopot</nombre>
@@ -4337,14 +5065,6 @@
     <url>https://livetv.sx/es/eventinfo/776746033_yonava_zhalgiris/</url>
   </evento>
   <evento>
-    <nombre>Besiktas – Korfez</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. BSL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>17:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776769505_beshiktash_kerfez/</url>
-  </evento>
-  <evento>
     <nombre>Ankaragucu – CO Basket</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Turquía. TBL</competicion>
@@ -4359,6 +5079,14 @@
     <fecha>26 de diciembre</fecha>
     <hora>17:00</hora>
     <url>https://livetv.sx/es/eventinfo/808384705_corum_konya_bbsk_2/</url>
+  </evento>
+  <evento>
+    <nombre>Rustavi – Iverioni</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Georgia. Superliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/812219405_rustavi_iverioni/</url>
   </evento>
   <evento>
     <nombre>Istanbul Utku (W) – Burhaniye (W)</nombre>
@@ -4391,6 +5119,14 @@
     <fecha>26 de diciembre</fecha>
     <hora>18:30</hora>
     <url>https://livetv.sx/es/eventinfo/776996952_tvarde_perniki_torun_anvil/</url>
+  </evento>
+  <evento>
+    <nombre>Flyers Wels – Swans Gmunden</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Austria. Superliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/813029787_vbk_vels_suons_gmunden/</url>
   </evento>
   <evento>
     <nombre>Cluj Napoca – Partizan</nombre>
@@ -4457,22 +5193,6 @@
     <url>https://livetv.sx/es/eventinfo/777073112_buduchnost_fmp_belgrad/</url>
   </evento>
   <evento>
-    <nombre>Cayirova – Anadolu Efes</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Turquía. BSL</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>19:30</hora>
-    <url>https://livetv.sx/es/eventinfo/777150669_chayirova_anadolu_efes/</url>
-  </evento>
-  <evento>
-    <nombre>Washington – Portland</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>20:00</hora>
-    <url>https://livetv.sx/es/eventinfo/777228324_vashington_uizards_portlend_treyl_bleyzers/</url>
-  </evento>
-  <evento>
     <nombre>Antibes – Metropolitans 92</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Francia. LNB Pro B</competicion>
@@ -4489,52 +5209,28 @@
     <url>https://livetv.sx/es/eventinfo/777379257_shlensk_vroclav_legia_varshava/</url>
   </evento>
   <evento>
-    <nombre>Atlanta – Charlotte</nombre>
+    <nombre>Virtus Bolonia – Derthona</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
+    <competicion>Italia. Lega Basket</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>22:30</hora>
-    <url>https://livetv.sx/es/eventinfo/777604913_atlanta_hoks_sharlott_hornets/</url>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815125622_virtus_dertona/</url>
   </evento>
   <evento>
-    <nombre>Utah – Indiana</nombre>
+    <nombre>ASVEL – Dijon</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>00:00</hora>
-    <url>https://livetv.sx/es/eventinfo/777817793_yta_dzhaz_indiana_peysers/</url>
+    <competicion>Francia. LNB Pro A</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/813027980_asvel_dizhon/</url>
   </evento>
   <evento>
-    <nombre>Brooklyn Nets – Nueva Orleans</nombre>
+    <nombre>Tasmania Jewels – Bendigo Spirit</nombre>
     <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
+    <competicion>Australia. Mujeres. WNBL</competicion>
     <fecha>27 de diciembre</fecha>
-    <hora>01:00</hora>
-    <url>https://livetv.sx/es/eventinfo/777962904_bruklin_nets_ny_orlean_pelikans/</url>
-  </evento>
-  <evento>
-    <nombre>Orlando – Toronto</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>02:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778105515_orlando_medzhik_toronto_reptors/</url>
-  </evento>
-  <evento>
-    <nombre>Dallas – Phoenix</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778243570_dallas_maveriks_finiks_sanz/</url>
-  </evento>
-  <evento>
-    <nombre>Chicago – Detroit</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>No especificado</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>03:00</hora>
-    <url>https://livetv.sx/es/eventinfo/778243571_chikago_bullz_detroyt_pistons/</url>
+    <hora>04:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815570526_tasmania_dzhuls_bendigo_spirit/</url>
   </evento>
   <evento>
     <nombre>LA Clippers – Memphis</nombre>
@@ -4553,12 +5249,60 @@
     <url>https://livetv.sx/es/eventinfo/778641056_illavarra_hoks_ny_ziland_breykers/</url>
   </evento>
   <evento>
+    <nombre>Adelaide Lightning – Canberra Capitals</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. Mujeres. WNBL</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>06:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815570525_adelaida_laytning_kanberra_kepitalz/</url>
+  </evento>
+  <evento>
+    <nombre>Levanga Hokkaido – Gunma Crane Thunders</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568547_levanga_hokkaydo_gunma_kreyn_tanders/</url>
+  </evento>
+  <evento>
+    <nombre>Nagoya Diamond Dolphins – Osaka Evessa</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568548_nagoa_daymond_dolfinz_osaka_ivessa/</url>
+  </evento>
+  <evento>
+    <nombre>Altiri Chiba – Alvark Tokyo</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568549_altiri_chiba_alvark_tokio/</url>
+  </evento>
+  <evento>
+    <nombre>Akita Northern Happinets – Toyama Grouses</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568550_akita_toama_grauzes/</url>
+  </evento>
+  <evento>
     <nombre>Brisbane Bullets – Cairns Taipans</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Australia. NBL</competicion>
     <fecha>27 de diciembre</fecha>
     <hora>08:00</hora>
     <url>https://livetv.sx/es/eventinfo/778900275_brisben_bullets_kerns_taypans/</url>
+  </evento>
+  <evento>
+    <nombre>Kyoto Hannaryz – Ryukyu Golden Kings</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>08:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568551_kioto_hannariz_ryky_golden_kingz/</url>
   </evento>
   <evento>
     <nombre>Kaohsiung Aquas – Formosa Dreamers</nombre>
@@ -4583,6 +5327,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>12:00</hora>
     <url>https://livetv.sx/es/eventinfo/779416600_almatinskiy_legion_barsi_2/</url>
+  </evento>
+  <evento>
+    <nombre>Black Fortress – Batumi</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Georgia. Superliga</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/812970772_blek_fortress_batumi_rsu/</url>
   </evento>
   <evento>
     <nombre>Peristeri – Aris</nombre>
@@ -4623,6 +5375,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>13:00</hora>
     <url>https://livetv.sx/es/eventinfo/808427624_nleks_road_varriors_tnt_katropa/</url>
+  </evento>
+  <evento>
+    <nombre>Barnaul – Temp-Sumz</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Rusia. Superliga</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>13:00</hora>
+    <url>https://livetv.sx/es/eventinfo/813104508_barnaul_temp_sumz_ugmk/</url>
   </evento>
   <evento>
     <nombre>Arka Gdynia – Dabrowa Gornicza</nombre>
@@ -4681,6 +5441,14 @@
     <url>https://livetv.sx/es/eventinfo/802480789_konya_bbsk_final_spor/</url>
   </evento>
   <evento>
+    <nombre>Mega – Kavkasia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Georgia. Superliga</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/814424783_mega_tbilisi_kavkasia/</url>
+  </evento>
+  <evento>
     <nombre>Karsiyaka – Tofas</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Turquía. BSL</competicion>
@@ -4695,6 +5463,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>14:30</hora>
     <url>https://livetv.sx/es/eventinfo/808384709_kerasus_akhisar/</url>
+  </evento>
+  <evento>
+    <nombre>Unics – CSKA Moscu</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Liga VTB United</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815091358_uniks_cska_moskva/</url>
   </evento>
   <evento>
     <nombre>São José – Brasilia</nombre>
@@ -4977,30 +5753,6 @@
     <url>https://livetv.sx/es/eventinfo/780186879_zadar_shkrlevo/</url>
   </evento>
   <evento>
-    <nombre>Kvarner – Split</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Premier League</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/780186880_kvarner_split/</url>
-  </evento>
-  <evento>
-    <nombre>Dubrovnik – Dinamo Zagreb</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Premier League</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/780186881_dubrovnik_dinamo_zagreb/</url>
-  </evento>
-  <evento>
-    <nombre>Dubrava Furnir – Cedevita Junior</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Croacia. Premier League</competicion>
-    <fecha>27 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/780186882_dubrava_cedevita/</url>
-  </evento>
-  <evento>
     <nombre>Olomoucko – USK Praga</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>República Checa. NBL</competicion>
@@ -5079,6 +5831,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>19:30</hora>
     <url>https://livetv.sx/es/eventinfo/780387223_promiteas_patri_aek/</url>
+  </evento>
+  <evento>
+    <nombre>Le Mans – Cholet</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Francia. LNB Pro A</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815534035_le_man_shole/</url>
   </evento>
   <evento>
     <nombre>Cedevita Olimpija – Siroki</nombre>
@@ -5329,6 +6089,14 @@
     <url>https://livetv.sx/es/eventinfo/808385895_egospor_petkim_spor_2/</url>
   </evento>
   <evento>
+    <nombre>Rilski Sportist – Minyor Pernik</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Bulgaria. NBL</competicion>
+    <fecha>28 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/786008725_rilski_sportist_samokov_minor_pernik/</url>
+  </evento>
+  <evento>
     <nombre>Fenerbahce 2 (W) – Bodrum (W)</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Turquía. Mujeres. TKBL</competicion>
@@ -5393,6 +6161,22 @@
     <url>https://livetv.sx/es/eventinfo/808398654_sibiu_corona_brasov/</url>
   </evento>
   <evento>
+    <nombre>Kvarner – Split</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Croacia. Premier League</competicion>
+    <fecha>28 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/780186880_kvarner_split/</url>
+  </evento>
+  <evento>
+    <nombre>Dubrovnik – Dinamo Zagreb</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Croacia. Premier League</competicion>
+    <fecha>28 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/780186881_dubrovnik_dinamo_zagreb/</url>
+  </evento>
+  <evento>
     <nombre>Studentski Centar – Zadar</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Liga del Adriático</competicion>
@@ -5433,6 +6217,14 @@
     <url>https://livetv.sx/es/eventinfo/780319665_ironi_ramat_gan_hapoel_beer_sheva/</url>
   </evento>
   <evento>
+    <nombre>Dubrava Furnir – Cedevita Junior</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Croacia. Premier League</competicion>
+    <fecha>28 de diciembre</fecha>
+    <hora>21:15</hora>
+    <url>https://livetv.sx/es/eventinfo/780186882_dubrava_cedevita/</url>
+  </evento>
+  <evento>
     <nombre>Unifacisa – Fortaleza Cearense</nombre>
     <deporte>Baloncesto</deporte>
     <competicion>Brasil. NBB</competicion>
@@ -5471,6 +6263,14 @@
     <fecha>29 de diciembre</fecha>
     <hora>05:30</hora>
     <url>https://livetv.sx/es/eventinfo/784497763_denver_naggets_minnesota_timbervulvz/</url>
+  </evento>
+  <evento>
+    <nombre>Southside Flyers – Townsville Fire</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. Mujeres. WNBL</competicion>
+    <fecha>29 de diciembre</fecha>
+    <hora>10:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815570527_sautsayd_flayerz_taunsvill_fayr/</url>
   </evento>
   <evento>
     <nombre>Sydney Kings – Melbourne United</nombre>
@@ -5519,14 +6319,6 @@
     <fecha>29 de diciembre</fecha>
     <hora>17:00</hora>
     <url>https://livetv.sx/es/eventinfo/808398656_arges_rapid_bucuresti/</url>
-  </evento>
-  <evento>
-    <nombre>Rilski Sportist – Minyor Pernik</nombre>
-    <deporte>Baloncesto</deporte>
-    <competicion>Bulgaria. NBL</competicion>
-    <fecha>29 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/786008725_rilski_sportist_samokov_minor_pernik/</url>
   </evento>
   <evento>
     <nombre>Lokomotiv Plovdiv – Levski</nombre>
@@ -5801,12 +6593,468 @@
     <url>https://livetv.sx/es/eventinfo/787112965_dallas_maveriks_mayami_hit/</url>
   </evento>
   <evento>
+    <nombre>Portland – Brooklyn Nets</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:00</hora>
+    <url>https://livetv.sx/es/eventinfo/787350931_portlend_treyl_bleyzers_bruklin_nets/</url>
+  </evento>
+  <evento>
+    <nombre>Sacramento – Filadelfia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:00</hora>
+    <url>https://livetv.sx/es/eventinfo/787350932_sakramento_kingz_filadelfia_seventi_siksers/</url>
+  </evento>
+  <evento>
+    <nombre>LA Lakers – Houston</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>05:30</hora>
+    <url>https://livetv.sx/es/eventinfo/787410230_los_andzheles_leykers_hyston_rokets/</url>
+  </evento>
+  <evento>
+    <nombre>Shiga Lakestars – Kyoto Hannaryz</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568552_siga_leykstarz_kioto_hannariz/</url>
+  </evento>
+  <evento>
+    <nombre>Osaka Evessa – Levanga Hokkaido</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568553_osaka_ivessa_levanga_hokkaydo/</url>
+  </evento>
+  <evento>
+    <nombre>Nagoya Diamond Dolphins – Shimane Susanoo Magic</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>07:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568554_nagoa_daymond_dolfinz_shimane_susanoo_medzhik/</url>
+  </evento>
+  <evento>
+    <nombre>Brisbane Bullets – Adelaide 36ers</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>10:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788001013_brisben_bullets_adelaida_feti_siksers/</url>
+  </evento>
+  <evento>
+    <nombre>Perth Lynx – Geelong United</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. Mujeres. WNBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>12:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815570528_pert_links_dzhilong_ynayted/</url>
+  </evento>
+  <evento>
+    <nombre>Nagasaki Velca – Akita Northern Happinets</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Japón. B1.League</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>12:05</hora>
+    <url>https://livetv.sx/es/eventinfo/815568555_nagasaki_velka_akita/</url>
+  </evento>
+  <evento>
+    <nombre>Zhejiang Lions – Jilin Northeast Tigers</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/788363077_chzheczan_layons_czilin_nortist_taygers/</url>
+  </evento>
+  <evento>
+    <nombre>Sichuan Blue Whales – Shandong Kirin</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/788363078_sichuan_bly_ueyls_shandun_kirin/</url>
+  </evento>
+  <evento>
+    <nombre>Shanxi Loongs – Beijing Royal Fighters</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/788363079_shansi_lungs_pekin_roal_fayters/</url>
+  </evento>
+  <evento>
+    <nombre>Qingdao Eagles – Shanghai Sharks</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/788363080_cindao_dablstar_shanhay_sharks/</url>
+  </evento>
+  <evento>
+    <nombre>Nanjing Monkey Kings – Tianjin Pioneers</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/788363081_nankin_manki_kings_tanczin_payonirs/</url>
+  </evento>
+  <evento>
+    <nombre>Guangzhou – Beijing Ducks</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/788363082_guanchzhou_long_layons_beyczin_daks/</url>
+  </evento>
+  <evento>
+    <nombre>Tianjin Pioneers – Nanjing Monkey Kings</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/813074021_tanczin_payonirs_nankin_manki_kings/</url>
+  </evento>
+  <evento>
+    <nombre>Lokomotiva Pilsen – Pardubice</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>República Checa. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>16:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788731685_lokomotiv_plzen_pardubice/</url>
+  </evento>
+  <evento>
+    <nombre>Siroki Brijeg – Basket Zivinice</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Bosnia y Herzegovina. Premijer liga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/808158132_siroki_brijeg_basket_zivinice/</url>
+  </evento>
+  <evento>
+    <nombre>Gornik Walbrzych – Zielona Gora</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Polonia. PLK</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/788985526_gurnik_valbzhih_zelena_gura/</url>
+  </evento>
+  <evento>
+    <nombre>Rigas Zelli – SP Burgos</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789052768_rigas_zelli_san_pablo_burgos/</url>
+  </evento>
+  <evento>
+    <nombre>Tofas – Slask Breslavia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789052769_tofas_shlensk_vroclav/</url>
+  </evento>
+  <evento>
+    <nombre>Cluj Napoca – Fráncfort</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789052770_universitata_kluzh_napoka_skaylayners/</url>
+  </evento>
+  <evento>
+    <nombre>Bilbao – Lérida</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789052965_bilbao_leyda/</url>
+  </evento>
+  <evento>
+    <nombre>Breogán – Leyma Coruna</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789052966_breogan_leyma_koruna/</url>
+  </evento>
+  <evento>
+    <nombre>Ústí nad Labem – NH Ostrava</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>República Checa. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054317_sluneta_usti_nad_labem_nh_ostrava/</url>
+  </evento>
+  <evento>
+    <nombre>USK Praga – Kralovsti Sokoli</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>República Checa. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054318_usk_praga_gapa_gradec_kralove_kralovsti/</url>
+  </evento>
+  <evento>
+    <nombre>Sokol Pisek – Brno</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>República Checa. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054319_sokol_pisek_brno/</url>
+  </evento>
+  <evento>
+    <nombre>Opava – Olomoucko</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>República Checa. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054320_opava_olomoucko/</url>
+  </evento>
+  <evento>
+    <nombre>AS Mónaco – Roma</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789119295_as_monako_roma/</url>
+  </evento>
+  <evento>
+    <nombre>Cedevita Olimpija – Aris</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789119296_cedevita_olimpia_aris/</url>
+  </evento>
+  <evento>
+    <nombre>Anadolu Efes – Barcelona</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Euroliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789119325_anadolu_efes_barselona/</url>
+  </evento>
+  <evento>
+    <nombre>Decin – Slavia Praga</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>República Checa. NBL</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789120850_dechin_slavia_praga/</url>
+  </evento>
+  <evento>
+    <nombre>Ulm – Lietkabelis</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789181373_ulm_lietkabelis/</url>
+  </evento>
+  <evento>
+    <nombre>Dziki Varsovia – Gliwice</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Polonia. PLK</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789182341_dziki_varshava_gtk_glivice/</url>
+  </evento>
+  <evento>
+    <nombre>Bosna Royal – Roma</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789250872_bosna_roma/</url>
+  </evento>
+  <evento>
+    <nombre>Gerona – BC Andorra</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789251074_basket_zhirona_morabank_andorra/</url>
+  </evento>
+  <evento>
+    <nombre>Dabrowa Gornicza – Wilki Morskie</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Polonia. PLK</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789053732_dombrova_gurnicha_vilki_morskie_shecin/</url>
+  </evento>
+  <evento>
+    <nombre>Napoli – Neptunas</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789318126_napoli_neptunas/</url>
+  </evento>
+  <evento>
+    <nombre>Hapoel Jerusalén – Le Mans</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Copa Europea</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789318127_hapoel_ierusalim_le_man/</url>
+  </evento>
+  <evento>
+    <nombre>ASVEL – Olympiacos</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Euroliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789318157_asvel_olimpiakos/</url>
+  </evento>
+  <evento>
+    <nombre>Bayern de Múnich – Besiktas</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Euroliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789318158_bavaria_beshiktash/</url>
+  </evento>
+  <evento>
+    <nombre>Virtus Bolonia – Milán</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Euroliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/789385474_virtus_olimpia_milan/</url>
+  </evento>
+  <evento>
+    <nombre>Paris – Estrella Roja</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Euroliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>21:45</hora>
+    <url>https://livetv.sx/es/eventinfo/789415711_parizh_crvena_zvezda/</url>
+  </evento>
+  <evento>
+    <nombre>Málaga – Obradoiro</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789453141_malaga_obradoyro/</url>
+  </evento>
+  <evento>
+    <nombre>Murcia – Joventut</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>España. Liga ACB</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>22:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789453142_mursia_hoventut/</url>
+  </evento>
+  <evento>
+    <nombre>Detroit – Nueva Orleans</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789995745_detroyt_pistons_ny_orlean_pelikans/</url>
+  </evento>
+  <evento>
+    <nombre>Toronto – Washington</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>02:30</hora>
+    <url>https://livetv.sx/es/eventinfo/790057562_toronto_reptors_vashington_uizards/</url>
+  </evento>
+  <evento>
+    <nombre>Chicago – Boston</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>03:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790124637_chikago_bullz_boston_seltiks/</url>
+  </evento>
+  <evento>
+    <nombre>Phoenix – Filadelfia</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>04:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790259149_finiks_sanz_filadelfia_seventi_siksers/</url>
+  </evento>
+  <evento>
+    <nombre>Utah – Nueva York</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>04:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790259150_yta_dzhaz_ny_york_niks/</url>
+  </evento>
+  <evento>
+    <nombre>Golden State – Houston</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>No especificado</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>05:00</hora>
+    <url>https://livetv.sx/es/eventinfo/790387462_golden_steyt_uorriorz_hyston_rokets/</url>
+  </evento>
+  <evento>
+    <nombre>The Hawks – SE Melbourne Phoenix</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. NBL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>08:30</hora>
+    <url>https://livetv.sx/es/eventinfo/790833487_illavarra_hoks_saut_ist_melburn_feniks/</url>
+  </evento>
+  <evento>
+    <nombre>Cairns Taipans – NZ Breakers</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>Australia. NBL</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>10:30</hora>
+    <url>https://livetv.sx/es/eventinfo/791086525_kerns_taypans_ny_ziland_breykers/</url>
+  </evento>
+  <evento>
+    <nombre>Zhejiang Golden Bulls – Fujian Xunxing</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>13:35</hora>
+    <url>https://livetv.sx/es/eventinfo/791472045_chzheczan_golden_bullz_fuczan_synsin/</url>
+  </evento>
+  <evento>
+    <nombre>Guangdong Southern Tigers – Liaoning Flying Leopards</nombre>
+    <deporte>Baloncesto</deporte>
+    <competicion>China. CBA</competicion>
+    <fecha>31 de diciembre</fecha>
+    <hora>14:00</hora>
+    <url>https://livetv.sx/es/eventinfo/791525874_guandun_sauzern_taygers_laonin_flain_leopards/</url>
+  </evento>
+  <evento>
+    <nombre>Aryna Sabalenka – Mirra Andreeva</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>07:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815539151_aryna_sabalenka_mirra_andreeva/</url>
+  </evento>
+  <evento>
     <nombre>Daniil Medvedev – Alex De Minaur</nombre>
     <deporte>Tenis</deporte>
     <competicion>Torneo amistoso</competicion>
     <fecha>27 de diciembre</fecha>
     <hora>18:30</hora>
     <url>https://livetv.sx/es/eventinfo/808305763_daniil_medvedev_alex_de_minaur/</url>
+  </evento>
+  <evento>
+    <nombre>Daniil Medvedev – Lorenzo Musetti</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>18:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815545025_daniil_medvedev_lorenzo_musetti/</url>
   </evento>
   <evento>
     <nombre>Alexander Zverev – Taylor Fritz</nombre>
@@ -5817,36 +7065,12 @@
     <url>https://livetv.sx/es/eventinfo/808305764_alexander_zverev_taylor_fritz/</url>
   </evento>
   <evento>
-    <nombre>Jedinstvo – Nis</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Serbia. Superliga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773415928_edinstvo_stara_pazova_nish/</url>
-  </evento>
-  <evento>
-    <nombre>Radnicki – Partizan</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Serbia. Superliga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773564473_radnichki_kraguevac_partizan/</url>
-  </evento>
-  <evento>
-    <nombre>Estrella Roja – Vojvodina</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Serbia. Superliga</competicion>
-    <fecha>25 de diciembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773564475_crvena_zvezda_voyvodina/</url>
-  </evento>
-  <evento>
-    <nombre>Gebze – Halkbank</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Efeler Ligi</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>12:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776048822_gebze_halkbank/</url>
+    <nombre>Alexander Zverev – Casper Ruud</nombre>
+    <deporte>Tenis</deporte>
+    <competicion>Torneo amistoso</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815545026_alexander_zverev_casper_ruud/</url>
   </evento>
   <evento>
     <nombre>Ziraat Bankasy – Istanbul Genclik</nombre>
@@ -5855,22 +7079,6 @@
     <fecha>26 de diciembre</fecha>
     <hora>13:00</hora>
     <url>https://livetv.sx/es/eventinfo/776922192_ziraat_bankasi_istambul_gendzhlik_spor/</url>
-  </evento>
-  <evento>
-    <nombre>Gaziantep – Sultanbeyli</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Efeler Ligi</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776477398_gaziantep_sultanbeyli/</url>
-  </evento>
-  <evento>
-    <nombre>TFL Altekma – Fenerbahce</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Turquía. Efeler Ligi</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>15:00</hora>
-    <url>https://livetv.sx/es/eventinfo/776477407_altekma_fenerbahche/</url>
   </evento>
   <evento>
     <nombre>Alanya – Sungurlu</nombre>
@@ -5905,28 +7113,12 @@
     <url>https://livetv.sx/es/eventinfo/776922193_galatasaray_spor_toto/</url>
   </evento>
   <evento>
-    <nombre>Sarlux Sarroch – КУС Кальярі</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Italia. Serie A3</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>18:00</hora>
-    <url>https://livetv.sx/es/eventinfo/810704392_sarlux_sarroch_cus_cagliari/</url>
-  </evento>
-  <evento>
     <nombre>Virtus Fano – Porto Robur Costa</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Italia. Serie A2</competicion>
     <fecha>26 de diciembre</fecha>
     <hora>18:30</hora>
     <url>https://livetv.sx/es/eventinfo/776996212_virtus_fano_porto_robur_kosta/</url>
-  </evento>
-  <evento>
-    <nombre>Mladi Radnik – Metalac Takovo</nombre>
-    <deporte>Voleibol</deporte>
-    <competicion>Serbia. Superliga</competicion>
-    <fecha>26 de diciembre</fecha>
-    <hora>19:00</hora>
-    <url>https://livetv.sx/es/eventinfo/773564474_mladi_radnik_metalac_takovo/</url>
   </evento>
   <evento>
     <nombre>LKPS Lublino – Warta Zawiercie</nombre>
@@ -5937,12 +7129,132 @@
     <url>https://livetv.sx/es/eventinfo/777074807_politehnika_lyblin_varta_zaverce/</url>
   </evento>
   <evento>
+    <nombre>Piacenza – Trentino</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Serie A</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/813027981_pachenca_trentino/</url>
+  </evento>
+  <evento>
+    <nombre>Projekt Warszawa – Resovia Rzeszow</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Polonia. PlusLiga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>21:30</hora>
+    <url>https://livetv.sx/es/eventinfo/777074806_verva_varshava_resovia/</url>
+  </evento>
+  <evento>
+    <nombre>Kaisar – Ulytau</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Kazajistán. Vysheyshaya Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>14:30</hora>
+    <url>https://livetv.sx/es/eventinfo/815158957_kaysar_ulitau/</url>
+  </evento>
+  <evento>
+    <nombre>TFL Altekma – Fenerbahce</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Turquía. Efeler Ligi</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/776477407_altekma_fenerbahche/</url>
+  </evento>
+  <evento>
+    <nombre>Radnicki Beograd – Tent Obrenovac</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Serbia. Mujeres. Super Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>16:00</hora>
+    <url>https://livetv.sx/es/eventinfo/814794164_radnichki_belgrad_tent/</url>
+  </evento>
+  <evento>
+    <nombre>Helvia Rechina – Consolini Volley</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/813708810_helvia_rechina_macherata_konsolini_volley/</url>
+  </evento>
+  <evento>
+    <nombre>Dinamo Moscú – Zenit</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Rusia. Copa</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/814112410_dynamo_moscow_zenit/</url>
+  </evento>
+  <evento>
+    <nombre>Sarlux Sarroch – КУС Кальярі</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Serie A3</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/810704392_sarlux_sarroch_cus_cagliari/</url>
+  </evento>
+  <evento>
+    <nombre>Conegliano – Talmassons</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/813712798_konelano_imoko_volley_talmassons/</url>
+  </evento>
+  <evento>
+    <nombre>Dynamo Moscow (M) – Zenit (W)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Rusia. Supercopa</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815529909_dynamo_moscow_w_zenit_w/</url>
+  </evento>
+  <evento>
+    <nombre>Napredak (W) – Partizan (W)</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Serbia. Mujeres. Super Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815558746_napredak_w_partizan_w/</url>
+  </evento>
+  <evento>
+    <nombre>Wiesbaden – Muenster</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Alemania. Mujeres. Bundesliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>18:15</hora>
+    <url>https://livetv.sx/es/eventinfo/815539515_visbaden_mynster/</url>
+  </evento>
+  <evento>
+    <nombre>Mladi Radnik – Metalac Takovo</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Serbia. Superliga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/773564474_mladi_radnik_metalac_takovo/</url>
+  </evento>
+  <evento>
     <nombre>Aurispa DFV Capo Di Leuca – Taviano</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Italia. Serie A3</competicion>
     <fecha>26 de diciembre</fecha>
     <hora>19:00</hora>
     <url>https://livetv.sx/es/eventinfo/810704393_aurispa_dfv_capo_di_leuca_taviano/</url>
+  </evento>
+  <evento>
+    <nombre>Novara – Vero Volley Milán</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/813708811_igor_gorgondzola_vero_volley_milan/</url>
+  </evento>
+  <evento>
+    <nombre>ZOK UB – Jedinstvo</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Serbia. Mujeres. Super Liga</competicion>
+    <fecha>26 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815106082_zok_ub_edinstvo_stara_pazova/</url>
   </evento>
   <evento>
     <nombre>VGSK – Ribnica</nombre>
@@ -5969,12 +7281,12 @@
     <url>https://livetv.sx/es/eventinfo/810704394_romeo_sorrento_energytime_campobasso/</url>
   </evento>
   <evento>
-    <nombre>Projekt Warszawa – Resovia Rzeszow</nombre>
+    <nombre>Zanetti – UYBA</nombre>
     <deporte>Voleibol</deporte>
-    <competicion>Polonia. PlusLiga</competicion>
+    <competicion>Italia. Mujeres. Serie A</competicion>
     <fecha>26 de diciembre</fecha>
-    <hora>21:30</hora>
-    <url>https://livetv.sx/es/eventinfo/777074806_verva_varshava_resovia/</url>
+    <hora>21:00</hora>
+    <url>https://livetv.sx/es/eventinfo/813708812_dzanetti_bergamo_busto_arsicio/</url>
   </evento>
   <evento>
     <nombre>Norwid Czestochowa – Cuprum Lubin</nombre>
@@ -5985,12 +7297,36 @@
     <url>https://livetv.sx/es/eventinfo/780321529_norvid_chestohova_kuprum_lybin/</url>
   </evento>
   <evento>
+    <nombre>Bisonte Florencia – Scandicci</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>16:25</hora>
+    <url>https://livetv.sx/es/eventinfo/813718087_bizonte_florencia_pallavolo_skandichchi/</url>
+  </evento>
+  <evento>
     <nombre>Sav Trebaseleghe – Personal Time San Dona di Piave</nombre>
     <deporte>Voleibol</deporte>
     <competicion>Italia. Serie A3</competicion>
     <fecha>27 de diciembre</fecha>
     <hora>17:00</hora>
     <url>https://livetv.sx/es/eventinfo/810704395_sav_trebaseleghe_personal_time_san_dona_di_piave/</url>
+  </evento>
+  <evento>
+    <nombre>Vallefoglia – Brescia</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>17:55</hora>
+    <url>https://livetv.sx/es/eventinfo/813718088_vallefola_breshia/</url>
+  </evento>
+  <evento>
+    <nombre>Dueren – Ludwigsburg</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Alemania. Bundesliga</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815537194_dyren_lydvigsburg/</url>
   </evento>
   <evento>
     <nombre>Brescia – Reggio Emilia</nombre>
@@ -6007,6 +7343,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>18:30</hora>
     <url>https://livetv.sx/es/eventinfo/810704396_campi_reali_cantu_allianz_arbit_brugherio/</url>
+  </evento>
+  <evento>
+    <nombre>Chieri – Cuneo</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Mujeres. Serie A</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>18:55</hora>
+    <url>https://livetv.sx/es/eventinfo/813718089_keri76_kuneo/</url>
   </evento>
   <evento>
     <nombre>Pineto – Union Napoli</nombre>
@@ -6079,6 +7423,14 @@
     <fecha>27 de diciembre</fecha>
     <hora>19:00</hora>
     <url>https://livetv.sx/es/eventinfo/810704401_ermgroup_altotevere_san_giustino_kerakoll_sassuolo/</url>
+  </evento>
+  <evento>
+    <nombre>Power Volley – Monza</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Italia. Serie A</competicion>
+    <fecha>27 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/815537193_pauer_voley_monca/</url>
   </evento>
   <evento>
     <nombre>Gioia del Colle – Lagonegro</nombre>
@@ -6231,5 +7583,101 @@
     <fecha>29 de diciembre</fecha>
     <hora>21:00</hora>
     <url>https://livetv.sx/es/eventinfo/808161002_fino_kaposvar_epitsentr_podoliani/</url>
+  </evento>
+  <evento>
+    <nombre>Ústí nad Labem – Pribram</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>15:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788539813_usti_nad_labem_prshibram/</url>
+  </evento>
+  <evento>
+    <nombre>Brno – Jihostroj</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788792537_brno_yihostroy_cheske_budeevice/</url>
+  </evento>
+  <evento>
+    <nombre>OFI – Panathinaikos</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Grecia. A1 Ethniki</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>17:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788921270_ofi_panatinaikos/</url>
+  </evento>
+  <evento>
+    <nombre>Kalamata – Olympiacos</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Grecia. A1 Ethniki</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>18:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788921274_kalamata_olimpiakos/</url>
+  </evento>
+  <evento>
+    <nombre>Lvi Praha – Benatky Nad Jizerou</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054374_lvi_praga_benatki_nad_yizerou/</url>
+  </evento>
+  <evento>
+    <nombre>Ostrava – Zlín</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054375_ostrava_fatra_zlin/</url>
+  </evento>
+  <evento>
+    <nombre>Aero Odolena Voda – Kladno</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054376_aero_odolena_voda_kladno/</url>
+  </evento>
+  <evento>
+    <nombre>Dukla Liberec – Beskydy</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>República Checa. Extraliga</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/789054377_dukla_liberec_beskidi/</url>
+  </evento>
+  <evento>
+    <nombre>Aich/Dob – HAOK Mladost</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Campeonato MEVZA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/808161003_aich_dob_haok_mladost/</url>
+  </evento>
+  <evento>
+    <nombre>Budvanska Rivijera – MOK Mursa</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Campeonato MEVZA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>19:00</hora>
+    <url>https://livetv.sx/es/eventinfo/808161004_budvanska_rivijera_mok_mursa/</url>
+  </evento>
+  <evento>
+    <nombre>Finikas Syros – Panionios</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Grecia. A1 Ethniki</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/788921272_finikas_siros_panionios/</url>
+  </evento>
+  <evento>
+    <nombre>OK Maribor – Fino Kaposvar</nombre>
+    <deporte>Voleibol</deporte>
+    <competicion>Campeonato MEVZA</competicion>
+    <fecha>30 de diciembre</fecha>
+    <hora>20:00</hora>
+    <url>https://livetv.sx/es/eventinfo/808161005_ok_maribor_fino_kaposvar/</url>
   </evento>
 </eventos>
